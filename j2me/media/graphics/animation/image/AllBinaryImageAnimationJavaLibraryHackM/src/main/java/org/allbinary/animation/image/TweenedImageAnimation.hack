@@ -1,0 +1,75 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\animation\image;
+
+class TweenedImageAnimation extends \org\allbinary\animation\IndexedAnimation {
+    public dynamic $image = null;
+    public int $dx = 0;
+    public int $dy = 0;
+    public int $totalFrames = 0;
+    public dynamic $circularIndexUtil = null;
+    public int $anchor = 0;
+    public static bool $jci_TweenedImageAnimation = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_TweenedImageAnimation) {
+            return;
+        }
+        self::$jci_TweenedImageAnimation = true;
+    }
+
+    public function initFields_TweenedImageAnimation(): this {
+        $this->anchor = \org\allbinary\graphics\Anchor::$TOP_LEFT;
+        return $this;
+    }
+    public function jinit_TweenedImageAnimation_5(dynamic $image, int $dx, int $dy, int $totalFrames, dynamic $animationBehavior): this {
+        $this->jinit_IndexedAnimation_1($animationBehavior);
+        $this->initFields_TweenedImageAnimation();
+        $this->image = $image;
+        $this->dx = $dx;
+        $this->dy = $dy;
+        $this->totalFrames = $totalFrames;
+        $this->circularIndexUtil = \org\allbinary\util\CircularIndexUtil::createInstance_1($this->totalFrames);
+        return $this;
+    }
+    public function getAnimationSize_0(): int {
+        return $this->getSize_0();
+    }
+    public function nextFrame_0(): void {
+        $this->circularIndexUtil->next_0();
+    }
+    public function previousFrame_0(): void {
+        $this->circularIndexUtil->previous_0();
+    }
+    public function setFrame_1(int $index): void {
+        $this->circularIndexUtil->setIndex_1($index);
+    }
+    public function getFrame_0(): int {
+        return $this->circularIndexUtil->getIndex_0();
+    }
+    public function getSize_0(): int {
+        return $this->totalFrames;
+    }
+    public function setSequence_1(dynamic $sequence): void {
+    }
+    public function getSequence_0(): dynamic {
+        return \org\allbinary\logic\math\PrimitiveIntUtil::getArrayInstance_0();
+    }
+    public function paintXY_3(dynamic $graphics, int $x, int $y): void {
+        $frame = $this->getFrame_0();
+        $currentX = \JR::i32($this->dx * $frame);
+        $currentY = \JR::i32($this->dy * $frame);
+        $graphics->drawImage_4($this->image, \JR::i32($x + $currentX), \JR::i32($y + $currentY), $this->anchor);
+    }
+    public function close_0(): void {
+        \org\allbinary\DisposalUtil::getInstance_0()->disposeImage_1($this->image);
+    }
+    public function finalize_0(): void {
+        \org\allbinary\DisposalUtil::getInstance_0()->disposeImage_1($this->image);
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_TweenedImageAnimation(): void {
+    \org\allbinary\animation\image\TweenedImageAnimation::jclinit();
+}
+

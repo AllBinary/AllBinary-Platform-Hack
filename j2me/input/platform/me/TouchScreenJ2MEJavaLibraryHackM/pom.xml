@@ -1,0 +1,237 @@
+
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>TouchScreenJ2MEJavaLibraryHack</artifactId>
+    <packaging>jar</packaging>
+    <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+    <name>TouchScreenJ2MEJavaLibraryHack</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    <properties>
+        <cygwin.home>G:/cygwin64</cygwin.home>
+        <!-- HHVM 4.172 in WSL Ubuntu-20.04 (build-cygwin.sh runs hack_wsl_check.sh: hh_client, then hhvm) -->
+        <hack.executable>/usr/bin/hhvm</hack.executable>
+        <!-- Set to false to continue the Maven build when the generated Hack does not pass jcheck.hack -->
+        <hack.fail.on.error>true</hack.fail.on.error>
+        <hack.dependency.directory>${project.build.directory}/hack-dependencies/META-INF/hack/lib</hack.dependency.directory>
+        <!-- Hand written runtime for generated Hack code such as java\util\Vector, with jcheck/jcheck.hack -->
+        <hack.runtime.directory>G:/mnt/bc/mydev/workhack/j2me/J2SEForHackLibraryHackM/src/main/java</hack.runtime.directory>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LoggingJ2MEAllHack</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchButtonJavaLibraryHack</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotHack</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!--
+        Public microemu
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotHack</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        Custom microemu
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotHack</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        -->
+
+    </dependencies>
+
+    <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>3.8.1</version>
+                <executions>
+                    <execution>
+                        <id>unpack-hack-dependencies</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>unpack-dependencies</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>runtime</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <includes>META-INF/hack/**</includes>
+                            <outputDirectory>${project.build.directory}/hack-dependencies</outputDirectory>
+                            <overWriteSnapshots>true</overWriteSnapshots>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>compile-hack-sources</id>
+                        <phase>compile</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>${cygwin.home}/bin/bash.exe</executable>
+                            <arguments>
+                                <argument>${project.basedir}/build-cygwin.sh</argument>
+                                <argument>${project.basedir}/src/main/java</argument>
+                                <argument>${project.build.outputDirectory}/META-INF/hack/lib</argument>
+                                <argument>${project.build.directory}/hack-dependency-lib</argument>
+                                <argument>${hack.executable}</argument>
+                                <argument>${hack.fail.on.error}</argument>
+                                <!-- Sources of the dependency closure since Maven does not unpack the optional dependencies of dependencies. Written by PerlPomUpdater (copied by RakuPomsFromPerlCopier, then PhpPomsFromRakuCopier, then HackPomsFromPhpCopier). -->
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/J2SEExceptionLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/VectorThreeDimensionalLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/sound/BasicPlayerJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/sound/NoPlayerJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/BaseSystemJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESBaseJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogJ2SEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/data/file/FileJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/TempJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/geography/map/LayerPlacementLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/TrigJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-extensions/microemu-jsr-135Hack/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/geography/map/GraphBaseJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/TrigBaseLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/sound/SoundJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/NullJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/input/platform/me/TouchJ2MENoneJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/allbinary_src_designpatterns_srcHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/licensing/ClientInfoBaseJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogNoPlatformJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/BaseMathLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/logging/LoggingJ2MEExceptionHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/cache/BaseCacheJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/time/TimeJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/games/ScreenCaptureJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/NullCustomUIPreJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2SEForJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/BaseOperatingSystemJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/BaseHardwareJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/NoHardwareJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/PCResourceLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/statistics/ApplicationStatisticsJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/statistics/ApplicationStatisticsJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/ImageCacheBaseJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/DebugJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/GameResourceNoneJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEForJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/ThreadJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/AnimationResourceJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/RotationAnimationJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/AnimationLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/AllBinaryJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/GroupLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEUtilJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/BasicMathLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/layer/AllBinaryLayerJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/EventJ2MELibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/games/PreGameJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEColorJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/NoSystemJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/ImageCacheJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEExceptionLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/CommonJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-cldcHack/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/ThreadLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/GameAnimationJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/input/TouchScreenJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/input/TouchButtonBaseJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameInputLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLNoneOtherJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLNoneJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/TempBaseJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-midpHack/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/input/TouchButtonJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/logging/LoggingJ2MEAllHackM/src/main/java</argument>
+                                <argument>${hack.dependency.directory}</argument>
+                                <argument>${hack.runtime.directory}</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-source-plugin</artifactId>
+                <version>3.3.1</version>
+                <executions>
+                    <execution>
+                        <id>attach-sources</id>
+                        <goals>
+                            <goal>jar</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+
+    </build>
+
+</project>
+

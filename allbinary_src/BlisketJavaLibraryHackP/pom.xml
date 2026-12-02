@@ -1,0 +1,148 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPHack</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPHack</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryHackM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryHackM</module>        
+
+        <module>../data/DataTableInterfacesHackM</module>
+        
+        <module>../QueueJavaLibraryHackM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryHackM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryHackM</module>
+
+        <module>../JavaUtilLibraryHackM</module>
+        <module>../NullInitInfoJavaLibraryHackM</module>        
+        <module>../InitInfoJavaLibraryHackM</module>
+        <module>../PreLoaderHttpJavaLibraryHackM</module>
+        
+        <module>../TagsBaseJavaLibraryHackM</module>
+        <module>../CustomLoaderJavaLibraryHackM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryHackM</module>
+        <module>../logic/data/file/FileJavaLibraryHackM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryHackM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryHackM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryHackM</module>
+
+        <module>../VisualStyleJavaLibraryHackM</module>
+
+        <module>../ConfigurationJavaLibraryHackM</module>
+
+        <module>../VisualTransformBaseJavaLibraryHackM</module>
+
+        <module>../CategoryBaseJavaLibraryHackM</module>
+        <module>../CategoryJavaLibraryHackM</module>
+
+        <module>../UserJavaLibraryHackM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryHackM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryHackM</module>
+        <module>../PaymentGatewayJavaLibraryHackM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryHackM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryHackM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryHackM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryHackM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryHackM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryHackM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryHackM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryHackM</module>
+        <module>../data/EntityVisualTransformJavaLibraryHackM</module>
+        <module>../data/EntityUserJavaLibraryHackM</module>
+        <module>../data/EntityWorkflowJavaLibraryHackM</module>
+
+        <module>../SMTPConfigurationJavaLibraryHackM</module>
+        <module>../SMTPBaseJavaLibraryHackM</module>
+
+        <module>../VisualTransformJavaLibraryHackM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryHackM</module>
+        <module>../GatewayJavaLibraryHackM</module>
+        
+        <module>../WorkflowBaseJavaLibraryHackM</module>
+        <module>../WorkflowJavaLibraryHackM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryHackM</module>
+        <module>../BlisketPreVOJavaLibraryHackM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryHackM</module>
+
+        <module>../UserCommerceJavaLibraryHackM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryHackM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryHackM</module>
+        <module>../BlisketBaseJavaLibraryHackM</module>
+
+        <module>../logging/LoggingGAEAllHackM</module>
+        <module>../BlisketJavaLibraryHackM</module>
+        
+    </modules>
+
+</project>
+

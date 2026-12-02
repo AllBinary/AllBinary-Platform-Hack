@@ -1,0 +1,54 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\logic\system;
+
+class SoftwareInformation extends \java\lang\Object_ {
+    public dynamic $name = null;
+    public dynamic $shortName = null;
+    public dynamic $version = null;
+    public static bool $jci_SoftwareInformation = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_SoftwareInformation) {
+            return;
+        }
+        self::$jci_SoftwareInformation = true;
+    }
+
+    public function initFields_SoftwareInformation(): this {
+        return $this;
+    }
+    public function jinit_SoftwareInformation_3(dynamic $name, dynamic $version, dynamic $shortName): this {
+        $this->jinit_Object_0();
+        $this->initFields_SoftwareInformation();
+        $this->name = $name;
+        $this->version = $version;
+        $this->shortName = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($shortName)->append_1(\org\allbinary\KotlinUtil::getShortName_0())->toString_0();
+        return $this;
+    }
+    public function getName_0(): dynamic {
+        return $this->name;
+    }
+    public function getVersion_0(): dynamic {
+        return $this->version;
+    }
+    public function toShortString_0(): dynamic {
+        return $this->shortName;
+    }
+    public function toString_0(): dynamic {
+        $NAME = 'Name: ';
+        $VERSION = 'Version: ';
+        $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
+        $stringBuffer->append_1($NAME);
+        $stringBuffer->append_1($this->getName_0());
+        $stringBuffer->append_1(\org\allbinary\string\CommonSeps::getInstance_0()->SPACE);
+        $stringBuffer->append_1($VERSION);
+        $stringBuffer->append_1($this->getVersion_0());
+        return $stringBuffer->toString_0();
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_SoftwareInformation(): void {
+    \org\allbinary\logic\system\SoftwareInformation::jclinit();
+}
+

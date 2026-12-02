@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPHack</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPHack</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryHackM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryHackM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryHackM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryHackM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryHackM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryHackM</module>-->
+        <module>../j2me/PCResourceLibraryHackM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryHackM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryHackM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryHackM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryHackM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryHackM</module>
+        -->
+    </modules>
+
+</project>
+

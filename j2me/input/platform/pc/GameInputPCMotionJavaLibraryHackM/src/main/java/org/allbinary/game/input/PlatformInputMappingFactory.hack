@@ -1,0 +1,55 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\game\input;
+
+class PlatformInputMappingFactory extends \java\lang\Object_ {
+    public dynamic $logUtil = null;
+    public dynamic $inputToGameKeyMapping = null;
+    public static bool $jci_PlatformInputMappingFactory = false;
+    public static dynamic $instance = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_PlatformInputMappingFactory) {
+            return;
+        }
+        self::$jci_PlatformInputMappingFactory = true;
+        self::$instance = (new \org\allbinary\game\input\PlatformInputMappingFactory())->jinit_PlatformInputMappingFactory_0();
+    }
+
+    public function initFields_PlatformInputMappingFactory(): this {
+        $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
+        $this->inputToGameKeyMapping = \org\allbinary\game\input\mapping\PersistentInputMapping::getNullInstance_0();
+        return $this;
+    }
+
+    public function jinit_PlatformInputMappingFactory_0(): this {
+        $this->jinit_Object_0();
+        $this->initFields_PlatformInputMappingFactory();
+        return $this;
+    }
+    public static function getInstance_0(): dynamic {
+        return self::$instance;
+    }
+    public function getPersistentInputMappingInstance_0(): dynamic {
+        try {
+            if ((\JR::same($this->inputToGameKeyMapping, \org\allbinary\game\input\mapping\PersistentInputMapping::getNullInstance_0()))) {
+                $this->inputToGameKeyMapping = (new \org\allbinary\game\input\MotionLaptopGameInputMapping())->jinit_MotionLaptopGameInputMapping_0();
+            }
+        } catch (\Throwable $jxN68221) {
+            $jcN68221 = \JR::caught($jxN68221);
+            if (($jcN68221 is \java\lang\Exception)) {
+                $e = $jcN68221;
+            $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
+            $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
+            } else {
+                throw $jxN68221;
+            }
+        }
+        return $this->inputToGameKeyMapping;
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_PlatformInputMappingFactory(): void {
+    \org\allbinary\game\input\PlatformInputMappingFactory::jclinit();
+}
+

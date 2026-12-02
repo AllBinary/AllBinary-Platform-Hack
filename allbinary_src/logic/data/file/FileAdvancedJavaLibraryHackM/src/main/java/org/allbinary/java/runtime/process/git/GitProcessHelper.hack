@@ -1,0 +1,81 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\java\runtime\process\git;
+
+class GitProcessHelper extends \java\lang\Object_ {
+    public dynamic $trackedStrings = null;
+    public static bool $jci_GitProcessHelper = false;
+    public static dynamic $instance = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_GitProcessHelper) {
+            return;
+        }
+        self::$jci_GitProcessHelper = true;
+        self::$instance = (new \org\allbinary\java\runtime\process\git\GitProcessHelper())->jinit_GitProcessHelper_0();
+    }
+
+    public function initFields_GitProcessHelper(): this {
+        $this->trackedStrings = \org\allbinary\logic\io\file\directory\TrackedStrings::getInstance_0();
+        return $this;
+    }
+    public static function getInstance_0(): dynamic {
+        return self::$instance;
+    }
+    public function jinit_GitProcessHelper_0(): this {
+        $this->jinit_Object_0();
+        $this->initFields_GitProcessHelper();
+        $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
+        $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
+        $THIS_IS_SLOW = 'This is slow consider path exclusion instead';
+        $logUtil->putF_3($THIS_IS_SLOW, $this, $commonStrings->CONSTRUCTOR);
+        return $this;
+    }
+    public function trackedFiles_2(dynamic $rootAsString, dynamic $pathspec): dynamic {
+        return $this->trackedFiles_3($rootAsString, $pathspec, '.java');
+    }
+    public function trackedFiles_3(dynamic $rootAsString, dynamic $pathspec, dynamic $suffix): dynamic {
+        $process = (new \org\allbinary\java\runtime\process\git\ProcessBuilder())->jinit_ProcessBuilder_7($this->trackedStrings->GIT_COMMAND, $this->trackedStrings->CHANGE_DIRECTORY_OPTION, $rootAsString, $this->trackedStrings->LIST_FILES_COMMAND, $this->trackedStrings->SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE, $this->trackedStrings->PATHSPEC_SEPARATOR, $pathspec)->redirectError_1(\org\allbinary\java\runtime\process\git\ProcessBuilder::$Redirect->INHERIT)->start_0();
+        $output = $process->getInputStream_0()->readAllBytes_0();
+        $exitCode = $process->waitFor_0();
+        if (($exitCode != 0)) {
+            throw \JR::t((new \java\lang\IllegalStateException())->jinit_IllegalStateException_1((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('git ls-files failed for ')->append_1($rootAsString)->append_1(' with exit code ')->appendint_1($exitCode)->toString_0()));
+        }
+        $files = (new \java\util\ArrayList())->jinit_ArrayList_0();
+        $start = 0;
+        $relativePath = \JR::nul();
+        $index = 0;
+        for (; ($index < \JR::alen($output)); $index = \JR::i32($index + 1)) {
+            if (($output->a[$index] == 0)) {
+                $relativePath = \JR::newString($output, $start, \JR::i32($index - $start), \java\nio\charset\StandardCharsets::$UTF_8);
+                if (\JS::endsWith_1($relativePath, $suffix)) {
+                    $files->add_1($relativePath);
+                }
+                $start = \JR::i32($index + 1);
+            }
+        }
+        return $files;
+    }
+    public function isTracked_1(dynamic $file): bool {
+        try {
+            $nativeFile = \org\allbinary\logic\io\file\AbFileNativeUtil::get_1($file);
+            $parentFile = $nativeFile->getParentFile_0();
+            $process = (new \org\allbinary\java\runtime\process\git\ProcessBuilder())->jinit_ProcessBuilder_7($this->trackedStrings->GIT_COMMAND, $this->trackedStrings->CHANGE_DIRECTORY_OPTION, $parentFile->getPath_0(), $this->trackedStrings->LIST_FILES_COMMAND, $this->trackedStrings->ERROR_UNMATCH_OPTION, $this->trackedStrings->PATHSPEC_SEPARATOR, $nativeFile->getName_0())->redirectErrorStream_1(true)->start_0();
+            $process->getInputStream_0()->readAllBytes_0();
+            return ($process->waitFor_0() == 0);
+        } catch (\Throwable $jxN78892) {
+            $jcN78892 = \JR::caught($jxN78892);
+            if (($jcN78892 is \java\lang\Exception)) {
+                $e = $jcN78892;
+            return false;
+            } else {
+                throw $jxN78892;
+            }
+        }
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_GitProcessHelper(): void {
+    \org\allbinary\java\runtime\process\git\GitProcessHelper::jclinit();
+}
+

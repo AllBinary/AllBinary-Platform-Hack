@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMHack</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMHack</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryHackM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryHackM</module>
+        <!--
+        <module>../../../../working_thirdparty/security/BouncyCastleDESJavaLibraryHackM</module>
+        <module>../../../../working_thirdparty/communication/XmlRpc/XmlRpcJavaLibraryHackM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryHackM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryHackM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryHackM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryHackM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryHackM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryHackM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryHackM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryHackM</module>
+
+        <module>../../DebugJavaLibraryHackM</module>             
+        <module>../../ResourceLibraryHackM</module>
+        <module>../../ResourceJ2MEJavaLibraryHackM</module>
+        <!--<module>../../AndroidResourceLibraryHackM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryHackM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryHackM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryHackM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryHackM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryHackM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryHackM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryHackM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryHackM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryHackM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryHackM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryHackM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryHackM</module>
+
+        <module>../../games/GameInputLibraryHackM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryHackM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryHackM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryHackM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryHackM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryHackM</module>   
+        <module>../../games/GameConfigurationJavaLibraryHackM</module>
+
+        <module>../../games/GameIntermissionLibraryHackM</module>
+
+        <module>../../GroupLibraryHackM</module>
+
+        <module>../../input/NoSensorJavaLibraryHackM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryHackM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryHackM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryHackM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryHackM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryHackM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryHackM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryHackM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryHackM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryHackM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryHackM</module>
+        <module>../../input/MotionGestureJavaLibraryHackM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryHackM</module>
+
+        <module>../../games/GameInputPersistanceLibraryHackM</module>
+        <module>../../games/GameInputNoPersistanceLibraryHackM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryHackM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryHackM</module>
+        <module>../../input/NoGyroSensorJavaLibraryHackM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryHackM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryHackM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryHackM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryHackM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryHackM</module>
+        <module>../../media/sound/SoundJ2MELibraryHackM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryHackM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryHackM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryHackM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryHackM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryHackM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryHackM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryHackM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryHackM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryHackM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryHackM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryHackM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryHackM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryHackM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryHackM</module>
+        <module>../../games/GameResourceJavaLibraryHackM</module>
+        <module>../../games/GameSoundsJavaLibraryHackM</module>
+
+        <module>../../input/TouchInputLibraryHackP</module>
+
+        <module>../../media/MediaDataHackM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryHackM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryHackM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryHackM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryHackM</module>
+
+        <module>../../FullScreenNoneJavaLibraryHackM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryHackM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryHackM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryHackM</module>
+
+        <module>../../lib/TrigJ2MELibraryHackM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryHackM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryHackM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryHackM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryHackM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryHackM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryHackM</module>
+
+        <module>../GameNotificationJavaLibraryHackM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryHackM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryHackM</module>
+        <module>../SWTJavaLibraryHackM</module>
+        <module>../GameJ2MELibraryHackM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOHackM</module>
+        -->
+    
+    </modules>
+
+</project>
+

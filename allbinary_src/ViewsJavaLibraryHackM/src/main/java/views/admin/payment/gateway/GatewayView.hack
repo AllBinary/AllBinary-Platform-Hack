@@ -1,0 +1,53 @@
+// Generated Code Do Not Modify
+namespace views\admin\payment\gateway;
+
+class GatewayView extends \views\admin\payment\gateway\PaymentGatewayViewAbstract {
+    public dynamic $logUtil = null;
+    public static bool $jci_GatewayView = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_GatewayView) {
+            return;
+        }
+        self::$jci_GatewayView = true;
+    }
+
+    public function initFields_GatewayView(): this {
+        $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
+        return $this;
+    }
+    public function jinit_GatewayView_1(dynamic $transformInfoInterface): this {
+        $this->jinit_PaymentGatewayViewAbstract_1($transformInfoInterface);
+        $this->initFields_GatewayView();
+        return $this;
+    }
+    public function getFormData_1(dynamic $request): void {
+        parent::getFormData_1($request);
+        if (\org\allbinary\logic\string\StringValidationUtil::getInstance_0()->isEmpty_1($this->getPaymentGatewayPrimaryKey_0()->getName_0())) {
+            $this->getPaymentGatewayPrimaryKey_0()->setName_1($this->getWeblisketSession_0()->getPaymentMethod_0());
+        }
+    }
+    public function view_0(): dynamic {
+        try {
+            $paymentGatewayInterface = \org\allbinary\data\tables\user\commerce\money\payment\gateway\PaymentGatewayEntityFactory::getInstance_0()->getPaymentGatewayInterface_2($this->getPaymentGatewayPrimaryKey_0()->getStoreName_0(), \org\allbinary\business\user\commerce\money\payment\types\BasicPaymentTypeUtil::getInstance_0()->get_1($this->getPaymentGatewayPrimaryKey_0()->getName_0()));
+            return (new \views\admin\payment\gateway\PaymentGatewayComponent())->jinit_PaymentGatewayComponent_2($this->getTransformInfoInterface_0(), $paymentGatewayInterface)->view_0();
+        } catch (\Throwable $jxN71467) {
+            $jcN71467 = \JR::caught($jxN71467);
+            if (($jcN71467 is \java\lang\Exception)) {
+                $e = $jcN71467;
+            if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
+                $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'edit()', $e);
+            }
+            throw \JR::t($e);
+            } else {
+                throw $jxN71467;
+            }
+        }
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_GatewayView(): void {
+    \views\admin\payment\gateway\GatewayView::jclinit();
+}
+

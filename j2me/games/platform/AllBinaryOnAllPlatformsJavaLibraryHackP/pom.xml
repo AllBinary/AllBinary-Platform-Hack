@@ -1,0 +1,71 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>AllBinaryOnAllPlatformsJavaLibraryPOMHack</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>AllBinaryOnAllPlatformsJavaLibraryPOMHack</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        <module>../j2me/HTMLForJ2MEJavaLibraryHackM</module>
+        -->
+        
+        <module>../../../games/PreGameJ2MEJavaLibraryHackP</module>
+        <module>../../GameJ2MELibraryHackP</module>
+        <module>../../CombatGameJavaLibraryPOHackM</module>
+        <module>../../AdvancedCombatGameJavaLibraryHackP</module>
+        
+        <module>../j2me/AllBinaryOnJ2MEBasePlatformJavaLibraryHackM</module>
+        
+        <module>../j2me/AllBinaryOnJ2MEPlatformJavaLibraryHackM</module>
+        
+        <module>../j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryHackM</module>
+        
+        <!--
+        <module>../j2se/AllBinaryOnJ2SEPlatformJavaLibraryHackM</module>
+        
+        <module>../html/AllBinaryOnHTMLBasePlatformJavaLibraryHackM</module>
+        <module>../html/AllBinaryOnHTMLPlatformJavaLibraryHackM</module>
+
+        <module>../android/AllBinaryOnAndroidBasePlatformJavaLibraryHackM</module>
+        <module>../android/AllBinaryOnAndroidBasePlatformDependenciesJavaLibraryHackM</module>
+        <module>../android/AllBinaryOnAndroidPlatformJavaLibraryHackM</module>
+        <module>../android/AllBinaryOnAndroidPlatformDependenciesJavaLibraryHackM</module>
+        
+        -->
+        
+        <module>../AllBinaryOptionalBasePlatformJavaLibraryHackM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>

@@ -1,0 +1,29 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\graphics\form\item;
+
+class ChoiceGroupItem extends \java\lang\Object_ {
+    public static bool $jci_ChoiceGroupItem = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_ChoiceGroupItem) {
+            return;
+        }
+        self::$jci_ChoiceGroupItem = true;
+    }
+
+    public function initFields_ChoiceGroupItem(): this {
+        return $this;
+    }
+
+    public function jinit_ChoiceGroupItem_0(): this {
+        $this->jinit_Object_0();
+        $this->initFields_ChoiceGroupItem();
+        return $this;
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_ChoiceGroupItem(): void {
+    \org\allbinary\graphics\form\item\ChoiceGroupItem::jclinit();
+}
+

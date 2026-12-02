@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMHack</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMHack</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryHackM</module>
+        <module>../TempBaseJavaLibraryHackM</module>
+        
+        <module>../../allbinary_src/LogHackM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcHackM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryHackM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryHackM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryHackM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryHackM</module>
+
+        <module>../ExceptionHTMLJavaLibraryHackM</module>
+        <module>../J2MEExceptionLibraryHackM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryHackM</module>
+        <module>../J2MEUtilJavaLibraryHackM</module>
+        <module>../J2MEColorJavaLibraryHackM</module>
+        <module>../EventJ2MELibraryHackM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryHackM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryHackM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryHackM</module>
+<!--        <module>../../allbinary_src/LogAndroidJavaLibraryHackM</module>-->
+        <module>../logging/LoggingNoneHackM</module>
+        <module>../logging/LoggingJ2MEAllHackM</module>
+        <module>../logging/LoggingJ2MEExceptionHackM</module>
+        <!--<module>../logging/LoggingAndroidAllHackM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionHackM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryHackM</module>
+        
+        <module>../lib/BaseMathLibraryHackM</module>
+        <module>../lib/BasicMathLibraryHackM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryHackM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryHackM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryHackM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryHackM</module>
+        <module>../time/TimeJavaLibraryHackM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryHackM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryHackM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryHackM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryHackM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryHackM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOHackM</module>
+
+        <module>../lib/TrigBaseLibraryHackM</module>
+
+    </modules>
+
+</project>
+

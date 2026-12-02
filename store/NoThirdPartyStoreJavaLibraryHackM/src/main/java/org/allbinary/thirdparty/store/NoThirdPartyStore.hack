@@ -1,0 +1,31 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\thirdparty\store;
+
+class NoThirdPartyStore extends \org\allbinary\thirdparty\store\ThirdPartyStore {
+    public static bool $jci_NoThirdPartyStore = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_NoThirdPartyStore) {
+            return;
+        }
+        self::$jci_NoThirdPartyStore = true;
+    }
+
+    public function initFields_NoThirdPartyStore(): this {
+        return $this;
+    }
+    public function jinit_NoThirdPartyStore_0(): this {
+        $this->jinit_ThirdPartyStore_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
+        $this->initFields_NoThirdPartyStore();
+        return $this;
+    }
+    public function authorize_1(dynamic $clientInformationInterface): void {
+        $this->setAuthorized_1(true);
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_NoThirdPartyStore(): void {
+    \org\allbinary\thirdparty\store\NoThirdPartyStore::jclinit();
+}
+

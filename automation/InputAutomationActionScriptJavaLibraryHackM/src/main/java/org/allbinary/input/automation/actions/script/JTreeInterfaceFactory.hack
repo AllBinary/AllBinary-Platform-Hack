@@ -1,0 +1,41 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\input\automation\actions\script;
+
+class JTreeInterfaceFactory extends \java\lang\Object_ {
+    public dynamic $jTreeInterface = null;
+    public static bool $jci_JTreeInterfaceFactory = false;
+    public static dynamic $instance = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_JTreeInterfaceFactory) {
+            return;
+        }
+        self::$jci_JTreeInterfaceFactory = true;
+        self::$instance = (new \org\allbinary\input\automation\actions\script\JTreeInterfaceFactory())->jinit_JTreeInterfaceFactory_0();
+    }
+
+    public function initFields_JTreeInterfaceFactory(): this {
+        return $this;
+    }
+
+    public function jinit_JTreeInterfaceFactory_0(): this {
+        $this->jinit_Object_0();
+        $this->initFields_JTreeInterfaceFactory();
+        return $this;
+    }
+    public static function getInstance_0(): dynamic {
+        return self::$instance;
+    }
+    public function set_1(dynamic $jTreeInterface): void {
+        $this->jTreeInterface = $jTreeInterface;
+    }
+    public function getJTreeInterface_0(): dynamic {
+        return $this->jTreeInterface;
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_JTreeInterfaceFactory(): void {
+    \org\allbinary\input\automation\actions\script\JTreeInterfaceFactory::jclinit();
+}
+

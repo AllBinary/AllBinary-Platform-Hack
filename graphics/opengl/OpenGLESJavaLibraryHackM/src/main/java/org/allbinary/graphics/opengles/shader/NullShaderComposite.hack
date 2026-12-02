@@ -1,0 +1,57 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\graphics\opengles\shader;
+
+class NullShaderComposite extends \org\allbinary\graphics\opengles\shader\ShaderComposite {
+    public static bool $jci_NullShaderComposite = false;
+    public static dynamic $instance = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_NullShaderComposite) {
+            return;
+        }
+        self::$jci_NullShaderComposite = true;
+        self::$instance = (new \org\allbinary\graphics\opengles\shader\NullShaderComposite_NullShaderComposite_Anon_instance_1())->jinit_NullShaderComposite_NullShaderComposite_Anon_instance_1_8(\org\allbinary\graphics\opengles\OpenGLCapabilities::getInstance_0()->VERSION_2_0, \JR::arr(vec[(new \org\allbinary\graphics\opengles\shader\Shader())->jinit_Shader_0(), (new \org\allbinary\graphics\opengles\shader\Shader())->jinit_Shader_0()]), \org\allbinary\graphics\opengles\shader\CompositeShaderUpdater::getInstance_0(), \org\allbinary\graphics\opengles\shader\ShaderInitializer::getInstance_0(), \org\allbinary\graphics\opengles\shader\ModelViewProjection::getInstance_0(), \org\allbinary\graphics\opengles\NullOpenGLProcessorFactory::getInstance_0(), \org\allbinary\graphics\opengles\NullOpenGLProcessorFactory::getInstance_0(), \org\allbinary\graphics\opengles\NullOpenGLProcessorFactory::getInstance_0());
+    }
+
+    public function initFields_NullShaderComposite(): this {
+        return $this;
+    }
+    public static function getInstance_0(): dynamic {
+        return self::$instance;
+    }
+    public function jinit_NullShaderComposite_8(dynamic $requiresOpenGLVersion, dynamic $shaderArray, dynamic $compositeShaderUpdater, dynamic $shaderInitializer, dynamic $modelViewProjection, dynamic $colorOpenGLProcessor, dynamic $vertexOpenGLProcessor, dynamic $disableProgramShaderOpenGLProcessor): this {
+        $this->jinit_ShaderComposite_8($requiresOpenGLVersion, $shaderArray, $compositeShaderUpdater, $shaderInitializer, $modelViewProjection, $colorOpenGLProcessor, $vertexOpenGLProcessor, $disableProgramShaderOpenGLProcessor);
+        $this->initFields_NullShaderComposite();
+        $this->useProgramShaderOpenGLProcessor = \org\allbinary\graphics\opengles\NullOpenGLProcessorFactory::getInstance_0();
+        return $this;
+    }
+}
+
+class NullShaderComposite_NullShaderComposite_Anon_instance_1 extends \org\allbinary\graphics\opengles\shader\NullShaderComposite {
+    public static bool $jci_NullShaderComposite_NullShaderComposite_Anon_instance_1 = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_NullShaderComposite_NullShaderComposite_Anon_instance_1) {
+            return;
+        }
+        self::$jci_NullShaderComposite_NullShaderComposite_Anon_instance_1 = true;
+    }
+
+    public function initFields_NullShaderComposite_NullShaderComposite_Anon_instance_1(): this {
+        return $this;
+    }
+        public function jinit_NullShaderComposite_NullShaderComposite_Anon_instance_1_8(dynamic $jarg0, dynamic $jarg1, dynamic $jarg2, dynamic $jarg3, dynamic $jarg4, dynamic $jarg5, dynamic $jarg6, dynamic $jarg7): this {
+            $this->jinit_NullShaderComposite_8($jarg0, $jarg1, $jarg2, $jarg3, $jarg4, $jarg5, $jarg6, $jarg7);
+            $this->initFields_NullShaderComposite_NullShaderComposite_Anon_instance_1();
+            return $this;
+        }
+        public function init_1(dynamic $gl): void {
+        }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_NullShaderComposite(): void {
+    \org\allbinary\graphics\opengles\shader\NullShaderComposite::jclinit();
+    \org\allbinary\graphics\opengles\shader\NullShaderComposite_NullShaderComposite_Anon_instance_1::jclinit();
+}
+

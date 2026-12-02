@@ -1,0 +1,22 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\logic\util\visitor;
+
+interface VisitorInterface {
+}
+
+class VisitorInterface_jstatics {
+    public static bool $jci_VisitorInterface = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_VisitorInterface) {
+            return;
+        }
+        self::$jci_VisitorInterface = true;
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_VisitorInterface(): void {
+    \org\allbinary\logic\util\visitor\VisitorInterface_jstatics::jclinit();
+}
+

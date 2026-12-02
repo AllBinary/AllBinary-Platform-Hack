@@ -1,0 +1,49 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\input\motion\button;
+
+class NoBuildingSelectedTouchButtonsBuilder extends \org\allbinary\input\motion\button\BaseTouchInput {
+    public dynamic $logUtil = null;
+    public static bool $jci_NoBuildingSelectedTouchButtonsBuilder = false;
+
+    public static function jclinit(): void {
+        if (self::$jci_NoBuildingSelectedTouchButtonsBuilder) {
+            return;
+        }
+        self::$jci_NoBuildingSelectedTouchButtonsBuilder = true;
+    }
+
+    public function initFields_NoBuildingSelectedTouchButtonsBuilder(): this {
+        $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
+        return $this;
+    }
+
+    public function jinit_NoBuildingSelectedTouchButtonsBuilder_0(): this {
+        $this->jinit_BaseTouchInput_0();
+        $this->initFields_NoBuildingSelectedTouchButtonsBuilder();
+        return $this;
+    }
+    public function getList_0(): dynamic {
+        try {
+            $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->CONSTRUCTOR);
+            $list = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
+            $list->addAllList_1((new \org\allbinary\input\motion\button\BasicTouchButtonsBuilder())->jinit_BasicTouchButtonsBuilder_0()->getList_0());
+            $list->addAllList_1((new \org\allbinary\input\motion\button\BuildingScrollTouchButtonsBuilder())->jinit_BuildingScrollTouchButtonsBuilder_0()->getList_0());
+            return $list;
+        } catch (\Throwable $jxN67930) {
+            $jcN67930 = \JR::caught($jxN67930);
+            if (($jcN67930 is \java\lang\Exception)) {
+                $e = $jcN67930;
+            $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
+            return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
+            } else {
+                throw $jxN67930;
+            }
+        }
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_NoBuildingSelectedTouchButtonsBuilder(): void {
+    \org\allbinary\input\motion\button\NoBuildingSelectedTouchButtonsBuilder::jclinit();
+}
+

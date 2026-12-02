@@ -1,0 +1,35 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\game\input\mapping\event;
+
+class NullInputMappingEventListener extends \java\lang\Object_ implements \org\allbinary\game\input\mapping\event\InputMappingEventListenerInterface {
+    public static bool $jci_NullInputMappingEventListener = false;
+    public static dynamic $NULL_INPUT_MAPPING_EVENT_LISTENER = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_NullInputMappingEventListener) {
+            return;
+        }
+        self::$jci_NullInputMappingEventListener = true;
+        self::$NULL_INPUT_MAPPING_EVENT_LISTENER = (new \org\allbinary\game\input\mapping\event\NullInputMappingEventListener())->jinit_NullInputMappingEventListener_0();
+    }
+
+    public function initFields_NullInputMappingEventListener(): this {
+        return $this;
+    }
+
+    public function jinit_NullInputMappingEventListener_0(): this {
+        $this->jinit_Object_0();
+        $this->initFields_NullInputMappingEventListener();
+        return $this;
+    }
+    public function onInputMappingEvent_1(dynamic $inputMappingEvent): void {
+    }
+    public function onEvent_1(dynamic $eventObject): void {
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_NullInputMappingEventListener(): void {
+    \org\allbinary\game\input\mapping\event\NullInputMappingEventListener::jclinit();
+}
+

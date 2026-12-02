@@ -1,0 +1,36 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\emulator\swt;
+
+class SWTRunnableProcessor extends \org\allbinary\emulator\swt\SWTProcessor {
+    public static bool $jci_SWTRunnableProcessor = false;
+    public static dynamic $instanceR = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_SWTRunnableProcessor) {
+            return;
+        }
+        self::$jci_SWTRunnableProcessor = true;
+        self::$instanceR = (new \org\allbinary\emulator\swt\SWTRunnableProcessor())->jinit_SWTRunnableProcessor_0();
+    }
+
+    public function initFields_SWTRunnableProcessor(): this {
+        return $this;
+    }
+
+    public function jinit_SWTRunnableProcessor_0(): this {
+        $this->jinit_SWTProcessor_0();
+        $this->initFields_SWTRunnableProcessor();
+        return $this;
+    }
+    public static function getInstance_0(): dynamic {
+        return self::$instanceR;
+    }
+    public function process_1(dynamic $display): void {
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_SWTRunnableProcessor(): void {
+    \org\allbinary\emulator\swt\SWTRunnableProcessor::jclinit();
+}
+

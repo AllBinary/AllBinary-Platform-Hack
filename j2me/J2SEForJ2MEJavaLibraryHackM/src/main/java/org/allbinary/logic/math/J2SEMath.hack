@@ -1,0 +1,43 @@
+// Generated Code Do Not Modify
+namespace org\allbinary\logic\math;
+
+class J2SEMath extends \java\lang\Object_ {
+    public static bool $jci_J2SEMath = false;
+    public static dynamic $instance = null;
+
+    public static function jclinit(): void {
+        if (self::$jci_J2SEMath) {
+            return;
+        }
+        self::$jci_J2SEMath = true;
+        self::$instance = (new \org\allbinary\logic\math\J2SEMath())->jinit_J2SEMath_0();
+    }
+
+    public function initFields_J2SEMath(): this {
+        return $this;
+    }
+
+    public function jinit_J2SEMath_0(): this {
+        $this->jinit_Object_0();
+        $this->initFields_J2SEMath();
+        return $this;
+    }
+    public static function getInstance_0(): dynamic {
+        return self::$instance;
+    }
+    public function round_1(num $value): int {
+        return \java\lang\Math::round_1($value);
+    }
+    public function abs_1(num $value): num {
+        return ((($value < 0.0)) ? (-$value) : $value);
+    }
+    public function absdouble_1(num $value): num {
+        return ((($value < 0.0)) ? (-$value) : $value);
+    }
+}
+
+<<__DynamicallyCallable>>
+function jclinit_J2SEMath(): void {
+    \org\allbinary\logic\math\J2SEMath::jclinit();
+}
+
