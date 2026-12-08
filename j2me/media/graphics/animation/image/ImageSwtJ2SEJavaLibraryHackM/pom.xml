@@ -165,11 +165,21 @@
         </dependency>
 -->
 
+        <!-- The SWT jar has no Hack sources so the NoSWT org.eclipse.swt.widgets.Display stub is used like Lua and Go (PlannedLanguageSwtPomFixer) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryHack</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+        </dependency>
+<!-- PlannedLanguageSwtPomFixer: the SWT jar has no planned language version
         <dependency>
             <groupId>org.eclipse.swt</groupId>
             <artifactId>org.eclipse.swt.win32.win32.x86_64Hack</artifactId>
             <version>4.4.2.0</version>
         </dependency>
+        -->
 
 <!--    
         <dependency>
@@ -336,7 +346,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/CommonJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/TempBaseJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/graphics/swt/org.eclipse.swt.win32.win32.x86_64/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-javase-swtHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJavaLibraryHackM/src/main/java</argument>

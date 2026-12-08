@@ -66,7 +66,7 @@ class DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor extends \org\a
         \java\lang\System::$out->println_1(((\JR::s($filePath) . ' is Tracked: ') . \JR::bstr($result)));
     }
     public function visit_1_Any(dynamic $a1): dynamic {
-        return parent::visit_1_Any($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'visit_1_Any'))->invoke($this, $a1));
     }
     public function visit_1(dynamic $a1): dynamic {
         if (\JR::isA($a1, 'AbFile')) {

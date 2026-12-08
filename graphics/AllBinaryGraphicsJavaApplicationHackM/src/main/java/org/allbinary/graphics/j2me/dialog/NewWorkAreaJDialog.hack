@@ -43,13 +43,13 @@ class NewWorkAreaJDialog extends \javax\swing\JDialog {
             $this->getContentPane_0()->add_1($this->ySizeJTextField);
             $this->getContentPane_0()->add_1($submitButton);
             $this->show_0();
-        } catch (\Throwable $jxN77235) {
-            $jcN77235 = \JR::caught($jxN77235);
-            if (($jcN77235 is \java\lang\Exception)) {
-                $e = $jcN77235;
+        } catch (\Throwable $jxN77221) {
+            $jcN77221 = \JR::caught($jxN77221);
+            if (($jcN77221 is \java\lang\Exception)) {
+                $e = $jcN77221;
             throw \JR::t($e);
             } else {
-                throw $jxN77235;
+                throw $jxN77221;
             }
         }
         return $this;
@@ -66,13 +66,13 @@ class NewWorkAreaJDialog extends \javax\swing\JDialog {
             $workAreaJPanel->setLayout_1((new \org\allbinary\graphics\j2me\dialog\GridLayout())->jinit_GridLayout_2(1, 1));
             $this->parent->add_1($workAreaJPanel);
             $this->dispose_0();
-        } catch (\Throwable $jxN78126) {
-            $jcN78126 = \JR::caught($jxN78126);
-            if (($jcN78126 is \java\lang\Exception)) {
-                $e = $jcN78126;
+        } catch (\Throwable $jxN78112) {
+            $jcN78112 = \JR::caught($jxN78112);
+            if (($jcN78112 is \java\lang\Exception)) {
+                $e = $jcN78112;
             throw \JR::t($e);
             } else {
-                throw $jxN78126;
+                throw $jxN78112;
             }
         }
     }
@@ -87,12 +87,12 @@ class NewWorkAreaJDialog extends \javax\swing\JDialog {
     public static function main_1(dynamic $args): void {
         try {
             (new \org\allbinary\graphics\j2me\dialog\NewWorkAreaJDialog())->jinit_NewWorkAreaJDialog_4((new \org\allbinary\graphics\j2me\MyFrame())->jinit_MyFrame_0(), true, (new \org\allbinary\graphics\j2me\dialog\Dimension())->jinit_Dimension_2(100, 100), 'testing')->show_0();
-        } catch (\Throwable $jxN78798) {
-            $jcN78798 = \JR::caught($jxN78798);
-            if (($jcN78798 is \java\lang\Exception)) {
-                $e = $jcN78798;
+        } catch (\Throwable $jxN78784) {
+            $jcN78784 = \JR::caught($jxN78784);
+            if (($jcN78784 is \java\lang\Exception)) {
+                $e = $jcN78784;
             } else {
-                throw $jxN78798;
+                throw $jxN78784;
             }
         }
     }
@@ -121,12 +121,12 @@ class NewWorkAreaJDialog_NewWorkAreaJDialog_Anon_init_1 extends \java\lang\Objec
         public function actionPerformed_1(dynamic $evt): void {
             try {
                 $this->jouter->disposeNewDialog_0();
-            } catch (\Throwable $jxN79058) {
-                $jcN79058 = \JR::caught($jxN79058);
-                if (($jcN79058 is \java\lang\Exception)) {
-                    $e = $jcN79058;
+            } catch (\Throwable $jxN79044) {
+                $jcN79044 = \JR::caught($jxN79044);
+                if (($jcN79044 is \java\lang\Exception)) {
+                    $e = $jcN79044;
                 } else {
-                    throw $jxN79058;
+                    throw $jxN79044;
                 }
             }
         }

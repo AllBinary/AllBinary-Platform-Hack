@@ -82,7 +82,7 @@ class BasicEmailQueue extends \org\allbinary\logic\util\queue\BasicQueue impleme
         }
     }
     public function offer_1_Any(dynamic $a1): bool {
-        return parent::offer_1($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'offer_1'))->invoke($this, $a1));
     }
     public function offer_1(dynamic $a1): bool {
         if (\JR::isA($a1, 'EmailInterface')) {
@@ -91,7 +91,7 @@ class BasicEmailQueue extends \org\allbinary\logic\util\queue\BasicQueue impleme
         return $this->offer_1_Any($a1);
     }
     public function remove_1_Any(dynamic $a1): void {
-        parent::remove_1($a1);
+        (new \ReflectionMethod(parent::class, 'remove_1'))->invoke($this, $a1);
     }
     public function remove_1(dynamic $a1): void {
         if (\JR::isA($a1, 'EmailInterface')) {

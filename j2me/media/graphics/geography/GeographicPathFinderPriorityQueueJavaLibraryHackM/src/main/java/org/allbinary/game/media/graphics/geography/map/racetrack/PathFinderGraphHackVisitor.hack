@@ -38,7 +38,7 @@ class PathFinderGraphHackVisitor extends \org\allbinary\game\media\graphics\geog
         return false;
     }
     public function visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList(dynamic $a1, dynamic $a2, dynamic $a3): void {
-        parent::visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList($a1, $a2, $a3);
+        (new \ReflectionMethod(parent::class, 'visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList'))->invoke($this, $a1, $a2, $a3);
     }
     public function visit_3(dynamic $a1, dynamic $a2, dynamic $a3): void {
         if (\JR::isA($a1, 'SimpleWeightedGraph') && \JR::isA($a2, 'BasicArrayList') && \JR::isA($a3, 'BasicArrayList')) {
@@ -50,7 +50,7 @@ class PathFinderGraphHackVisitor extends \org\allbinary\game\media\graphics\geog
         $this->visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList($a1, $a2, $a3); return;
     }
     public function isValid_1_GraphPath(dynamic $a1): bool {
-        return parent::isValid_1_GraphPath($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'isValid_1_GraphPath'))->invoke($this, $a1));
     }
     public function isValid_1(dynamic $a1): bool {
         if (\JR::isA($a1, 'GraphPath')) {

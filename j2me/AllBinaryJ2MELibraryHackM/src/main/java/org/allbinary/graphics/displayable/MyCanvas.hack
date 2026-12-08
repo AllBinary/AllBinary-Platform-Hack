@@ -137,7 +137,7 @@ class MyCanvas extends \javax\microedition\lcdui\Canvas implements \org\allbinar
     public function nextSong_3(dynamic $nextSongSound, int $leftVolume, int $rightVolume): void {
     }
     public function draw_1_GL(dynamic $a1): void {
-        parent::draw_1($a1);
+        (new \ReflectionMethod(parent::class, 'draw_1'))->invoke($this, $a1);
     }
     public function draw_1(dynamic $a1): void {
         if (\JR::isA($a1, 'Graphics')) {

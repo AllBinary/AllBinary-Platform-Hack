@@ -50,13 +50,13 @@ class ImageTool_ImageTool_Anon_main_1 extends \org\allbinary\thread\ARunnable {
             try {
                 $logUtil->putF_3($commonStrings->START, $this, $commonStrings->RUN);
                 (new \org\allbinary\image\gui\ImageToolJFrame())->jinit_ImageToolJFrame_0()->setVisible_1(true);
-            } catch (\Throwable $jxN68215) {
-                $jcN68215 = \JR::caught($jxN68215);
-                if (($jcN68215 is \java\lang\Exception)) {
-                    $e = $jcN68215;
+            } catch (\Throwable $jxN68201) {
+                $jcN68201 = \JR::caught($jxN68201);
+                if (($jcN68201 is \java\lang\Exception)) {
+                    $e = $jcN68201;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN68215;
+                    throw $jxN68201;
                 }
             }
         }

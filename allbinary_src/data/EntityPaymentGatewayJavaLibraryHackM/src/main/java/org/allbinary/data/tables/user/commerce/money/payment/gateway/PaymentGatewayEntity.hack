@@ -61,7 +61,7 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             $time = \JR::newString(\JN::toString_0(\JR::box('Long', $calendar->getTimeInMillis_0())));
             $paymentGatewayInterface->setLastModified_1($time);
             $whereKeyValuePairs = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-            $whereKeyValuePairs->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $paymentGatewayInterface->getStoreName_0());
+            $whereKeyValuePairs->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $paymentGatewayInterface->getStoreName_0());
             $whereKeyValuePairs->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $paymentGatewayInterface->getName_0());
             if (($whereKeyValuePairs->get_1(\org\allbinary\business\entry\EntryData::getInstance_0()->TIMECREATED) !== null)) {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Don\'t update TimeCreated for update'));
@@ -87,7 +87,7 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
         try {
             $paymentGatewayHashMap = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
             $whereKeyAndValue = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-            $whereKeyAndValue->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
+            $whereKeyAndValue->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
             $whereKeyAndValue->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $paymentType->getName_0());
             $paymentGatewayHashMap = parent::getRow_1($whereKeyAndValue);
             if (($paymentGatewayHashMap !== null)) {
@@ -138,7 +138,7 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
     public function findPaymentTypeVectorByStore_1(dynamic $storeName): dynamic {
         try {
             $paymentGatewayNameVector = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
-            $paymentGatewayNameVector = parent::getColumnWhere_3(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), \JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
+            $paymentGatewayNameVector = parent::getColumnWhere_3(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), \JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
             if (($paymentGatewayNameVector !== null)) {
                 $paymentGatewayVector = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
                 $size = $paymentGatewayNameVector->size_0();
@@ -171,7 +171,7 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
     public function remove_2(dynamic $storeName, dynamic $paymentType): void {
         try {
             $whereHashMap = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-            $whereHashMap->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
+            $whereHashMap->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
             $whereHashMap->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $paymentType->getName_0());
             parent::deleteWhere_1($whereHashMap);
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {

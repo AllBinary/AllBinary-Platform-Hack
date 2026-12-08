@@ -29,7 +29,7 @@ class NullOutputStream extends \java\io\OutputStream {
     public function close_0(): void {
     }
     public function write_1_byteA(dynamic $a1): void {
-        parent::write_1_byteA($a1);
+        (new \ReflectionMethod(parent::class, 'write_1_byteA'))->invoke($this, $a1);
     }
     public function write_1(mixed $a1): void {
         if (\JR::isInt($a1)) {

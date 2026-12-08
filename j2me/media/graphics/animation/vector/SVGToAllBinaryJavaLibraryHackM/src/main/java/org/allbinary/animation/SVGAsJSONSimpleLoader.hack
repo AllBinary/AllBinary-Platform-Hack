@@ -87,13 +87,13 @@ class SVGAsJSONSimpleLoader extends \java\lang\Object_ {
                 }
             }
             return $this->toPoints_1($pointVector);
-        } catch (\Throwable $jxN70172) {
-            $jcN70172 = \JR::caught($jxN70172);
-            if (($jcN70172 is \org\json\me\JSONException)) {
-                $e = $jcN70172;
+        } catch (\Throwable $jxN70158) {
+            $jcN70158 = \JR::caught($jxN70158);
+            if (($jcN70158 is \org\json\me\JSONException)) {
+                $e = $jcN70158;
             throw \JR::t((new \java\lang\IllegalArgumentException())->jinit_IllegalArgumentException_2($this->ERROR_PARSE_SVG_JSON, $e));
             } else {
-                throw $jxN70172;
+                throw $jxN70158;
             }
         }
     }
@@ -168,13 +168,13 @@ class SVGAsJSONSimpleLoader extends \java\lang\Object_ {
                 $value = $anyType->get_1($key);
                 return $this->toInt_2($value, $key);
             }
-        } catch (\Throwable $jxN74244) {
-            $jcN74244 = \JR::caught($jxN74244);
-            if (($jcN74244 is \java\lang\Exception)) {
-                $e = $jcN74244;
+        } catch (\Throwable $jxN74230) {
+            $jcN74230 = \JR::caught($jxN74230);
+            if (($jcN74230 is \java\lang\Exception)) {
+                $e = $jcN74230;
             $e->printStackTrace_0();
             } else {
-                throw $jxN74244;
+                throw $jxN74230;
             }
         }
         return $defaultValue;

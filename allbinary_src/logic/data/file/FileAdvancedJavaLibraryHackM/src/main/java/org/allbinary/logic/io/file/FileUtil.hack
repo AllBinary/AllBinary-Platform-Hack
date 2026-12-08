@@ -99,7 +99,7 @@ class FileUtil extends \java\lang\Object_ {
                     $stringBuffer->append_1(' In File: ');
                     $stringBuffer->append_1($file->getPath_0());
                     $stringBuffer->append_1(' to cloud.');
-                    $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyToCloud');
+                    $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyToCloud');
                 }
             }
             $dataOutputStream = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($outFile);
@@ -114,7 +114,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1('Error Copying File File: ');
                 $stringBuffer->append_1($file->toString_0());
                 $stringBuffer->append_1(' to cloud.');
-                $this->logUtil->put_4($stringBuffer->toString_0(), $this->getInstance_0(), 'copyToCloud', $e);
+                $this->logUtil->put_4($stringBuffer->toString_0(), self::getInstance_0(), 'copyToCloud', $e);
             }
             throw \JR::t($e);
             } else {
@@ -138,7 +138,7 @@ class FileUtil extends \java\lang\Object_ {
                     $stringBuffer->append_1(' In File: ');
                     $stringBuffer->append_1($file->getPath_0());
                     $stringBuffer->append_1(' to cloud.');
-                    $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyToCloud');
+                    $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyToCloud');
                 }
             }
             $dataOutputStream = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($outFile);
@@ -153,7 +153,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1('Error Copying File File: ');
                 $stringBuffer->append_1($file->toString_0());
                 $stringBuffer->append_1(' to cloud.');
-                $this->logUtil->put_4($stringBuffer->toString_0(), $this->getInstance_0(), 'copyToCloud', $e);
+                $this->logUtil->put_4($stringBuffer->toString_0(), self::getInstance_0(), 'copyToCloud', $e);
             }
             throw \JR::t($e);
             } else {
@@ -169,7 +169,7 @@ class FileUtil extends \java\lang\Object_ {
                     $stringBuffer->delete_2(0, $stringBuffer->length_0());
                     $stringBuffer->append_1('Overwriting File: ');
                     $stringBuffer->append_1($toFile->getPath_0());
-                    $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyFile');
+                    $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyFile');
                 }
                 $toFile->delete_0();
                 $toFile->createNewFile_0();
@@ -181,7 +181,7 @@ class FileUtil extends \java\lang\Object_ {
                     $stringBuffer->append_1('ms ');
                     $stringBuffer->append_1('Copying File: ');
                     $stringBuffer->append_1($toFile->getPath_0());
-                    $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyFile');
+                    $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyFile');
                 }
                 $toFile->delete_0();
                 $toFile->createNewFile_0();
@@ -196,7 +196,7 @@ class FileUtil extends \java\lang\Object_ {
                     }
                     $stringBuffer->append_1(\org\allbinary\string\CommonLabels::getInstance_0()->COLON_SEP);
                     $stringBuffer->append_1($toFile->getPath_0());
-                    $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyFile');
+                    $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyFile');
                 }
                 return false;
             }
@@ -218,7 +218,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromFile->getPath_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($toFile->getPath_0());
-                $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyFile');
+                $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyFile');
             }
             if ((!$this->copyPrepare_4($fromFile, $toFile, $overwriteNewer, $overwriteAll))) {
                 return;
@@ -236,7 +236,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromFile->toString_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($toFile->toString_0());
-                $this->logUtil->put_4($stringBuffer->toString_0(), $this->getInstance_0(), 'copyFile', $e);
+                $this->logUtil->put_4($stringBuffer->toString_0(), self::getInstance_0(), 'copyFile', $e);
             }
             throw \JR::t($e);
             } else {
@@ -280,7 +280,7 @@ class FileUtil extends \java\lang\Object_ {
         $stringBuffer->append_1(' - ');
         $stringBuffer->appendint_1($end);
         if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILE)) {
-            $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copySomeFilesToDirectory()');
+            $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copySomeFilesToDirectory()');
         }
         $nextFile = \JR::nul();
         $index = $start;
@@ -307,7 +307,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromFile->getPath_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($to->getPath_0());
-                $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyDirectory');
+                $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyDirectory');
             }
             $newDirectory = \org\allbinary\logic\io\file\FileUtil::getNewDirectory_1($fromFile);
             $newDirectoryAbPath = (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2(((\JR::s($to->getPath_0()) . \JR::s(\org\allbinary\logic\io\path\AbPathData::getInstance_0()->SEPARATOR)) . \JR::s($newDirectory)), \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
@@ -324,7 +324,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromFile->getPath_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($to->getPath_0());
-                $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), 'copyDirectory');
+                $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), 'copyDirectory');
             }
             $file = \JR::nul();
             $index = 0;
@@ -348,7 +348,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromFile->toString_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($to->toString_0());
-                $this->logUtil->put_4($stringBuffer->toString_0(), $this->getInstance_0(), 'copyDirectory', $e);
+                $this->logUtil->put_4($stringBuffer->toString_0(), self::getInstance_0(), 'copyDirectory', $e);
             }
             throw \JR::t($e);
             } else {
@@ -365,7 +365,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromAbPath->toString_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($to->toString_0());
-                $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), $COPY);
+                $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), $COPY);
             }
             if (($fromAbPath === null)) {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Cannot Copy From A Null Location'));
@@ -387,7 +387,7 @@ class FileUtil extends \java\lang\Object_ {
                         $stringBuffer->append_1($fromLocationFile->getPath_0());
                         $stringBuffer->append_1(' to: ');
                         $stringBuffer->append_1($toLocationFile->getPath_0());
-                        $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), $COPY);
+                        $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), $COPY);
                     }
                 } else {
                     $this->copyFile_2($fromLocationFile, $toLocationFile);
@@ -398,13 +398,13 @@ class FileUtil extends \java\lang\Object_ {
                         $stringBuffer->append_1($fromLocationFile->getPath_0());
                         $stringBuffer->append_1(' to: ');
                         $stringBuffer->append_1($toLocationFile->getPath_0());
-                        $this->logUtil->putF_3($stringBuffer->toString_0(), $this->getInstance_0(), $COPY);
+                        $this->logUtil->putF_3($stringBuffer->toString_0(), self::getInstance_0(), $COPY);
                     }
                 }
             } else if (($fromLocationFile->isDirectory_0() && $toLocationFile->isDirectory_0())) {
                 if ((\JS::charAt_1($fromAbPath->toFileSystemString_0(), \JR::i32(\JS::length_0($fromAbPath->toFileSystemString_0()) - 1)) == \java\io\File::$separatorChar)) {
                     if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILE)) {
-                        $this->logUtil->putF_3('Copying subdirectories', $this->getInstance_0(), $COPY);
+                        $this->logUtil->putF_3('Copying subdirectories', self::getInstance_0(), $COPY);
                     }
                     $fileArray = \org\allbinary\logic\io\file\FileWrapperUtil::wrapFiles_1($fromLocationFile->listFiles_0());
                     $index = 0;
@@ -420,15 +420,15 @@ class FileUtil extends \java\lang\Object_ {
                         }
                     }
                     if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILE)) {
-                        $this->logUtil->putF_3('Copied subdirectories', $this->getInstance_0(), $COPY);
+                        $this->logUtil->putF_3('Copied subdirectories', self::getInstance_0(), $COPY);
                     }
                 } else {
                     if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILE)) {
-                        $this->logUtil->putF_3('Copyinhg directory', $this->getInstance_0(), $COPY);
+                        $this->logUtil->putF_3('Copyinhg directory', self::getInstance_0(), $COPY);
                     }
                     $this->copyDirectory_2($fromLocationFile, $toLocationFile);
                     if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILE)) {
-                        $this->logUtil->putF_3('Copied directory', $this->getInstance_0(), $COPY);
+                        $this->logUtil->putF_3('Copied directory', self::getInstance_0(), $COPY);
                     }
                 }
             }
@@ -443,7 +443,7 @@ class FileUtil extends \java\lang\Object_ {
                 $stringBuffer->append_1($fromAbPath->toString_0());
                 $stringBuffer->append_1(' to: ');
                 $stringBuffer->append_1($to->toString_0());
-                $this->logUtil->put_4($stringBuffer->toString_0(), $this->getInstance_0(), $COPY, $e);
+                $this->logUtil->put_4($stringBuffer->toString_0(), self::getInstance_0(), $COPY, $e);
             }
             throw \JR::t($e);
             } else {

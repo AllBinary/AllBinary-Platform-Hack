@@ -57,12 +57,23 @@
         </dependency>
         -->
         <!-- Hand written stub of the SWT classes the generated Hack uses: working_thirdpartyhack/graphics/swt/org.eclipse.swt.win32.win32.x86_64 -->
+        <!-- The SWT jar has no Hack sources so the NoSWT org.eclipse.swt.widgets.Display stub is used like Lua and Go (PlannedLanguageSwtPomFixer) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryHack</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+<!-- PlannedLanguageSwtPomFixer: the SWT jar has no planned language version
         <dependency>
             <groupId>org.eclipse.swt</groupId>
             <artifactId>org.eclipse.swt.win32.win32.x86_64Hack</artifactId>
             <version>4.2.1</version>
             <optional>true</optional>
         </dependency>
+        -->
     </dependencies>
         
 
@@ -129,7 +140,7 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEUtilJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/ThreadJ2MELibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/logging/LoggingJ2MEAllHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/graphics/swt/org.eclipse.swt.win32.win32.x86_64/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/NoSWTJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/ThreadLibraryHackM/src/main/java</argument>
                                 <argument>${hack.dependency.directory}</argument>
                                 <argument>${hack.runtime.directory}</argument>

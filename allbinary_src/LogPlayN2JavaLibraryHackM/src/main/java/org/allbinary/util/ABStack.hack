@@ -39,7 +39,7 @@ class ABStack extends \java\util\Stack {
         return parent::removeElement_1($obj);
     }
     public function push_1_Any(dynamic $a1): dynamic {
-        return parent::push_1($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'push_1'))->invoke($this, $a1));
     }
     public function push_1(dynamic $a1): dynamic {
         return $this->push_1_E($a1);

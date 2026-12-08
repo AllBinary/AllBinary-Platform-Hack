@@ -88,7 +88,7 @@ class MetaValidation extends \org\allbinary\logic\control\validate\Validation im
         return $hashMap;
     }
     public function toXmlNode_1(dynamic $document): dynamic {
-        $node = \org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \JV::toString_0(\org\allbinary\logic\visual\dhtml\html\head\meta\HtmlMetaData::getInstance_0()->NAME), $this->toHashMap_0());
+        $node = \org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \JS::toString_0(\org\allbinary\logic\visual\dhtml\html\head\meta\HtmlMetaData::getInstance_0()->NAME), $this->toHashMap_0());
         return $node;
     }
 }

@@ -25,12 +25,6 @@
 
     <properties>
         <cygwin.home>G:/cygwin64</cygwin.home>
-        <planned.language>hack</planned.language>
-        <planned.compiler>/usr/bin/hhvm</planned.compiler>
-        <planned.compiler.flags></planned.compiler.flags>
-        <planned.runtime.directory>G:/mnt/bc/mydev/workhack/j2me/J2SEForHackLibraryHackM/src/main/java</planned.runtime.directory>
-        <planned.fail.on.error>true</planned.fail.on.error>
-        <cygwin.home>G:/cygwin64</cygwin.home>
         <!-- HHVM 4.172 in WSL Ubuntu-20.04 (build-cygwin.sh runs hack_wsl_check.sh: hh_client, then hhvm) -->
         <hack.executable>/usr/bin/hhvm</hack.executable>
         <!-- Set to false to continue the Maven build when the generated Hack does not pass jcheck.hack -->
@@ -76,8 +70,7 @@
         </dependency>
   </dependencies>
   
-    <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
-    <build>
+  <build>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -91,7 +84,7 @@
                             <goal>unpack-dependencies</goal>
                         </goals>
                         <configuration>
-                            <includeScope>compile</includeScope>
+                            <includeScope>runtime</includeScope>
                             <includeTypes>jar</includeTypes>
                             <excludeClassifiers>sources</excludeClassifiers>
                             <includes>META-INF/hack/**</includes>
@@ -101,6 +94,7 @@
                     </execution>
                 </executions>
             </plugin>
+
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
@@ -117,19 +111,31 @@
                             <arguments>
                                 <argument>${project.basedir}/build-cygwin.sh</argument>
                                 <argument>${project.basedir}/src/main/java</argument>
-                                <argument>${project.build.outputDirectory}/META-INF/hack</argument>
-                                <argument>${project.build.directory}/hack-objects</argument>
-                                <argument>${project.build.directory}/hack-dependencies/META-INF/hack</argument>
-                                <argument>${planned.runtime.directory}</argument>
-                                <argument>${planned.compiler}</argument>
-                                <argument>${planned.compiler.flags}</argument>
-                                <argument>${project.artifactId}</argument>
-                                <argument>${planned.fail.on.error}</argument>
+                                <argument>${project.build.outputDirectory}/META-INF/hack/lib</argument>
+                                <argument>${project.build.directory}/hack-dependency-lib</argument>
+                                <argument>${hack.executable}</argument>
+                                <argument>${hack.fail.on.error}</argument>
+                                <!-- Sources of the dependency closure since Maven does not unpack the optional dependencies of dependencies. Written by PerlPomUpdater (copied by RakuPomsFromPerlCopier, then PhpPomsFromRakuCopier, then HackPomsFromPhpCopier). -->
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEExceptionLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/CommonJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/logging/LoggingJ2MEExceptionHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/BaseMathLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogNoPlatformJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogJ2MEJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/TempBaseJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/BasicMathLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEUtilJavaLibraryHackM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workinghack/j2me/logging/LoggingJ2MEAllHackM/src/main/java</argument>
+                                <argument>${hack.dependency.directory}</argument>
+                                <argument>${hack.runtime.directory}</argument>
                             </arguments>
                         </configuration>
                     </execution>
                 </executions>
             </plugin>
+            
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-source-plugin</artifactId>
@@ -144,7 +150,8 @@
                 </executions>
             </plugin>
         </plugins>
-    </build>
+
+  </build>
 
 </project>
 

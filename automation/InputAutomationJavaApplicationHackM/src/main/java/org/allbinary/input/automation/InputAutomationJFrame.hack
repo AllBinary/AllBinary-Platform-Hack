@@ -168,26 +168,26 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
     public function subscriptionJMenuItemActionPerformed_1(dynamic $evt): void {
         try {
             \java\awt\Desktop::getDesktop_0()->browse_1($this->uri);
-        } catch (\Throwable $jxN90433) {
-            $jcN90433 = \JR::caught($jxN90433);
-            if (($jcN90433 is \java\lang\Exception)) {
-                $e = $jcN90433;
+        } catch (\Throwable $jxN90419) {
+            $jcN90419 = \JR::caught($jxN90419);
+            if (($jcN90419 is \java\lang\Exception)) {
+                $e = $jcN90419;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'subscriptionJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN90433;
+                throw $jxN90419;
             }
         }
     }
     public function updatesJMenuItemActionPerformed_1(dynamic $evt): void {
         try {
             \java\awt\Desktop::getDesktop_0()->browse_1($this->uri);
-        } catch (\Throwable $jxN90645) {
-            $jcN90645 = \JR::caught($jxN90645);
-            if (($jcN90645 is \java\lang\Exception)) {
-                $e = $jcN90645;
+        } catch (\Throwable $jxN90631) {
+            $jcN90631 = \JR::caught($jxN90631);
+            if (($jcN90631 is \java\lang\Exception)) {
+                $e = $jcN90631;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updatesJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN90645;
+                throw $jxN90631;
             }
         }
     }
@@ -199,13 +199,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
     public function modulesJMenuItemActionPerformed_1(dynamic $evt): void {
         try {
             (new \org\allbinary\input\automation\osgi\DesktopBundle())->jinit_DesktopBundle_0()->start_0();
-        } catch (\Throwable $jxN91024) {
-            $jcN91024 = \JR::caught($jxN91024);
-            if (($jcN91024 is \java\lang\Exception)) {
-                $e = $jcN91024;
+        } catch (\Throwable $jxN91010) {
+            $jcN91010 = \JR::caught($jxN91010);
+            if (($jcN91010 is \java\lang\Exception)) {
+                $e = $jcN91010;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'modulesJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN91024;
+                throw $jxN91010;
             }
         }
     }
@@ -246,13 +246,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
                 $this->logUtil->putF_3('Module name was null', $this, 'gameAutomationRobotModuleJListValueChanged');
                 $this->gameRobotJTabbedPane->setEnabledAt_2(1, false);
             }
-        } catch (\Throwable $jxN91868) {
-            $jcN91868 = \JR::caught($jxN91868);
-            if (($jcN91868 is \java\lang\Exception)) {
-                $e = $jcN91868;
+        } catch (\Throwable $jxN91854) {
+            $jcN91854 = \JR::caught($jxN91854);
+            if (($jcN91854 is \java\lang\Exception)) {
+                $e = $jcN91854;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'gameAutomationRobotModuleJListValueChanged', $e);
             } else {
-                throw $jxN91868;
+                throw $jxN91854;
             }
         }
     }
@@ -283,13 +283,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
                 $this->noModuleSelectedJDialog->setVisible_1(true);
                 $this->noModuleSelectedJDialog->setLocationRelativeTo_1($this);
             }
-        } catch (\Throwable $jxN92977) {
-            $jcN92977 = \JR::caught($jxN92977);
-            if (($jcN92977 is \java\lang\Exception)) {
-                $e = $jcN92977;
+        } catch (\Throwable $jxN92963) {
+            $jcN92963 = \JR::caught($jxN92963);
+            if (($jcN92963 is \java\lang\Exception)) {
+                $e = $jcN92963;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'startJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN92977;
+                throw $jxN92963;
             }
         }
     }
@@ -320,13 +320,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'onAdd');
             \org\allbinary\input\automation\robot\InputRobotFactory::getInstance_0()->add_1($inputAutomationRobotChangeEvent->getInputAutomationRobotInterfaceWrapper_0()->getInputRobotInterface_0());
-        } catch (\Throwable $jxN94262) {
-            $jcN94262 = \JR::caught($jxN94262);
-            if (($jcN94262 is \java\lang\Exception)) {
-                $e = $jcN94262;
+        } catch (\Throwable $jxN94248) {
+            $jcN94248 = \JR::caught($jxN94248);
+            if (($jcN94248 is \java\lang\Exception)) {
+                $e = $jcN94248;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onAdd', $e);
             } else {
-                throw $jxN94262;
+                throw $jxN94248;
             }
         }
     }
@@ -334,13 +334,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'onRemove');
             \org\allbinary\input\automation\robot\InputRobotFactory::getInstance_0()->add_1($inputAutomationRobotChangeEvent->getInputAutomationRobotInterfaceWrapper_0()->getInputRobotInterface_0());
-        } catch (\Throwable $jxN94524) {
-            $jcN94524 = \JR::caught($jxN94524);
-            if (($jcN94524 is \java\lang\Exception)) {
-                $e = $jcN94524;
+        } catch (\Throwable $jxN94510) {
+            $jcN94510 = \JR::caught($jxN94510);
+            if (($jcN94510 is \java\lang\Exception)) {
+                $e = $jcN94510;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onRemove', $e);
             } else {
-                throw $jxN94524;
+                throw $jxN94510;
             }
         }
     }
@@ -349,13 +349,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'onAdd');
             $this->inputAutomationModuleConfigurations->add_1($inputAutomationConfigurationChangeEvent->getInputAutomationModuleConfiguration_0());
             $this->init_0();
-        } catch (\Throwable $jxN94786) {
-            $jcN94786 = \JR::caught($jxN94786);
-            if (($jcN94786 is \java\lang\Exception)) {
-                $e = $jcN94786;
+        } catch (\Throwable $jxN94772) {
+            $jcN94772 = \JR::caught($jxN94772);
+            if (($jcN94772 is \java\lang\Exception)) {
+                $e = $jcN94772;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onAdd', $e);
             } else {
-                throw $jxN94786;
+                throw $jxN94772;
             }
         }
     }
@@ -373,13 +373,13 @@ class InputAutomationJFrame extends \javax\swing\JFrame implements \bundle\input
             $inputAutomationModuleConfigurations = (new \org\allbinary\input\automation\module\configuration\InputAutomationModuleConfigurations())->jinit_InputAutomationModuleConfigurations_1($inputAutomationConfiguration->getInputAutomationModuleConfigurationList_0());
             $inputAutomationModuleConfigurations->remove_1($inputAutomationConfigurationChangeEvent->getInputAutomationModuleConfiguration_0());
             $this->init_0();
-        } catch (\Throwable $jxN95054) {
-            $jcN95054 = \JR::caught($jxN95054);
-            if (($jcN95054 is \java\lang\Exception)) {
-                $e = $jcN95054;
+        } catch (\Throwable $jxN95040) {
+            $jcN95040 = \JR::caught($jxN95040);
+            if (($jcN95040 is \java\lang\Exception)) {
+                $e = $jcN95040;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onRemove', $e);
             } else {
-                throw $jxN95054;
+                throw $jxN95040;
             }
         }
     }
@@ -741,13 +741,13 @@ class InputAutomationJFrame_InputAutomationJFrame_Anon_create_1 extends \org\all
                     $this->inputAutomationBundleActivatorListenerInterface->useServices_0();
                 }
                 \org\allbinary\input\automation\InputAutomationJFrame::$INPUTAUTOMATION_JFRAME->setVisible_1(true);
-            } catch (\Throwable $jxN98814) {
-                $jcN98814 = \JR::caught($jxN98814);
-                if (($jcN98814 is \java\lang\Exception)) {
-                    $e = $jcN98814;
+            } catch (\Throwable $jxN98800) {
+                $jcN98800 = \JR::caught($jxN98800);
+                if (($jcN98800 is \java\lang\Exception)) {
+                    $e = $jcN98800;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN98814;
+                    throw $jxN98800;
                 }
             }
         }

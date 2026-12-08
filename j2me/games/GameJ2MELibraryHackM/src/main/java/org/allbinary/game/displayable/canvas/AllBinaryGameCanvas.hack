@@ -1174,7 +1174,7 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
         return parent::isPaused_0();
     }
     public function draw_1_GL(dynamic $a1): void {
-        parent::draw_1_GL($a1);
+        (new \ReflectionMethod(parent::class, 'draw_1_GL'))->invoke($this, $a1);
     }
     public function draw_1(dynamic $a1): void {
         if (\JR::isA($a1, 'Graphics')) {

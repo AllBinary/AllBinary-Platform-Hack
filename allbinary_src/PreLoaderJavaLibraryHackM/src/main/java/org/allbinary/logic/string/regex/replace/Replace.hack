@@ -158,12 +158,12 @@ class Replace extends \java\lang\Object_ {
             $replaceCat = (new \org\allbinary\logic\string\regex\replace\Replace())->jinit_Replace_2('abcdefghijklmnopqrstuxwxyzabcdefghijklmnopqrstuxwxyz', $stringUtil->EMPTY_STRING);
             $testString = $replaceCat->all_1($testString);
             \java\lang\System::$out->println_1(('New String: ' . \JR::s($testString)));
-        } catch (\Throwable $jxN73810) {
-            $jcN73810 = \JR::caught($jxN73810);
-            if (($jcN73810 is \java\lang\Exception)) {
-                $e = $jcN73810;
+        } catch (\Throwable $jxN73796) {
+            $jcN73796 = \JR::caught($jxN73796);
+            if (($jcN73796 is \java\lang\Exception)) {
+                $e = $jcN73796;
             } else {
-                throw $jxN73810;
+                throw $jxN73796;
             }
         }
     }

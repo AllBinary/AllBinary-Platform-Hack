@@ -123,7 +123,7 @@ class ColorAtActionScriptCondition extends \org\allbinary\input\automation\actio
         $this->colorRangeInterface = $colorRangeInterface;
     }
     public function shouldProcess_1_Long(dynamic $a1): bool {
-        return parent::shouldProcess_1($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'shouldProcess_1'))->invoke($this, $a1));
     }
     public function shouldProcess_1(mixed $a1): bool {
         if (\JR::isInt($a1)) {

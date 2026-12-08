@@ -28,7 +28,7 @@ class OpenGLBitmapFactory extends \org\allbinary\platform\graphics\PlatformBitma
         return self::$instance;
     }
     public function createBitmap_3(int $width, int $height, dynamic $config): dynamic {
-        return (new \org\allbinary\graphics\OpenGLBitmap())->jinit_OpenGLBitmap_1(\javax\microedition\lcdui\Image::createImage_2($width, $height));
+        return (new \org\allbinary\graphics\OpenGLBitmap())->jinit_OpenGLBitmap_1(\javax\microedition\lcdui\Image::createImageWH_2($width, $height));
     }
     public function decodeStream_1(dynamic $inputStream): dynamic {
         return (new \org\allbinary\graphics\OpenGLBitmap())->jinit_OpenGLBitmap_1(\org\allbinary\image\ImageFactory::getInstance_0()->createImageFromInputStream_1($inputStream));

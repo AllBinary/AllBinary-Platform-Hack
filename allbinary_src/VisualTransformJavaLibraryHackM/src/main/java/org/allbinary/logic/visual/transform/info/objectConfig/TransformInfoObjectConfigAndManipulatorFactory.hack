@@ -35,7 +35,7 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             if (($jcN71332 is \java\lang\Exception)) {
                 $e = $jcN71332;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
-                $this->logUtil->put_4('Could Not Load Object Config', $this->getInstance_0(), $this->commonStrings->GET_INSTANCE, $e);
+                $this->logUtil->put_4('Could Not Load Object Config', self::getInstance_0(), $this->commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
@@ -60,7 +60,7 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
             }
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
-                $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this->getInstance_0(), $this->commonStrings->GET_INSTANCE, $e);
+                $this->logUtil->put_4($this->commonStrings->EXCEPTION, self::getInstance_0(), $this->commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
@@ -85,7 +85,7 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
             }
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
-                $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this->getInstance_0(), 'getInstance(document)', $e);
+                $this->logUtil->put_4($this->commonStrings->EXCEPTION, self::getInstance_0(), 'getInstance(document)', $e);
             }
             throw \JR::t($e);
             } else {

@@ -65,7 +65,7 @@ class WorkWaypoint extends \org\allbinary\game\layer\waypoint\Waypoint {
         return 2;
     }
     public function visit_1_PathFindingLayerInterface(dynamic $a1): void {
-        parent::visit_1($a1);
+        (new \ReflectionMethod(parent::class, 'visit_1'))->invoke($this, $a1);
     }
     public function visit_1(dynamic $a1): void {
         if (\JR::isA($a1, 'UnitLayer')) {

@@ -200,7 +200,7 @@ class RunnableCanvas extends \org\allbinary\graphics\displayable\MyCanvas implem
         return -1;
     }
     public function waitOnNotify_1_int(int $a1): void {
-        parent::waitOnNotify_1($a1);
+        (new \ReflectionMethod(parent::class, 'waitOnNotify_1'))->invoke($this, $a1);
     }
     public function waitOnNotify_1(int $a1): void {
         if (\JR::isInt($a1)) {

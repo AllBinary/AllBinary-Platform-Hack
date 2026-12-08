@@ -58,7 +58,7 @@ class BasePathFinderGraphVisitor extends \org\allbinary\media\graphics\geography
         return $stringBuffer->toString_0();
     }
     public function visit_3_Any_BasicArrayList_BasicArrayList(dynamic $a1, dynamic $a2, dynamic $a3): void {
-        parent::visit_3_Any_BasicArrayList_BasicArrayList($a1, $a2, $a3);
+        (new \ReflectionMethod(parent::class, 'visit_3_Any_BasicArrayList_BasicArrayList'))->invoke($this, $a1, $a2, $a3);
     }
     public function visit_3(dynamic $a1, dynamic $a2, dynamic $a3): void {
         if (\JR::isA($a1, 'SimpleWeightedGraph') && \JR::isA($a2, 'BasicArrayList') && \JR::isA($a3, 'BasicArrayList')) {
@@ -70,7 +70,7 @@ class BasePathFinderGraphVisitor extends \org\allbinary\media\graphics\geography
         $this->visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList($a1, $a2, $a3); return;
     }
     public function isValid_1_Any(dynamic $a1): bool {
-        return parent::isValid_1_Any($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'isValid_1_Any'))->invoke($this, $a1));
     }
     public function isValid_1(dynamic $a1): bool {
         if (\JR::isA($a1, 'GraphPath')) {
@@ -79,7 +79,7 @@ class BasePathFinderGraphVisitor extends \org\allbinary\media\graphics\geography
         return $this->isValid_1_Any($a1);
     }
     public function getInvalidReason_1_Any(dynamic $a1): dynamic {
-        return parent::getInvalidReason_1_Any($a1);
+        return \JR::dyn((new \ReflectionMethod(parent::class, 'getInvalidReason_1_Any'))->invoke($this, $a1));
     }
     public function getInvalidReason_1(dynamic $a1): dynamic {
         if (\JR::isA($a1, 'GraphPath')) {

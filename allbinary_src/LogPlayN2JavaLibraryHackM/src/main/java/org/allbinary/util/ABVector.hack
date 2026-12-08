@@ -105,7 +105,7 @@ class ABVector extends \java\util\Vector {
         parent::removeRange_2($fromIndex, $toIndex);
     }
     public function setElementAt_2_Any_int(dynamic $a1, int $a2): void {
-        parent::setElementAt_2($a1, $a2);
+        (new \ReflectionMethod(parent::class, 'setElementAt_2'))->invoke($this, $a1, $a2);
     }
     public function setElementAt_2(dynamic $a1, int $a2): void {
         if (\JR::isInt($a2)) {
@@ -117,13 +117,13 @@ class ABVector extends \java\util\Vector {
         $this->setElementAt_2_E_int($a1, $a2); return;
     }
     public function addElement_1_Any(dynamic $a1): void {
-        parent::addElement_1($a1);
+        (new \ReflectionMethod(parent::class, 'addElement_1'))->invoke($this, $a1);
     }
     public function addElement_1(dynamic $a1): void {
         $this->addElement_1_E($a1); return;
     }
     public function insertElementAt_2_Any_int(dynamic $a1, int $a2): void {
-        parent::insertElementAt_2($a1, $a2);
+        (new \ReflectionMethod(parent::class, 'insertElementAt_2'))->invoke($this, $a1, $a2);
     }
     public function insertElementAt_2(dynamic $a1, int $a2): void {
         if (\JR::isInt($a2)) {

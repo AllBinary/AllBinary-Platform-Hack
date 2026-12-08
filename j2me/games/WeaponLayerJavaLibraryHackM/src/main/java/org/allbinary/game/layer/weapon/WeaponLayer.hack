@@ -189,10 +189,10 @@ class WeaponLayer extends \org\allbinary\game\multiplayer\layer\MultiPlayerGameL
         $this->initAnimationInterface->set_1($gl);
     }
     public function set_1_CombatProperties(dynamic $a1): void {
-        parent::set_1_CombatProperties($a1);
+        (new \ReflectionMethod(parent::class, 'set_1_CombatProperties'))->invoke($this, $a1);
     }
     public function set_1_CombatUpdatePlayer(dynamic $a1): void {
-        parent::set_1_CombatUpdatePlayer($a1);
+        (new \ReflectionMethod(parent::class, 'set_1_CombatUpdatePlayer'))->invoke($this, $a1);
     }
     public function set_1(dynamic $a1): void {
         if (\JR::isA($a1, 'CombatProperties')) {

@@ -164,7 +164,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         $this->gl11->glVertexPointer_4($size, $type, $stride, $offset);
     }
     public function glColorPointer_4_int_int_int_Buffer(int $a1, int $a2, int $a3, dynamic $a4): void {
-        parent::glColorPointer_4($a1, $a2, $a3, $a4);
+        (new \ReflectionMethod(parent::class, 'glColorPointer_4'))->invoke($this, $a1, $a2, $a3, $a4);
     }
     public function glColorPointer_4(int $a1, int $a2, int $a3, mixed $a4): void {
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
@@ -176,7 +176,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         $this->glColorPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
     }
     public function glDrawElements_4_int_int_int_Buffer(int $a1, int $a2, int $a3, dynamic $a4): void {
-        parent::glDrawElements_4($a1, $a2, $a3, $a4);
+        (new \ReflectionMethod(parent::class, 'glDrawElements_4'))->invoke($this, $a1, $a2, $a3, $a4);
     }
     public function glDrawElements_4(int $a1, int $a2, int $a3, mixed $a4): void {
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
@@ -188,7 +188,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         $this->glDrawElements_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
     }
     public function glNormalPointer_3_int_int_Buffer(int $a1, int $a2, dynamic $a3): void {
-        parent::glNormalPointer_3($a1, $a2, $a3);
+        (new \ReflectionMethod(parent::class, 'glNormalPointer_3'))->invoke($this, $a1, $a2, $a3);
     }
     public function glNormalPointer_3(int $a1, int $a2, mixed $a3): void {
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3)) {
@@ -200,7 +200,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         $this->glNormalPointer_3_int_int_int($a1, $a2, \JR::asInt($a3)); return;
     }
     public function glTexCoordPointer_4_int_int_int_Buffer(int $a1, int $a2, int $a3, dynamic $a4): void {
-        parent::glTexCoordPointer_4($a1, $a2, $a3, $a4);
+        (new \ReflectionMethod(parent::class, 'glTexCoordPointer_4'))->invoke($this, $a1, $a2, $a3, $a4);
     }
     public function glTexCoordPointer_4(int $a1, int $a2, int $a3, mixed $a4): void {
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
@@ -212,7 +212,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         $this->glTexCoordPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
     }
     public function glVertexPointer_4_int_int_int_Buffer(int $a1, int $a2, int $a3, dynamic $a4): void {
-        parent::glVertexPointer_4($a1, $a2, $a3, $a4);
+        (new \ReflectionMethod(parent::class, 'glVertexPointer_4'))->invoke($this, $a1, $a2, $a3, $a4);
     }
     public function glVertexPointer_4(int $a1, int $a2, int $a3, mixed $a4): void {
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {

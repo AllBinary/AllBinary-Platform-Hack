@@ -51,7 +51,7 @@ class TileLayerItem extends \org\allbinary\graphics\form\item\ABCustomItem imple
         return parent::getLabel_0();
     }
     public function setOwner_1_Displayable(dynamic $a1): void {
-        parent::setOwner_1_Displayable($a1);
+        (new \ReflectionMethod(parent::class, 'setOwner_1_Displayable'))->invoke($this, $a1);
     }
     public function setOwner_1(dynamic $a1): void {
         if (\JR::isA($a1, 'Screen')) {

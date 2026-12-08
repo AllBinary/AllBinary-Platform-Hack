@@ -120,7 +120,7 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
     public function paint_1(dynamic $graphics): void {
     }
     public function init_1_AllBinaryMidlet(dynamic $a1): void {
-        parent::init_1($a1);
+        (new \ReflectionMethod(parent::class, 'init_1'))->invoke($this, $a1);
     }
     public function init_1(dynamic $a1): void {
         if (\JR::isA($a1, 'ProgressActivityInterface')) {

@@ -35,17 +35,17 @@ class WeblisketFinder extends \java\lang\Object_ {
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'findAll');
             return $this->subDirectory->search_2(self::$KEY, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
-        } catch (\Throwable $jxN70424) {
-            $jcN70424 = \JR::caught($jxN70424);
-            if (($jcN70424 is \java\lang\Exception)) {
-                $e = $jcN70424;
+        } catch (\Throwable $jxN70410) {
+            $jcN70410 = \JR::caught($jxN70410);
+            if (($jcN70410 is \java\lang\Exception)) {
+                $e = $jcN70410;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'findAll', $e);
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'findAll', $e);
             }
             return null;
             } else {
-                throw $jxN70424;
+                throw $jxN70410;
             }
         }
     }
@@ -57,16 +57,16 @@ class WeblisketFinder extends \java\lang\Object_ {
                 return null;
             }
             return \JS::substring_2($filePath, 0, $end);
-        } catch (\Throwable $jxN70835) {
-            $jcN70835 = \JR::caught($jxN70835);
-            if (($jcN70835 is \java\lang\Exception)) {
-                $e = $jcN70835;
+        } catch (\Throwable $jxN70821) {
+            $jcN70821 = \JR::caught($jxN70821);
+            if (($jcN70821 is \java\lang\Exception)) {
+                $e = $jcN70821;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstallationPath', $e);
             }
             return null;
             } else {
-                throw $jxN70835;
+                throw $jxN70821;
             }
         }
     }
