@@ -36,10 +36,10 @@ class CssPropertiesValidationFactory extends \java\lang\Object_ {
         return $styles;
     }
     public static function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'NodeList')) {
+        if ((\JR::isA($a1, 'NodeList') || $a1 === null)) {
             return self::getInstance_1_NodeList($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return self::getInstance_1_HashMap($a1);
         }
         return self::getInstance_1_NodeList($a1);

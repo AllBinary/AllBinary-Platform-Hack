@@ -167,13 +167,13 @@ class BasicStoreFront extends \java\lang\Object_ implements \org\allbinary\busin
             $tokenizer = (new \org\allbinary\logic\string\tokens\Tokenizer())->jinit_Tokenizer_1(\org\allbinary\string\CommonSeps::getInstance_0()->SEMICOLON);
             $subStoreVector = $tokenizer->getTokensFromString_2($this->subStores, (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0());
             return $subStoreVector;
-        } catch (\Throwable $jxN72339) {
-            $jcN72339 = \JR::caught($jxN72339);
-            if (($jcN72339 is \java\lang\Exception)) {
-                $e = $jcN72339;
+        } catch (\Throwable $jxN73548) {
+            $jcN73548 = \JR::caught($jxN73548);
+            if (($jcN73548 is \java\lang\Exception)) {
+                $e = $jcN73548;
             throw \JR::t($e);
             } else {
-                throw $jxN72339;
+                throw $jxN73548;
             }
         }
     }

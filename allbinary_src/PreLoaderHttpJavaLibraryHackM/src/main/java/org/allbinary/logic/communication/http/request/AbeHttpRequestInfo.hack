@@ -82,10 +82,10 @@ class AbeHttpRequestInfo extends \java\lang\Object_ {
         return (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->NAME)->append_1($this->commonSeps->COLON_SEP)->append_1($this->abeHttpRequestInfoData->HTTP_USER_AGENT)->append_1($this->commonSeps->COLON_SEP)->append_1($this->httpUserAgent)->append_1($this->commonSeps->SPACE)->append_1($this->abeHttpRequestInfoData->REMOTE_ADDRESS)->append_1($this->commonSeps->COLON_SEP)->append_1($this->remoteAddress)->append_1($this->commonSeps->SPACE)->append_1($this->abeHttpRequestInfoData->REMOTE_HOST)->append_1($this->commonSeps->COLON_SEP)->append_1($this->remoteHost)->append_1($this->commonSeps->SPACE)->append_1($this->abeHttpRequestInfoData->REMOTE_HOST_BY_ADDRESS)->append_1($this->commonSeps->COLON_SEP)->append_1($this->remoteHostByAddr)->append_1($this->commonSeps->SPACE)->append_1($this->abeHttpRequestInfoData->REMOTE_PORT)->append_1($this->commonSeps->COLON_SEP)->append_1($this->remotePort)->append_1($this->commonSeps->SPACE)->append_1($this->abeHttpRequestInfoData->REQUEST_FILE_PATH)->append_1($this->commonSeps->COLON_SEP)->append_1($this->requestedFilePath)->toString_0();
     }
     public function jinit_AbeHttpRequestInfo_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_AbeHttpRequestInfo_1_HashMap($a1);
         }
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_AbeHttpRequestInfo_1_HttpServletRequest($a1);
         }
         return $this->jinit_AbeHttpRequestInfo_1_HashMap($a1);

@@ -44,28 +44,28 @@ class RootStoreCategoryPropertiesFactory extends \java\lang\Object_ implements \
     public function getInstance_0(): dynamic {
         try {
             return $this->categoryPropertiesInterface;
-        } catch (\Throwable $jxN70471) {
-            $jcN70471 = \JR::caught($jxN70471);
-            if (($jcN70471 is \java\lang\Exception)) {
-                $e = $jcN70471;
+        } catch (\Throwable $jxN71639) {
+            $jcN71639 = \JR::caught($jxN71639);
+            if (($jcN71639 is \java\lang\Exception)) {
+                $e = $jcN71639;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN70471;
+                throw $jxN71639;
             }
         }
     }
     public function jinit_RootStoreCategoryPropertiesFactory_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'AbPath')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null)) {
             return $this->jinit_RootStoreCategoryPropertiesFactory_2_TransformInfoInterface_AbPath($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'Node')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null)) {
             return $this->jinit_RootStoreCategoryPropertiesFactory_2_TransformInfoInterface_Node($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'HashMap')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null)) {
             return $this->jinit_RootStoreCategoryPropertiesFactory_2_TransformInfoInterface_HashMap($a1, $a2);
         }
         return $this->jinit_RootStoreCategoryPropertiesFactory_2_TransformInfoInterface_AbPath($a1, $a2);

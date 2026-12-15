@@ -26,16 +26,16 @@ class SelectExistingView extends \views\admin\payment\gateway\PaymentGatewayView
             $paymentGatewayEntityInterface = \org\allbinary\data\tables\user\commerce\money\payment\gateway\PaymentGatewayEntityFactory::getInstance_0();
             $existingGateways = $paymentGatewayEntityInterface->findPaymentTypeVectorByStore_1($this->getPaymentGatewayPrimaryKey_0()->getStoreName_0());
             return (new \views\admin\payment\gateways\PaymentGatewaysView())->jinit_PaymentGatewaysView_2($this->getTransformInfoInterface_0(), $existingGateways)->view_0();
-        } catch (\Throwable $jxN70986) {
-            $jcN70986 = \JR::caught($jxN70986);
-            if (($jcN70986 is \java\lang\Exception)) {
-                $e = $jcN70986;
+        } catch (\Throwable $jxN71141) {
+            $jcN71141 = \JR::caught($jxN71141);
+            if (($jcN71141 is \java\lang\Exception)) {
+                $e = $jcN71141;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70986;
+                throw $jxN71141;
             }
         }
     }

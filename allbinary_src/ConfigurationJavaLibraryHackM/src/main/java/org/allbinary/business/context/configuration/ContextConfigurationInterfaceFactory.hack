@@ -37,10 +37,10 @@ class ContextConfigurationInterfaceFactory extends \java\lang\Object_ {
         return $this->getInstance_1($document);
     }
     public function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->getInstance_1_String($a1);
         }
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->getInstance_1_Document($a1);
         }
         return $this->getInstance_1_String($a1);

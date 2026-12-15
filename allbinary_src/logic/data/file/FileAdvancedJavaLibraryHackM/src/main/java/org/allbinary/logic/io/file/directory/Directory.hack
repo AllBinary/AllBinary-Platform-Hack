@@ -40,14 +40,14 @@ class Directory extends \java\lang\Object_ {
                 }
             }
             return true;
-        } catch (\Throwable $jxN68655) {
-            $jcN68655 = \JR::caught($jxN68655);
-            if (($jcN68655 is \java\lang\Exception)) {
-                $e = $jcN68655;
+        } catch (\Throwable $jxN68800) {
+            $jcN68800 = \JR::caught($jxN68800);
+            if (($jcN68800 is \java\lang\Exception)) {
+                $e = $jcN68800;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4(('Error Creating Directories: ' . \JR::s($directory)), $this, 'create', $e);
             return false;
             } else {
-                throw $jxN68655;
+                throw $jxN68800;
             }
         }
     }
@@ -172,46 +172,46 @@ class Directory extends \java\lang\Object_ {
         return $fileList;
     }
     public function create_1(dynamic $a1): bool {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->create_1_String($a1);
         }
-        if (\JR::isA($a1, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null)) {
             return $this->create_1_AbPath($a1);
         }
         return $this->create_1_String($a1);
     }
     public function remove_1(dynamic $a1): void {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             $this->remove_1_String($a1); return;
         }
-        if (\JR::isA($a1, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null)) {
             $this->remove_1_AbPath($a1); return;
         }
         $this->remove_1_String($a1); return;
     }
     public function search_2(mixed $a1, mixed $a2): dynamic {
-        if (\JR::isInt($a1) && \JR::isA($a2, 'AbFile')) {
+        if (\JR::isInt($a1) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->search_2_int_AbFile(\JR::asInt($a1), \JR::dyn($a2));
         }
-        if (\JR::isStr($a1) && \JR::isA($a2, 'AbFile')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->search_2_String_AbFile(\JR::dyn($a1), \JR::dyn($a2));
         }
-        if (\JR::isA($a1, 'AbFile') && \JR::isBool($a2)) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null) && \JR::isBool($a2)) {
             return $this->search_2_AbFile_boolean(\JR::dyn($a1), \JR::asBool($a2));
         }
-        if (\JR::isA($a1, 'FileFilter') && \JR::isA($a2, 'AbFile')) {
+        if ((\JR::isA($a1, 'FileFilter') || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->search_2_FileFilter_AbFile(\JR::dyn($a1), \JR::dyn($a2));
         }
         return $this->search_2_int_AbFile(\JR::asInt($a1), \JR::dyn($a2));
     }
     public function search_3(mixed $a1, dynamic $a2, bool $a3): dynamic {
-        if (\JR::isInt($a1) && \JR::isA($a2, 'AbFile') && \JR::isBool($a3)) {
+        if (\JR::isInt($a1) && (\JR::isA($a2, 'AbFile') || $a2 === null) && \JR::isBool($a3)) {
             return $this->search_3_int_AbFile_boolean(\JR::asInt($a1), $a2, $a3);
         }
-        if (\JR::isStr($a1) && \JR::isA($a2, 'AbFile') && \JR::isBool($a3)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null) && \JR::isBool($a3)) {
             return $this->search_3_String_AbFile_boolean(\JR::dyn($a1), $a2, $a3);
         }
-        if (\JR::isA($a1, 'FileFilter') && \JR::isA($a2, 'AbFile') && \JR::isBool($a3)) {
+        if ((\JR::isA($a1, 'FileFilter') || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null) && \JR::isBool($a3)) {
             return $this->search_3_FileFilter_AbFile_boolean(\JR::dyn($a1), $a2, $a3);
         }
         return $this->search_3_int_AbFile_boolean(\JR::asInt($a1), $a2, $a3);

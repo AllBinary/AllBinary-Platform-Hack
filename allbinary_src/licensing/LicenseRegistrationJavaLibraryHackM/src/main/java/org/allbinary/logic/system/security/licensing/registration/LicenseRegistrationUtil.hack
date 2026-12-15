@@ -30,13 +30,13 @@ class LicenseRegistrationUtil extends \java\lang\Object_ {
             $hashtable->put_2(\org\allbinary\logic\system\security\licensing\registration\RegistrationConfiguration::getInstance_0()->NAME, $registrationId);
             $hashtable->put_2('message', \org\allbinary\canvas\SpecialMessageUtil::getInstance_0()->get_0());
             (new \org\allbinary\logic\system\security\licensing\registration\XmlRpcRemoteLicenseRegistrationClient())->jinit_XmlRpcRemoteLicenseRegistrationClient_1($abeClientInformation)->get_1($hashtable);
-        } catch (\Throwable $jxN68334) {
-            $jcN68334 = \JR::caught($jxN68334);
-            if (($jcN68334 is \java\lang\Exception)) {
-                $e = $jcN68334;
+        } catch (\Throwable $jxN68407) {
+            $jcN68407 = \JR::caught($jxN68407);
+            if (($jcN68407 is \java\lang\Exception)) {
+                $e = $jcN68407;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('License Registration Exception', 'LicenseRegistrationUtil', 'License Registration', $e);
             } else {
-                throw $jxN68334;
+                throw $jxN68407;
             }
         }
     }

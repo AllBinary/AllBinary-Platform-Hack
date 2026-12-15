@@ -31,18 +31,18 @@ class ShippingMethodsTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67444) {
-            $jcN67444 = \JR::caught($jxN67444);
-            if (($jcN67444 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN67444;
+        } catch (\Throwable $jxN67465) {
+            $jcN67465 = \JR::caught($jxN67465);
+            if (($jcN67465 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN67465;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN67444 is \java\lang\Exception)) {
-                $e = $jcN67444;
+            } else if (($jcN67465 is \java\lang\Exception)) {
+                $e = $jcN67465;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67444;
+                throw $jxN67465;
             }
         }
     }

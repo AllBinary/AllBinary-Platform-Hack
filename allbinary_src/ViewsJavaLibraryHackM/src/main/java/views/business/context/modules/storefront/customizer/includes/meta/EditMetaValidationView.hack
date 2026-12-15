@@ -25,16 +25,16 @@ class EditMetaValidationView extends \views\business\context\modules\storefront\
         try {
             $isValid = true;
             return $isValid;
-        } catch (\Throwable $jxN70262) {
-            $jcN70262 = \JR::caught($jxN70262);
-            if (($jcN70262 is \java\lang\Exception)) {
-                $e = $jcN70262;
+        } catch (\Throwable $jxN71438) {
+            $jcN71438 = \JR::caught($jxN71438);
+            if (($jcN71438 is \java\lang\Exception)) {
+                $e = $jcN71438;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70262;
+                throw $jxN71438;
             }
         }
     }
@@ -42,16 +42,16 @@ class EditMetaValidationView extends \views\business\context\modules\storefront\
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70536) {
-            $jcN70536 = \JR::caught($jxN70536);
-            if (($jcN70536 is \java\lang\Exception)) {
-                $e = $jcN70536;
+        } catch (\Throwable $jxN71712) {
+            $jcN71712 = \JR::caught($jxN71712);
+            if (($jcN71712 is \java\lang\Exception)) {
+                $e = $jcN71712;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70536;
+                throw $jxN71712;
             }
         }
     }

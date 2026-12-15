@@ -61,13 +61,13 @@ class GameCommandCanvas extends \org\allbinary\graphics\displayable\MyCanvas imp
             try {
                 $this->initMenu_0();
                 $this->repaintProcessor->process_0();
-            } catch (\Throwable $jxN86714) {
-                $jcN86714 = \JR::caught($jxN86714);
-                if (($jcN86714 is \java\lang\Exception)) {
-                    $e = $jcN86714;
+            } catch (\Throwable $jxN86895) {
+                $jcN86895 = \JR::caught($jxN86895);
+                if (($jcN86895 is \java\lang\Exception)) {
+                    $e = $jcN86895;
                 throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
                 } else {
-                    throw $jxN86714;
+                    throw $jxN86895;
                 }
             }
         }
@@ -81,13 +81,13 @@ class GameCommandCanvas extends \org\allbinary\graphics\displayable\MyCanvas imp
             $rectangle = $this->createRectangle_1($this->menuForm->size_0());
             $this->menuForm->init_2($rectangle, \org\allbinary\graphics\form\FormTypeFactory::getInstance_0()->VERTICAL_CENTER_FORM);
             $this->update_0();
-        } catch (\Throwable $jxN86935) {
-            $jcN86935 = \JR::caught($jxN86935);
-            if (($jcN86935 is \java\lang\Exception)) {
-                $e = $jcN86935;
+        } catch (\Throwable $jxN87116) {
+            $jcN87116 = \JR::caught($jxN87116);
+            if (($jcN87116 is \java\lang\Exception)) {
+                $e = $jcN87116;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN86935;
+                throw $jxN87116;
             }
         }
         $this->myFontProcessor = \org\allbinary\graphics\font\MyFontProcessor::getInstance_0();
@@ -174,13 +174,13 @@ class GameCommandCanvas extends \org\allbinary\graphics\displayable\MyCanvas imp
             } else {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->gameInputStrings->NO_KEY)->appendint_1($keyCode)->toString_0(), $this, $this->gameInputStrings->ADD_KEY_EVENT);
             }
-        } catch (\Throwable $jxN90419) {
-            $jcN90419 = \JR::caught($jxN90419);
-            if (($jcN90419 is \java\lang\Exception)) {
-                $e = $jcN90419;
+        } catch (\Throwable $jxN90600) {
+            $jcN90600 = \JR::caught($jxN90600);
+            if (($jcN90600 is \java\lang\Exception)) {
+                $e = $jcN90600;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->ADD_KEY_EVENT, $e);
             } else {
-                throw $jxN90419;
+                throw $jxN90600;
             }
         }
     }
@@ -194,13 +194,13 @@ class GameCommandCanvas extends \org\allbinary\graphics\displayable\MyCanvas imp
             } else {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->gameInputStrings->NO_KEY)->appendint_1($keyCode)->toString_0(), $this, $this->gameInputStrings->REMOVE_KEY_EVENT);
             }
-        } catch (\Throwable $jxN91010) {
-            $jcN91010 = \JR::caught($jxN91010);
-            if (($jcN91010 is \java\lang\Exception)) {
-                $e = $jcN91010;
+        } catch (\Throwable $jxN91191) {
+            $jcN91191 = \JR::caught($jxN91191);
+            if (($jcN91191 is \java\lang\Exception)) {
+                $e = $jcN91191;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->REMOVE_KEY_EVENT, $e);
             } else {
-                throw $jxN91010;
+                throw $jxN91191;
             }
         }
     }

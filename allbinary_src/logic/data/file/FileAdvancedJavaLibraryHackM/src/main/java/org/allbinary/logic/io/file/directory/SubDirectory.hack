@@ -51,13 +51,13 @@ class SubDirectory extends \java\lang\Object_ {
         return $stringBuffer->toString_0();
     }
     public function search_2(mixed $a1, dynamic $a2): dynamic {
-        if (\JR::isInt($a1) && \JR::isA($a2, 'AbFile')) {
+        if (\JR::isInt($a1) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->search_2_int_AbFile(\JR::asInt($a1), $a2);
         }
-        if (\JR::isStr($a1) && \JR::isA($a2, 'AbFile')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->search_2_String_AbFile(\JR::dyn($a1), $a2);
         }
-        if (\JR::isA($a1, 'FileFilter') && \JR::isA($a2, 'AbFile')) {
+        if ((\JR::isA($a1, 'FileFilter') || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->search_2_FileFilter_AbFile(\JR::dyn($a1), $a2);
         }
         return $this->search_2_int_AbFile(\JR::asInt($a1), $a2);

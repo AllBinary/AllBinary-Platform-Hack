@@ -158,20 +158,20 @@ class Replace extends \java\lang\Object_ {
             $replaceCat = (new \org\allbinary\logic\string\regex\replace\Replace())->jinit_Replace_2('abcdefghijklmnopqrstuxwxyzabcdefghijklmnopqrstuxwxyz', $stringUtil->EMPTY_STRING);
             $testString = $replaceCat->all_1($testString);
             \java\lang\System::$out->println_1(('New String: ' . \JR::s($testString)));
-        } catch (\Throwable $jxN73796) {
-            $jcN73796 = \JR::caught($jxN73796);
-            if (($jcN73796 is \java\lang\Exception)) {
-                $e = $jcN73796;
+        } catch (\Throwable $jxN73834) {
+            $jcN73834 = \JR::caught($jxN73834);
+            if (($jcN73834 is \java\lang\Exception)) {
+                $e = $jcN73834;
             } else {
-                throw $jxN73796;
+                throw $jxN73834;
             }
         }
     }
     public function jinit_Replace_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return $this->jinit_Replace_2_String_String($a1, $a2);
         }
-        if (\JR::isArr($a1) && \JR::isArr($a2)) {
+        if ((\JR::isArr($a1) || $a1 === null) && (\JR::isArr($a2) || $a2 === null)) {
             return $this->jinit_Replace_2_StringA_StringA($a1, $a2);
         }
         return $this->jinit_Replace_2_String_String($a1, $a2);

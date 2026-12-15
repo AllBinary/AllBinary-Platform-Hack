@@ -57,17 +57,17 @@ class Email extends \java\lang\Object_ implements \org\allbinary\logic\communica
                 $mimeBodyParts->a[1] = (new \javax\mail\internet\MimeBodyPart())->jinit_MimeBodyPart_2($internetHeaders, \JS::getBytes_0($htmlAttachment));
             }
             $this->init_8($server, null, \JR::arr(vec[(new \javax\mail\internet\InternetAddress())->jinit_InternetAddress_1($from)]), \JR::arr(vec[(new \javax\mail\internet\InternetAddress())->jinit_InternetAddress_1($to)]), null, null, $subject, $mimeBodyParts);
-        } catch (\Throwable $jxN73852) {
-            $jcN73852 = \JR::caught($jxN73852);
-            if (($jcN73852 is \java\lang\Exception)) {
-                $e = $jcN73852;
+        } catch (\Throwable $jxN74028) {
+            $jcN74028 = \JR::caught($jxN74028);
+            if (($jcN74028 is \java\lang\Exception)) {
+                $e = $jcN74028;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'emailConstructor', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73852;
+                throw $jxN74028;
             }
         }
     }
@@ -82,16 +82,16 @@ class Email extends \java\lang\Object_ implements \org\allbinary\logic\communica
                 }
                 $this->properties->put_2(self::$SMTP_LOCAL_HOST, 'FakeHostName');
             }
-        } catch (\Throwable $jxN74978) {
-            $jcN74978 = \JR::caught($jxN74978);
-            if (($jcN74978 is \java\lang\Exception)) {
-                $e = $jcN74978;
+        } catch (\Throwable $jxN75154) {
+            $jcN75154 = \JR::caught($jxN75154);
+            if (($jcN75154 is \java\lang\Exception)) {
+                $e = $jcN75154;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4('Continuing on Exception: Unable to get HostName', $this, 'init()', $e);
             }
             $this->properties->put_2(self::$SMTP_LOCAL_HOST, 'FakeHostName');
             } else {
-                throw $jxN74978;
+                throw $jxN75154;
             }
         }
         if ($this->isDebug) {
@@ -172,16 +172,16 @@ class Email extends \java\lang\Object_ implements \org\allbinary\logic\communica
                 }
             }
             return $hashMap;
-        } catch (\Throwable $jxN76640) {
-            $jcN76640 = \JR::caught($jxN76640);
-            if (($jcN76640 is \java\lang\Exception)) {
-                $e = $jcN76640;
+        } catch (\Throwable $jxN76816) {
+            $jcN76816 = \JR::caught($jxN76816);
+            if (($jcN76816 is \java\lang\Exception)) {
+                $e = $jcN76816;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toHashMap()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN76640;
+                throw $jxN76816;
             }
         }
     }

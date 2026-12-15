@@ -24,16 +24,16 @@ class UpdateOrderHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\UpdateOrderHelper())->jinit_UpdateOrderHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68643) {
-            $jcN68643 = \JR::caught($jxN68643);
-            if (($jcN68643 is \java\lang\Exception)) {
-                $e = $jcN68643;
+        } catch (\Throwable $jxN68668) {
+            $jcN68668 = \JR::caught($jxN68668);
+            if (($jcN68668 is \java\lang\Exception)) {
+                $e = $jcN68668;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68643;
+                throw $jxN68668;
             }
         }
     }

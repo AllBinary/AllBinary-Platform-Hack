@@ -40,14 +40,14 @@ class Sound extends \java\lang\Object_ implements \org\allbinary\media\audio\Sou
     public function run_0(): void {
         try {
             $this->player->start_0();
-        } catch (\Throwable $jxN70492) {
-            $jcN70492 = \JR::caught($jxN70492);
-            if (($jcN70492 is \java\lang\Exception)) {
-                $e = $jcN70492;
+        } catch (\Throwable $jxN70513) {
+            $jcN70513 = \JR::caught($jxN70513);
+            if (($jcN70513 is \java\lang\Exception)) {
+                $e = $jcN70513;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::put_3($commonStrings->EXCEPTION, $this, $commonStrings->RUN);
             } else {
-                throw $jxN70492;
+                throw $jxN70513;
             }
         }
     }

@@ -24,14 +24,14 @@ class ViewCustomizersTag extends \tags\StoreValidationTransformTag {
             $this->setName_1('Add Validation Customizers View');
             $this->setObjectFile_1('views.admin.customizers.CustomizersValidationView');
             return parent::doStartTag_0();
-        } catch (\Throwable $jxN67023) {
-            $jcN67023 = \JR::caught($jxN67023);
-            if (($jcN67023 is \java\lang\Exception)) {
-                $e = $jcN67023;
+        } catch (\Throwable $jxN67042) {
+            $jcN67042 = \JR::caught($jxN67042);
+            if (($jcN67042 is \java\lang\Exception)) {
+                $e = $jcN67042;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67023;
+                throw $jxN67042;
             }
         }
     }

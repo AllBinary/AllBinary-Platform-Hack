@@ -33,14 +33,14 @@ class TouchButtonInput extends \org\allbinary\game\input\Input implements \org\a
         try {
             $gameKey = $inputToGameKeyMapping->getInstance_1($this->getId_0());
             $this->gameKeyEvent = $this->gameKeyEventFactory->getInstanceForInput_2($this, $gameKey);
-        } catch (\Throwable $jxN69210) {
-            $jcN69210 = \JR::caught($jxN69210);
-            if (($jcN69210 is \java\lang\Exception)) {
-                $e = $jcN69210;
+        } catch (\Throwable $jxN69240) {
+            $jcN69240 = \JR::caught($jxN69240);
+            if (($jcN69240 is \java\lang\Exception)) {
+                $e = $jcN69240;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->UPDATE, $e);
             } else {
-                throw $jxN69210;
+                throw $jxN69240;
             }
         }
     }

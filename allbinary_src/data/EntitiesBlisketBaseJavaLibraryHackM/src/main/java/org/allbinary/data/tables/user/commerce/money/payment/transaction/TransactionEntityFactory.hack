@@ -29,17 +29,17 @@ class TransactionEntityFactory extends \java\lang\Object_ {
     public function getTransactionEntityInstance_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\user\commerce\money\payment\transaction\TransactionEntity())->jinit_TransactionEntity_0();
-        } catch (\Throwable $jxN71126) {
-            $jcN71126 = \JR::caught($jxN71126);
-            if (($jcN71126 is \java\lang\Exception)) {
-                $e = $jcN71126;
+        } catch (\Throwable $jxN71175) {
+            $jcN71175 = \JR::caught($jxN71175);
+            if (($jcN71175 is \java\lang\Exception)) {
+                $e = $jcN71175;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71126;
+                throw $jxN71175;
             }
         }
     }

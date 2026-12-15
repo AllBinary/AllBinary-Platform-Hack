@@ -93,13 +93,13 @@ class TestInputForMotionRectanglesResultsWorker extends \java\lang\Object_ imple
             $this->getMotionRectanglesVector_0()->remove_1($motionRectangles);
             $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->ELAPSED) . ($timeHelper->getElapsedTNT_0())), $this, $this->commonStrings->RUN);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN75949) {
-            $jcN75949 = \JR::caught($jxN75949);
-            if (($jcN75949 is \java\lang\Exception)) {
-                $e = $jcN75949;
+        } catch (\Throwable $jxN76083) {
+            $jcN76083 = \JR::caught($jxN76083);
+            if (($jcN76083 is \java\lang\Exception)) {
+                $e = $jcN76083;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN75949;
+                throw $jxN76083;
             }
         }
     }

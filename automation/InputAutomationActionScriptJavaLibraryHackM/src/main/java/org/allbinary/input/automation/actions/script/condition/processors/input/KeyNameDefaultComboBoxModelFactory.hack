@@ -20,7 +20,7 @@ class KeyNameDefaultComboBoxModelFactory extends \java\lang\Object_ {
         return $this;
     }
     public static function getInstance_0(): dynamic {
-        $defaultComboBoxModel = (new \org\allbinary\input\automation\actions\script\condition\processors\input\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
+        $defaultComboBoxModel = (new \javax\swing\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
         $keyArray = \org\allbinary\input\KeySingletonFactory::getArray_0();
         $index = 0;
         for (; ($index < \JR::alen($keyArray)); $index = \JR::i32($index + 1)) {

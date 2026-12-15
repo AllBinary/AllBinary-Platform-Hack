@@ -23,13 +23,13 @@ class NewValidationView extends \views\admin\inventory\InventoryItemView impleme
     public function isValid_0(): dynamic {
         try {
             return true;
-        } catch (\Throwable $jxN70554) {
-            $jcN70554 = \JR::caught($jxN70554);
-            if (($jcN70554 is \java\lang\Exception)) {
-                $e = $jcN70554;
+        } catch (\Throwable $jxN71728) {
+            $jcN71728 = \JR::caught($jxN71728);
+            if (($jcN71728 is \java\lang\Exception)) {
+                $e = $jcN71728;
             return false;
             } else {
-                throw $jxN70554;
+                throw $jxN71728;
             }
         }
     }

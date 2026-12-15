@@ -57,13 +57,13 @@ class AbFileSystem extends \java\lang\Object_ {
             if (($size > 0)) {
                 return \JR::newString($bytes, 0, $size);
             }
-        } catch (\Throwable $jxN70269) {
-            $jcN70269 = \JR::caught($jxN70269);
-            if (($jcN70269 is \java\lang\Exception)) {
-                $e = $jcN70269;
+        } catch (\Throwable $jxN70295) {
+            $jcN70295 = \JR::caught($jxN70295);
+            if (($jcN70295 is \java\lang\Exception)) {
+                $e = $jcN70295;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'readAsString', $e);
             } else {
-                throw $jxN70269;
+                throw $jxN70295;
             }
         } finally {
             $this->close_1($closeable);
@@ -77,14 +77,14 @@ class AbFileSystem extends \java\lang\Object_ {
                 $inputStream->close_0();
             }
             return true;
-        } catch (\Throwable $jxN70725) {
-            $jcN70725 = \JR::caught($jxN70725);
-            if (($jcN70725 is \java\lang\Exception)) {
-                $e = $jcN70725;
+        } catch (\Throwable $jxN70751) {
+            $jcN70751 = \JR::caught($jxN70751);
+            if (($jcN70751 is \java\lang\Exception)) {
+                $e = $jcN70751;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CLOSE, $e);
             return false;
             } else {
-                throw $jxN70725;
+                throw $jxN70751;
             }
         }
     }

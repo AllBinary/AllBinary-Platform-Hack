@@ -29,16 +29,16 @@ class StoreFrontComponent extends \views\business\context\modules\storefront\Htt
     public function view_0(): dynamic {
         try {
             return parent::view_0();
-        } catch (\Throwable $jxN71121) {
-            $jcN71121 = \JR::caught($jxN71121);
-            if (($jcN71121 is \java\lang\Exception)) {
-                $e = $jcN71121;
+        } catch (\Throwable $jxN71265) {
+            $jcN71265 = \JR::caught($jxN71265);
+            if (($jcN71265 is \java\lang\Exception)) {
+                $e = $jcN71265;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71121;
+                throw $jxN71265;
             }
         }
     }

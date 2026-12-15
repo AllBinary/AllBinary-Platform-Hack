@@ -39,16 +39,16 @@ class TitleBodyCustomizerView extends \views\business\context\modules\storefront
             $success = \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($this->getDoc_0());
             $result = (new \org\allbinary\logic\visual\transform\StoreTransformer())->jinit_StoreTransformer_2($this->abeClientInformation, $this->getTransformInfoInterface_0())->translate_1($success);
             return \org\apache\commons\lang3\StringEscapeUtils::unescapeHtml3_1($result);
-        } catch (\Throwable $jxN72176) {
-            $jcN72176 = \JR::caught($jxN72176);
-            if (($jcN72176 is \java\lang\Exception)) {
-                $e = $jcN72176;
+        } catch (\Throwable $jxN73367) {
+            $jcN73367 = \JR::caught($jxN73367);
+            if (($jcN73367 is \java\lang\Exception)) {
+                $e = $jcN73367;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72176;
+                throw $jxN73367;
             }
         }
     }

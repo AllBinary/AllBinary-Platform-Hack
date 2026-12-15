@@ -34,13 +34,13 @@ class WaypointLayer extends \org\allbinary\game\layer\AdvancedRTSGameLayer {
     public function processTick_1(dynamic $allBinaryLayerManager): void {
         try {
             $this->indexedButShouldBeRotationAnimationInterface->nextFrame_0();
-        } catch (\Throwable $jxN79854) {
-            $jcN79854 = \JR::caught($jxN79854);
-            if (($jcN79854 is \java\lang\Exception)) {
-                $e = $jcN79854;
+        } catch (\Throwable $jxN81235) {
+            $jcN81235 = \JR::caught($jxN81235);
+            if (($jcN81235 is \java\lang\Exception)) {
+                $e = $jcN81235;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processTick', $e);
             } else {
-                throw $jxN79854;
+                throw $jxN81235;
             }
         }
     }

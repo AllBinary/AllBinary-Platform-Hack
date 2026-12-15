@@ -48,16 +48,16 @@ class InsertThemeValidationView extends \views\business\context\modules\storefro
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this->validationInterface);
             }
             return $isValid;
-        } catch (\Throwable $jxN71379) {
-            $jcN71379 = \JR::caught($jxN71379);
-            if (($jcN71379 is \java\lang\Exception)) {
-                $e = $jcN71379;
+        } catch (\Throwable $jxN72562) {
+            $jcN72562 = \JR::caught($jxN72562);
+            if (($jcN72562 is \java\lang\Exception)) {
+                $e = $jcN72562;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71379;
+                throw $jxN72562;
             }
         }
     }
@@ -65,16 +65,16 @@ class InsertThemeValidationView extends \views\business\context\modules\storefro
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72089) {
-            $jcN72089 = \JR::caught($jxN72089);
-            if (($jcN72089 is \java\lang\Exception)) {
-                $e = $jcN72089;
+        } catch (\Throwable $jxN73272) {
+            $jcN73272 = \JR::caught($jxN73272);
+            if (($jcN73272 is \java\lang\Exception)) {
+                $e = $jcN73272;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN72089;
+                throw $jxN73272;
             }
         }
     }
@@ -87,16 +87,16 @@ class InsertThemeValidationView extends \views\business\context\modules\storefro
     public function view_0(): dynamic {
         try {
             return \views\business\context\modules\storefront\customizer\StoreCustomizerComponentUtil::getInstance_0()->generate_2($this->abeClientInformation, $this->getTransformInfoInterface_0());
-        } catch (\Throwable $jxN72436) {
-            $jcN72436 = \JR::caught($jxN72436);
-            if (($jcN72436 is \java\lang\Exception)) {
-                $e = $jcN72436;
+        } catch (\Throwable $jxN73619) {
+            $jcN73619 = \JR::caught($jxN73619);
+            if (($jcN73619 is \java\lang\Exception)) {
+                $e = $jcN73619;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72436;
+                throw $jxN73619;
             }
         }
     }

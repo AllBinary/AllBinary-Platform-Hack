@@ -24,17 +24,17 @@ class AdvertisementsEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\advertisement\AdvertisementsEntity())->jinit_AdvertisementsEntity_0();
-        } catch (\Throwable $jxN71057) {
-            $jcN71057 = \JR::caught($jxN71057);
-            if (($jcN71057 is \java\lang\Exception)) {
-                $e = $jcN71057;
+        } catch (\Throwable $jxN71106) {
+            $jcN71106 = \JR::caught($jxN71106);
+            if (($jcN71106 is \java\lang\Exception)) {
+                $e = $jcN71106;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, 'AdvertisementEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71057;
+                throw $jxN71106;
             }
         }
     }

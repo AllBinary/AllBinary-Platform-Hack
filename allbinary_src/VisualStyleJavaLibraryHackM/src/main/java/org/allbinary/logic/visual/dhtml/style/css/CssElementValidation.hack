@@ -36,16 +36,16 @@ class CssElementValidation extends \org\allbinary\logic\visual\dhtml\style\css\C
                 $this->logUtil->putF_3(('CssElementValidation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN69208) {
-            $jcN69208 = \JR::caught($jxN69208);
-            if (($jcN69208 is \java\lang\Exception)) {
-                $e = $jcN69208;
+        } catch (\Throwable $jxN70367) {
+            $jcN70367 = \JR::caught($jxN70367);
+            if (($jcN70367 is \java\lang\Exception)) {
+                $e = $jcN70367;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate data', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69208;
+                throw $jxN70367;
             }
         }
     }
@@ -55,16 +55,16 @@ class CssElementValidation extends \org\allbinary\logic\visual\dhtml\style\css\C
             $stringBuffer->append_1($this->getValue_0());
             $stringBuffer->append_1(' Css Style is not valid.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN69727) {
-            $jcN69727 = \JR::caught($jxN69727);
-            if (($jcN69727 is \java\lang\Exception)) {
-                $e = $jcN69727;
+        } catch (\Throwable $jxN70886) {
+            $jcN70886 = \JR::caught($jxN70886);
+            if (($jcN70886 is \java\lang\Exception)) {
+                $e = $jcN70886;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation info error', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Data';
             } else {
-                throw $jxN69727;
+                throw $jxN70886;
             }
         }
     }

@@ -92,16 +92,16 @@ class AbSqlTableUtil extends \java\lang\Object_ {
             $backupFile->createNewFile_0();
             $outputStream = (new \org\allbinary\logic\io\AbFileOutputStream())->jinit_AbFileOutputStream_1($backupFile);
             return $outputStream;
-        } catch (\Throwable $jxN75110) {
-            $jcN75110 = \JR::caught($jxN75110);
-            if (($jcN75110 is \java\lang\Exception)) {
-                $e = $jcN75110;
+        } catch (\Throwable $jxN75179) {
+            $jcN75179 = \JR::caught($jxN75179);
+            if (($jcN75179 is \java\lang\Exception)) {
+                $e = $jcN75179;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4('Create File', $this, $this->METHOD_GET_OUTPUT_STREAM, $e);
             }
             return null;
             } else {
-                throw $jxN75110;
+                throw $jxN75179;
             }
         }
     }
@@ -129,16 +129,16 @@ class AbSqlTableUtil extends \java\lang\Object_ {
             $backupFileBak->createNewFile_0();
             \org\allbinary\logic\io\file\FileUtil::getInstance_0()->copy_2($path, $backupAbPath);
             return true;
-        } catch (\Throwable $jxN75805) {
-            $jcN75805 = \JR::caught($jxN75805);
-            if (($jcN75805 is \java\lang\Exception)) {
-                $e = $jcN75805;
+        } catch (\Throwable $jxN75874) {
+            $jcN75874 = \JR::caught($jxN75874);
+            if (($jcN75874 is \java\lang\Exception)) {
+                $e = $jcN75874;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->METHOD_BACKUP_FILE, $e);
             }
             return false;
             } else {
-                throw $jxN75805;
+                throw $jxN75874;
             }
         }
     }
@@ -198,16 +198,16 @@ class AbSqlTableUtil extends \java\lang\Object_ {
             }
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($outputStream);
             return ((\JR::s($this->TABLE_LABEL) . \JR::s($tableName)) . \JR::s($this->BACKUP_SUCCESS));
-        } catch (\Throwable $jxN77585) {
-            $jcN77585 = \JR::caught($jxN77585);
-            if (($jcN77585 is \java\lang\Exception)) {
-                $e = $jcN77585;
+        } catch (\Throwable $jxN77654) {
+            $jcN77654 = \JR::caught($jxN77654);
+            if (($jcN77654 is \java\lang\Exception)) {
+                $e = $jcN77654;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4("Backup Table Failed\nSQL Statement", $this, $this->METHOD_BACKUP_TABLE, $e);
             }
             return ((\JR::s($this->TABLE_LABEL) . \JR::s($tableName)) . ' Backup Failed');
             } else {
-                throw $jxN77585;
+                throw $jxN77654;
             }
         }
     }
@@ -255,10 +255,10 @@ class AbSqlTableUtil extends \java\lang\Object_ {
             $stringBuffer->append_1($tableName);
             $stringBuffer->append_1($this->PORTION_RESTORED);
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN79290) {
-            $jcN79290 = \JR::caught($jxN79290);
-            if (($jcN79290 is \java\lang\Exception)) {
-                $e = $jcN79290;
+        } catch (\Throwable $jxN79359) {
+            $jcN79359 = \JR::caught($jxN79359);
+            if (($jcN79359 is \java\lang\Exception)) {
+                $e = $jcN79359;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4("Restore Table Failed\nSQL Statement", $this, $this->METHOD_RESTORE_TABLE, $e);
             }
@@ -268,7 +268,7 @@ class AbSqlTableUtil extends \java\lang\Object_ {
             $stringBuffer->append_1(' Restoration Failed');
             return $stringBuffer->toString_0();
             } else {
-                throw $jxN79290;
+                throw $jxN79359;
             }
         }
     }

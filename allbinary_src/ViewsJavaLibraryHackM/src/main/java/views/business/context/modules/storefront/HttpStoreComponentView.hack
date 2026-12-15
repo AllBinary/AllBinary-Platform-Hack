@@ -36,16 +36,16 @@ class HttpStoreComponentView extends \views\HttpComponentView {
             $success = \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($this->getDoc_0());
             $result = (new \org\allbinary\logic\visual\transform\StoreTransformer())->jinit_StoreTransformer_2($this->abeClientInformation, $this->getTransformInfoInterface_0())->translate_1($success);
             return $result;
-        } catch (\Throwable $jxN70476) {
-            $jcN70476 = \JR::caught($jxN70476);
-            if (($jcN70476 is \java\lang\Exception)) {
-                $e = $jcN70476;
+        } catch (\Throwable $jxN70623) {
+            $jcN70623 = \JR::caught($jxN70623);
+            if (($jcN70623 is \java\lang\Exception)) {
+                $e = $jcN70623;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70476;
+                throw $jxN70623;
             }
         }
     }

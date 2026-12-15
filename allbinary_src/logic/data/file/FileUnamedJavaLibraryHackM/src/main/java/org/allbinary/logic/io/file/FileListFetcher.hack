@@ -31,14 +31,14 @@ class FileListFetcher extends \java\lang\Object_ {
         try {
             $files = $this->subDirectory->search_1(\org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN68935) {
-            $jcN68935 = \JR::caught($jxN68935);
-            if (($jcN68935 is \java\lang\Exception)) {
-                $e = $jcN68935;
+        } catch (\Throwable $jxN68967) {
+            $jcN68967 = \JR::caught($jxN68967);
+            if (($jcN68967 is \java\lang\Exception)) {
+                $e = $jcN68967;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN68935;
+                throw $jxN68967;
             }
         }
         return null;
@@ -54,14 +54,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN69228) {
-            $jcN69228 = \JR::caught($jxN69228);
-            if (($jcN69228 is \java\lang\Exception)) {
-                $e = $jcN69228;
+        } catch (\Throwable $jxN69260) {
+            $jcN69260 = \JR::caught($jxN69260);
+            if (($jcN69260 is \java\lang\Exception)) {
+                $e = $jcN69260;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN69228;
+                throw $jxN69260;
             }
         }
         return null;
@@ -73,14 +73,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN69846) {
-            $jcN69846 = \JR::caught($jxN69846);
-            if (($jcN69846 is \java\lang\Exception)) {
-                $e = $jcN69846;
+        } catch (\Throwable $jxN69878) {
+            $jcN69878 = \JR::caught($jxN69878);
+            if (($jcN69878 is \java\lang\Exception)) {
+                $e = $jcN69878;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN69846;
+                throw $jxN69878;
             }
         }
         return null;
@@ -92,14 +92,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionBooleanFileVisitor_2($includeExtensionBasicArrayList, $pathIncludes));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN70327) {
-            $jcN70327 = \JR::caught($jxN70327);
-            if (($jcN70327 is \java\lang\Exception)) {
-                $e = $jcN70327;
+        } catch (\Throwable $jxN70359) {
+            $jcN70359 = \JR::caught($jxN70359);
+            if (($jcN70359 is \java\lang\Exception)) {
+                $e = $jcN70359;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN70327;
+                throw $jxN70359;
             }
         }
         return null;
@@ -115,14 +115,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN70840) {
-            $jcN70840 = \JR::caught($jxN70840);
-            if (($jcN70840 is \java\lang\Exception)) {
-                $e = $jcN70840;
+        } catch (\Throwable $jxN70872) {
+            $jcN70872 = \JR::caught($jxN70872);
+            if (($jcN70872 is \java\lang\Exception)) {
+                $e = $jcN70872;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN70840;
+                throw $jxN70872;
             }
         }
         return null;
@@ -134,14 +134,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN71458) {
-            $jcN71458 = \JR::caught($jxN71458);
-            if (($jcN71458 is \java\lang\Exception)) {
-                $e = $jcN71458;
+        } catch (\Throwable $jxN71490) {
+            $jcN71490 = \JR::caught($jxN71490);
+            if (($jcN71490 is \java\lang\Exception)) {
+                $e = $jcN71490;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN71458;
+                throw $jxN71490;
             }
         }
         return null;
@@ -151,32 +151,32 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryBooleanFileVisitor())->jinit_DirectoryBooleanFileVisitor_0());
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN71939) {
-            $jcN71939 = \JR::caught($jxN71939);
-            if (($jcN71939 is \java\lang\Exception)) {
-                $e = $jcN71939;
+        } catch (\Throwable $jxN71971) {
+            $jcN71971 = \JR::caught($jxN71971);
+            if (($jcN71971 is \java\lang\Exception)) {
+                $e = $jcN71971;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN71939;
+                throw $jxN71971;
             }
         }
         return null;
     }
     public function getFiles_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return $this->getFiles_2_String_String($a1, $a2);
         }
-        if (\JR::isStr($a1) && \JR::isArr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isArr($a2) || $a2 === null)) {
             return $this->getFiles_2_String_StringA($a1, $a2);
         }
         return $this->getFiles_2_String_String($a1, $a2);
     }
     public function getTrackedFiles_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return $this->getTrackedFiles_2_String_String($a1, $a2);
         }
-        if (\JR::isStr($a1) && \JR::isArr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isArr($a2) || $a2 === null)) {
             return $this->getTrackedFiles_2_String_StringA($a1, $a2);
         }
         return $this->getTrackedFiles_2_String_String($a1, $a2);

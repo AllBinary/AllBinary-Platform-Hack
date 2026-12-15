@@ -198,13 +198,13 @@ class AdvancedRTSGameLayer extends \org\allbinary\game\layer\RTSLayer implements
                 $waypoint = $this->getWaypointBehavior_0()->getWaypoint_0();
                 $waypoint->reset_0();
             }
-        } catch (\Throwable $jxN97749) {
-            $jcN97749 = \JR::caught($jxN97749);
-            if (($jcN97749 is \java\lang\Exception)) {
-                $e = $jcN97749;
+        } catch (\Throwable $jxN98901) {
+            $jcN98901 = \JR::caught($jxN98901);
+            if (($jcN98901 is \java\lang\Exception)) {
+                $e = $jcN98901;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onDestroyed', $e);
             } else {
-                throw $jxN97749;
+                throw $jxN98901;
             }
         }
     }

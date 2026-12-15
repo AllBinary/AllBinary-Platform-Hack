@@ -36,20 +36,20 @@ class StoreFrontTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('getCurrentLocation', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70918) {
-            $jcN70918 = \JR::caught($jxN70918);
-            if (($jcN70918 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70918;
+        } catch (\Throwable $jxN70977) {
+            $jcN70977 = \JR::caught($jxN70977);
+            if (($jcN70977 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70977;
             throw \JR::t($e);
-            } else if (($jcN70918 is \java\lang\Exception)) {
-                $e = $jcN70918;
+            } else if (($jcN70977 is \java\lang\Exception)) {
+                $e = $jcN70977;
             $error = 'Failed to retrieve current location';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getCurrentLocation()', $e);
             }
             return $error;
             } else {
-                throw $jxN70918;
+                throw $jxN70977;
             }
         }
     }
@@ -59,20 +59,20 @@ class StoreFrontTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('getCurrentHomeLocation', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN71421) {
-            $jcN71421 = \JR::caught($jxN71421);
-            if (($jcN71421 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71421;
+        } catch (\Throwable $jxN71480) {
+            $jcN71480 = \JR::caught($jxN71480);
+            if (($jcN71480 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71480;
             throw \JR::t($e);
-            } else if (($jcN71421 is \java\lang\Exception)) {
-                $e = $jcN71421;
+            } else if (($jcN71480 is \java\lang\Exception)) {
+                $e = $jcN71480;
             $error = 'Failed to retrieve current home location';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getCurrentHomeLocation()', $e);
             }
             return $error;
             } else {
-                throw $jxN71421;
+                throw $jxN71480;
             }
         }
     }
@@ -88,18 +88,18 @@ class StoreFrontTag extends \tags\CustomTagSupport {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71924) {
-            $jcN71924 = \JR::caught($jxN71924);
-            if (($jcN71924 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71924;
+        } catch (\Throwable $jxN71983) {
+            $jcN71983 = \JR::caught($jxN71983);
+            if (($jcN71983 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71983;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71924 is \java\lang\Exception)) {
-                $e = $jcN71924;
+            } else if (($jcN71983 is \java\lang\Exception)) {
+                $e = $jcN71983;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71924;
+                throw $jxN71983;
             }
         }
     }

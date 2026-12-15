@@ -53,7 +53,7 @@ class AllMotionRectangles extends \org\allbinary\media\image\comparison\motion\M
     }
     public function addPixelDeltaToAMotionRectangle_1(dynamic $pixelDelta): void {
         if ((!$this->addPixelDeltaToExistingMotionRectangle_1($pixelDelta))) {
-            $newRectangle = (new \org\allbinary\media\image\comparison\motion\Rectangle())->jinit_Rectangle_4($pixelDelta->getPoint_0()->getX_0(), $pixelDelta->getPoint_0()->getY_0(), 1, 1);
+            $newRectangle = (new \java\awt\Rectangle())->jinit_Rectangle_4($pixelDelta->getPoint_0()->getX_0(), $pixelDelta->getPoint_0()->getY_0(), 1, 1);
             $motionRectangle = (new \org\allbinary\media\image\comparison\motion\MotionRectangle())->jinit_MotionRectangle_1($newRectangle);
             $motionRectangle->getPixelDeltaVector_0()->add_1($pixelDelta);
             $this->getVector_0()->add_1($motionRectangle);

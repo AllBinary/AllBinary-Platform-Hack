@@ -64,13 +64,13 @@ class CheatGameInputProcessor extends \org\allbinary\game\input\PlayerGameInput 
                 }
             }
             $list->clear_0();
-        } catch (\Throwable $jxN82988) {
-            $jcN82988 = \JR::caught($jxN82988);
-            if (($jcN82988 is \java\lang\Exception)) {
-                $e = $jcN82988;
+        } catch (\Throwable $jxN83232) {
+            $jcN83232 = \JR::caught($jxN83232);
+            if (($jcN83232 is \java\lang\Exception)) {
+                $e = $jcN83232;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->UPDATE, $e);
             } else {
-                throw $jxN82988;
+                throw $jxN83232;
             }
         }
     }

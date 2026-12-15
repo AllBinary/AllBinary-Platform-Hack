@@ -35,17 +35,17 @@ class DownloadItemsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN71838) {
-            $jcN71838 = \JR::caught($jxN71838);
-            if (($jcN71838 is \java\lang\Exception)) {
-                $e = $jcN71838;
+        } catch (\Throwable $jxN72003) {
+            $jcN72003 = \JR::caught($jxN72003);
+            if (($jcN72003 is \java\lang\Exception)) {
+                $e = $jcN72003;
             $error = (('Failed to insert ' . \JR::s($this->downloadableItem->getId_0())) . ' into downloaditems table');
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'inserts()', $e);
             }
             return $error;
             } else {
-                throw $jxN71838;
+                throw $jxN72003;
             }
         }
     }
@@ -57,17 +57,17 @@ class DownloadItemsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN72381) {
-            $jcN72381 = \JR::caught($jxN72381);
-            if (($jcN72381 is \java\lang\Exception)) {
-                $e = $jcN72381;
+        } catch (\Throwable $jxN72546) {
+            $jcN72546 = \JR::caught($jxN72546);
+            if (($jcN72546 is \java\lang\Exception)) {
+                $e = $jcN72546;
             $error = 'Failed to delete';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN72381;
+                throw $jxN72546;
             }
         }
     }
@@ -80,17 +80,17 @@ class DownloadItemsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3(((\JR::s($this->downloadableItem->getId_0()) . \JR::s(\org\allbinary\string\CommonSeps::getInstance_0()->SPACE)) . \JR::s($success)), $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN72823) {
-            $jcN72823 = \JR::caught($jxN72823);
-            if (($jcN72823 is \java\lang\Exception)) {
-                $e = $jcN72823;
+        } catch (\Throwable $jxN72988) {
+            $jcN72988 = \JR::caught($jxN72988);
+            if (($jcN72988 is \java\lang\Exception)) {
+                $e = $jcN72988;
             $error = ('Failed to update: ' . \JR::s($this->downloadableItem->getId_0()));
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN72823;
+                throw $jxN72988;
             }
         }
     }

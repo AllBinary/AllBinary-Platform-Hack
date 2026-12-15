@@ -78,13 +78,13 @@ class GameConfigurationCentral extends \java\lang\Object_ {
             } else {
                 $this->logUtil->putF_3('No Game Configuration To Load', $this, $commonStrings->LOAD);
             }
-        } catch (\Throwable $jxN72313) {
-            $jcN72313 = \JR::caught($jxN72313);
-            if (($jcN72313 is \java\lang\Exception)) {
-                $e = $jcN72313;
+        } catch (\Throwable $jxN72395) {
+            $jcN72395 = \JR::caught($jxN72395);
+            if (($jcN72395 is \java\lang\Exception)) {
+                $e = $jcN72395;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->LOAD, $e);
             } else {
-                throw $jxN72313;
+                throw $jxN72395;
             }
         }
     }

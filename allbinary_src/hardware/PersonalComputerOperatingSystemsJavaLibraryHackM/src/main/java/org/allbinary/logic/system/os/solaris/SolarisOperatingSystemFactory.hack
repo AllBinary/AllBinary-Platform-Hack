@@ -41,17 +41,17 @@ class SolarisOperatingSystemFactory extends \java\lang\Object_ {
                 }
             }
             return $operatingSystemInterface;
-        } catch (\Throwable $jxN69068) {
-            $jcN69068 = \JR::caught($jxN69068);
-            if (($jcN69068 is \java\lang\Exception)) {
-                $e = $jcN69068;
+        } catch (\Throwable $jxN69096) {
+            $jcN69096 = \JR::caught($jxN69096);
+            if (($jcN69096 is \java\lang\Exception)) {
+                $e = $jcN69096;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return \org\allbinary\logic\system\os\NoOperatingSystem::$NO_OPERATING_SYSTEM;
             } else {
-                throw $jxN69068;
+                throw $jxN69096;
             }
         }
     }

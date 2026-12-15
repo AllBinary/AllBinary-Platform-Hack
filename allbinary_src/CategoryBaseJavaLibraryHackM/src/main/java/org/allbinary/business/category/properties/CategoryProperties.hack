@@ -124,13 +124,13 @@ class CategoryProperties extends \java\lang\Object_ implements \org\allbinary\bu
         return null;
     }
     public function jinit_CategoryProperties_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_CategoryProperties_1_String($a1);
         }
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_CategoryProperties_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_CategoryProperties_1_HashMap($a1);
         }
         return $this->jinit_CategoryProperties_1_String($a1);

@@ -39,13 +39,13 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
             $this->selectedFrame = 0;
             $this->propertiesJPanel->set_1($this->workAreaJTreeJPanel);
             $this->canvasHolderJPanel->add_1($canvasJPanel);
-        } catch (\Throwable $jxN78458) {
-            $jcN78458 = \JR::caught($jxN78458);
-            if (($jcN78458 is \java\lang\Exception)) {
-                $e = $jcN78458;
+        } catch (\Throwable $jxN78683) {
+            $jcN78683 = \JR::caught($jxN78683);
+            if (($jcN78683 is \java\lang\Exception)) {
+                $e = $jcN78683;
             throw \JR::t($e);
             } else {
-                throw $jxN78458;
+                throw $jxN78683;
             }
         }
         return $this;
@@ -68,16 +68,16 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
             $this->selectedFrame = 0;
             $this->canvasHolderJPanel->add_1($this->getCurrentFrame_0());
             $this->propertiesJPanel->set_1($this->workAreaJTreeJPanel);
-        } catch (\Throwable $jxN78945) {
-            $jcN78945 = \JR::caught($jxN78945);
-            if (($jcN78945 is \java\lang\Exception)) {
-                $e = $jcN78945;
+        } catch (\Throwable $jxN79170) {
+            $jcN79170 = \JR::caught($jxN79170);
+            if (($jcN79170 is \java\lang\Exception)) {
+                $e = $jcN79170;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$LOADINGERROR)) {
                 $this->logUtil->put_4('Constructor Error', $this, 'WorkAreaJPanel', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN78945;
+                throw $jxN79170;
             }
         }
         return $this;
@@ -89,7 +89,7 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
         $this->canvasHolderJPanel->setLayout_1((new \java\awt\GridLayout())->jinit_GridLayout_2(1, 1));
         $this->setSize_1($dimension);
         $this->canvasJPanelList = (new \java\util\LinkedList())->jinit_LinkedList_0();
-        $gridBagLayout = (new \org\allbinary\graphics\j2me\workarea\GridBagLayout())->jinit_GridBagLayout_0();
+        $gridBagLayout = (new \java\awt\GridBagLayout())->jinit_GridBagLayout_0();
         $gridBagConstraints = (new \java\awt\GridBagConstraints())->jinit_GridBagConstraints_0();
         $this->innerJPanel->setLayout_1($gridBagLayout);
         $gridBagConstraints->gridx = 0;
@@ -340,20 +340,20 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
                 }
                 \java\lang\Thread::sleep_1(250);
             }
-        } catch (\Throwable $jxN87092) {
-            $jcN87092 = \JR::caught($jxN87092);
-            if (($jcN87092 is \java\lang\Exception)) {
-                $e = $jcN87092;
+        } catch (\Throwable $jxN87317) {
+            $jcN87317 = \JR::caught($jxN87317);
+            if (($jcN87317 is \java\lang\Exception)) {
+                $e = $jcN87317;
             } else {
-                throw $jxN87092;
+                throw $jxN87317;
             }
         }
     }
     public function duplicate_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'MutableTreeNode')) {
+        if ((\JR::isA($a1, 'MutableTreeNode') || $a1 === null)) {
             $this->duplicate_1_MutableTreeNode($a1); return;
         }
-        if (\JR::isA($a1, 'MyCanvasEvent')) {
+        if ((\JR::isA($a1, 'MyCanvasEvent') || $a1 === null)) {
             $this->duplicate_1_MyCanvasEvent($a1); return;
         }
         $this->duplicate_1_MutableTreeNode($a1); return;
@@ -362,10 +362,10 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
         if (\JR::isInt($a1)) {
             $this->select_1_int(\JR::asInt($a1)); return;
         }
-        if (\JR::isA($a1, 'MutableTreeNode')) {
+        if ((\JR::isA($a1, 'MutableTreeNode') || $a1 === null)) {
             $this->select_1_MutableTreeNode(\JR::dyn($a1)); return;
         }
-        if (\JR::isA($a1, 'MyCanvasEvent')) {
+        if ((\JR::isA($a1, 'MyCanvasEvent') || $a1 === null)) {
             $this->select_1_MyCanvasEvent(\JR::dyn($a1)); return;
         }
         $this->select_1_int(\JR::asInt($a1)); return;

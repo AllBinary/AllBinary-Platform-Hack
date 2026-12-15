@@ -37,13 +37,13 @@ class AbPath extends \java\lang\Object_ {
         try {
             $EMPTY_STRING = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             return (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2($EMPTY_STRING, $EMPTY_STRING);
-        } catch (\Throwable $jxN67004) {
-            $jcN67004 = \JR::caught($jxN67004);
-            if (($jcN67004 is \java\lang\Exception)) {
-                $ex = $jcN67004;
+        } catch (\Throwable $jxN67019) {
+            $jcN67019 = \JR::caught($jxN67019);
+            if (($jcN67019 is \java\lang\Exception)) {
+                $ex = $jcN67019;
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN67004;
+                throw $jxN67019;
             }
         }
     }

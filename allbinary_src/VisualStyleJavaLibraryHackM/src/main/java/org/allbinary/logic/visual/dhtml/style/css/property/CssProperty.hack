@@ -55,10 +55,10 @@ class CssProperty extends \java\lang\Object_ implements \org\allbinary\data\tree
         return $node;
     }
     public function jinit_CssProperty_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_CssProperty_1_String($a1);
         }
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_CssProperty_1_Node($a1);
         }
         return $this->jinit_CssProperty_1_String($a1);

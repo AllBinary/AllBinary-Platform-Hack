@@ -32,16 +32,16 @@ class StoreFrontStatisticsComponent extends \views\business\context\modules\stor
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN71412) {
-            $jcN71412 = \JR::caught($jxN71412);
-            if (($jcN71412 is \java\lang\Exception)) {
-                $e = $jcN71412;
+        } catch (\Throwable $jxN71564) {
+            $jcN71564 = \JR::caught($jxN71564);
+            if (($jcN71564 is \java\lang\Exception)) {
+                $e = $jcN71564;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71412;
+                throw $jxN71564;
             }
         }
     }

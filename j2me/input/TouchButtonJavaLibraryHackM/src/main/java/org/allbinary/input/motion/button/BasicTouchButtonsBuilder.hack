@@ -38,14 +38,14 @@ class BasicTouchButtonsBuilder extends \org\allbinary\input\motion\button\BaseTo
             $list->add_1($RIGHT);
             $list->add_1($DOWN);
             return $list;
-        } catch (\Throwable $jxN69241) {
-            $jcN69241 = \JR::caught($jxN69241);
-            if (($jcN69241 is \java\lang\Exception)) {
-                $e = $jcN69241;
+        } catch (\Throwable $jxN69313) {
+            $jcN69313 = \JR::caught($jxN69313);
+            if (($jcN69313 is \java\lang\Exception)) {
+                $e = $jcN69313;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_LIST, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN69241;
+                throw $jxN69313;
             }
         }
     }

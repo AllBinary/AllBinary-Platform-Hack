@@ -64,19 +64,19 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
             $highScoreBytes = $newHighScore->getAsBytes_0();
             $recordId = $recordStore->addRecord_3($highScoreBytes, 0, \JR::alen($highScoreBytes));
             $this->load_0();
-        } catch (\Throwable $jxN74212) {
-            $jcN74212 = \JR::caught($jxN74212);
-            if (($jcN74212 is \javax\microedition\rms\RecordStoreException)) {
-                $e = $jcN74212;
+        } catch (\Throwable $jxN74323) {
+            $jcN74323 = \JR::caught($jxN74323);
+            if (($jcN74323 is \javax\microedition\rms\RecordStoreException)) {
+                $e = $jcN74323;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
-            } else if (($jcN74212 is \java\io\IOException)) {
-                $e = $jcN74212;
+            } else if (($jcN74323 is \java\io\IOException)) {
+                $e = $jcN74323;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
-            } else if (($jcN74212 is \java\lang\Exception)) {
-                $e = $jcN74212;
+            } else if (($jcN74323 is \java\lang\Exception)) {
+                $e = $jcN74323;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
             } else {
-                throw $jxN74212;
+                throw $jxN74323;
             }
         } finally {
             try {
@@ -84,13 +84,13 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
                     \org\allbinary\logic\communication\log\PreLogUtil::put_3('Closing RecordStore', $this, $this->commonStrings->ADD);
                     $recordStore->closeRecordStore_0();
                 }
-            } catch (\Throwable $jxN74220) {
-                $jcN74220 = \JR::caught($jxN74220);
-                if (($jcN74220 is \javax\microedition\rms\RecordStoreException)) {
-                    $e = $jcN74220;
+            } catch (\Throwable $jxN74331) {
+                $jcN74331 = \JR::caught($jxN74331);
+                if (($jcN74331 is \javax\microedition\rms\RecordStoreException)) {
+                    $e = $jcN74331;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
                 } else {
-                    throw $jxN74220;
+                    throw $jxN74331;
                 }
             }
         }
@@ -123,16 +123,16 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Removing Lowest HighScore: ')->appendlong_1($bestHighScore->getScore_0())->toString_0(), $this, $this->commonStrings->LOAD);
                 $recordStore->deleteRecord_1($bestHighScore->getId_0());
             }
-        } catch (\Throwable $jxN75295) {
-            $jcN75295 = \JR::caught($jxN75295);
-            if (($jcN75295 is \javax\microedition\rms\RecordStoreException)) {
-                $e = $jcN75295;
+        } catch (\Throwable $jxN75406) {
+            $jcN75406 = \JR::caught($jxN75406);
+            if (($jcN75406 is \javax\microedition\rms\RecordStoreException)) {
+                $e = $jcN75406;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'removeLowestHighScore', $e);
-            } else if (($jcN75295 is \java\lang\Exception)) {
-                $e = $jcN75295;
+            } else if (($jcN75406 is \java\lang\Exception)) {
+                $e = $jcN75406;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'removeLowestHighScore', $e);
             } else {
-                throw $jxN75295;
+                throw $jxN75406;
             }
         } finally {
             try {
@@ -140,13 +140,13 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
                     \org\allbinary\logic\communication\log\PreLogUtil::put_3('Closing RecordStore', $this, 'removeLowestHighScore');
                     $recordStore->closeRecordStore_0();
                 }
-            } catch (\Throwable $jxN75303) {
-                $jcN75303 = \JR::caught($jxN75303);
-                if (($jcN75303 is \javax\microedition\rms\RecordStoreException)) {
-                    $e = $jcN75303;
+            } catch (\Throwable $jxN75414) {
+                $jcN75414 = \JR::caught($jxN75414);
+                if (($jcN75414 is \javax\microedition\rms\RecordStoreException)) {
+                    $e = $jcN75414;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'removeLowestHighScore', $e);
                 } else {
-                    throw $jxN75303;
+                    throw $jxN75414;
                 }
             }
         }
@@ -182,34 +182,34 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
                             }
                         }
                         $list->addAt_2($lastIndex, $newHighScore);
-                    } catch (\Throwable $jxN77578) {
-                        $jcN77578 = \JR::caught($jxN77578);
-                        if (($jcN77578 is \java\io\EOFException)) {
-                            $e = $jcN77578;
+                    } catch (\Throwable $jxN77689) {
+                        $jcN77689 = \JR::caught($jxN77689);
+                        if (($jcN77689 is \java\io\EOFException)) {
+                            $e = $jcN77689;
                         $this->logUtil->put_4('EOF', $this, $this->commonStrings->LOAD, $e);
                         throw \JR::t($e);
                         } else {
-                            throw $jxN77578;
+                            throw $jxN77689;
                         }
                     }
                 }
             }
-        } catch (\Throwable $jxN76859) {
-            $jcN76859 = \JR::caught($jxN76859);
-            if (($jcN76859 is \javax\microedition\rms\RecordStoreNotFoundException)) {
-                $e = $jcN76859;
+        } catch (\Throwable $jxN76970) {
+            $jcN76970 = \JR::caught($jxN76970);
+            if (($jcN76970 is \javax\microedition\rms\RecordStoreNotFoundException)) {
+                $e = $jcN76970;
             $this->logUtil->put_4('No High Scores', $this, $this->commonStrings->LOAD, $e);
-            } else if (($jcN76859 is \javax\microedition\rms\RecordStoreException)) {
-                $e = $jcN76859;
+            } else if (($jcN76970 is \javax\microedition\rms\RecordStoreException)) {
+                $e = $jcN76970;
             $this->logUtil->put_4($this->commonStrings->UNKNOWN, $this, $this->commonStrings->LOAD, $e);
-            } else if (($jcN76859 is \java\io\IOException)) {
-                $e = $jcN76859;
+            } else if (($jcN76970 is \java\io\IOException)) {
+                $e = $jcN76970;
             $this->logUtil->put_4($this->commonStrings->UNKNOWN, $this, $this->commonStrings->LOAD, $e);
-            } else if (($jcN76859 is \java\lang\Exception)) {
-                $e = $jcN76859;
+            } else if (($jcN76970 is \java\lang\Exception)) {
+                $e = $jcN76970;
             $this->logUtil->put_4($this->commonStrings->UNKNOWN, $this, $this->commonStrings->LOAD, $e);
             } else {
-                throw $jxN76859;
+                throw $jxN76970;
             }
         } finally {
             try {
@@ -217,13 +217,13 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
                     \org\allbinary\logic\communication\log\PreLogUtil::put_3('Closing RecordStore', $this, $this->commonStrings->LOAD);
                     $recordStore->closeRecordStore_0();
                 }
-            } catch (\Throwable $jxN76867) {
-                $jcN76867 = \JR::caught($jxN76867);
-                if (($jcN76867 is \javax\microedition\rms\RecordStoreException)) {
-                    $e = $jcN76867;
+            } catch (\Throwable $jxN76978) {
+                $jcN76978 = \JR::caught($jxN76978);
+                if (($jcN76978 is \javax\microedition\rms\RecordStoreException)) {
+                    $e = $jcN76978;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->LOAD, $e);
                 } else {
-                    throw $jxN76867;
+                    throw $jxN76978;
                 }
             }
         }
@@ -255,14 +255,14 @@ class RecordStoreHighScores extends \org\allbinary\game\score\HighScores {
             }
             $this->logUtil->putF_3('Not a High Score', $this, 'isBestScore');
             return false;
-        } catch (\Throwable $jxN78988) {
-            $jcN78988 = \JR::caught($jxN78988);
-            if (($jcN78988 is \java\lang\Exception)) {
-                $e = $jcN78988;
+        } catch (\Throwable $jxN79099) {
+            $jcN79099 = \JR::caught($jxN79099);
+            if (($jcN79099 is \java\lang\Exception)) {
+                $e = $jcN79099;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
             throw \JR::t($e);
             } else {
-                throw $jxN78988;
+                throw $jxN79099;
             }
         }
     }

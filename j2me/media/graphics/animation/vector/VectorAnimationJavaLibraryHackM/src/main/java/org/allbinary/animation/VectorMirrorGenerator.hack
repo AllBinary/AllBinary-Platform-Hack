@@ -53,15 +53,15 @@ class VectorMirrorGenerator extends \java\lang\Object_ {
             }
             $newPoints = $this->vectorAnimationUtil->toAnimationArrayFromListOfPointList_1($pointsBasicArrayList);
             return $newPoints;
-        } catch (\Throwable $jxN68471) {
-            $jcN68471 = \JR::caught($jxN68471);
-            if (($jcN68471 is \java\lang\Exception)) {
-                $e = $jcN68471;
+        } catch (\Throwable $jxN68498) {
+            $jcN68498 = \JR::caught($jxN68498);
+            if (($jcN68498 is \java\lang\Exception)) {
+                $e = $jcN68498;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_INT_ARRAY_ARRAY_ARRAY;
             } else {
-                throw $jxN68471;
+                throw $jxN68498;
             }
         }
     }
@@ -72,10 +72,10 @@ class VectorMirrorGenerator extends \java\lang\Object_ {
         return $graphicsPipe->getMatrix_0();
     }
     public function getInstance_2(dynamic $a1, int $a2): dynamic {
-        if (\JR::isArr($a1) && \JR::isInt($a2)) {
+        if ((\JR::isArr($a1) || $a1 === null) && \JR::isInt($a2)) {
             return $this->getInstance_2_intAAA_int($a1, $a2);
         }
-        if (\JR::isA($a1, 'BasicArrayList') && \JR::isInt($a2)) {
+        if ((\JR::isA($a1, 'BasicArrayList') || $a1 === null) && \JR::isInt($a2)) {
             return $this->getInstance_2_BasicArrayList_int($a1, $a2);
         }
         return $this->getInstance_2_intAAA_int($a1, $a2);

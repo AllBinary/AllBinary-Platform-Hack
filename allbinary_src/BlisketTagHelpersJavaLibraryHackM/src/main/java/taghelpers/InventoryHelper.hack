@@ -51,17 +51,17 @@ class InventoryHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Successfull Inventory View Summary', $this, 'viewSummary()');
             }
             return $result;
-        } catch (\Throwable $jxN73068) {
-            $jcN73068 = \JR::caught($jxN73068);
-            if (($jcN73068 is \java\lang\Exception)) {
-                $e = $jcN73068;
+        } catch (\Throwable $jxN73221) {
+            $jcN73221 = \JR::caught($jxN73221);
+            if (($jcN73221 is \java\lang\Exception)) {
+                $e = $jcN73221;
             $error = 'Failed to View Summary';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewSummary()', $e);
             }
             return ((((\JR::s($error) . '<br>') . 'Exception: ') . \JR::str($e)) . '<br>');
             } else {
-                throw $jxN73068;
+                throw $jxN73221;
             }
         }
     }
@@ -78,17 +78,17 @@ class InventoryHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Successful Inventory Dynamic Search', $this, 'searchSingleDynamicPage()');
             }
             return $result;
-        } catch (\Throwable $jxN73571) {
-            $jcN73571 = \JR::caught($jxN73571);
-            if (($jcN73571 is \java\lang\Exception)) {
-                $e = $jcN73571;
+        } catch (\Throwable $jxN73724) {
+            $jcN73724 = \JR::caught($jxN73724);
+            if (($jcN73724 is \java\lang\Exception)) {
+                $e = $jcN73724;
             $error = 'Failed to search Inventory by keyword';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'searchSingleDynamicPage()', $e);
             }
             return ((((\JR::s($error) . '<br>') . 'Exception: ') . \JR::str($e)) . '<br>');
             } else {
-                throw $jxN73571;
+                throw $jxN73724;
             }
         }
     }

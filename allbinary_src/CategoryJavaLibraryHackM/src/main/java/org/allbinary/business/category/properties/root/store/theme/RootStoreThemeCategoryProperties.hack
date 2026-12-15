@@ -49,13 +49,13 @@ class RootStoreThemeCategoryProperties extends \org\allbinary\business\category\
         $this->setRootFilePath_1((new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2((\JR::s(\org\allbinary\globals\URLGLOBALS::getMainPath_0()) . \JR::s($abPath->toString_0())), \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING));
     }
     public function jinit_RootStoreThemeCategoryProperties_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'AbPath')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null)) {
             return $this->jinit_RootStoreThemeCategoryProperties_2_TransformInfoInterface_AbPath($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'Node')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null)) {
             return $this->jinit_RootStoreThemeCategoryProperties_2_TransformInfoInterface_Node($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'HashMap')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null)) {
             return $this->jinit_RootStoreThemeCategoryProperties_2_TransformInfoInterface_HashMap($a1, $a2);
         }
         return $this->jinit_RootStoreThemeCategoryProperties_2_TransformInfoInterface_AbPath($a1, $a2);

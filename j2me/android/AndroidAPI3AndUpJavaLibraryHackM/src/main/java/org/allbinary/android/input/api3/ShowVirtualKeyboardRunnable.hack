@@ -32,14 +32,14 @@ class ShowVirtualKeyboardRunnable extends \java\lang\Object_ implements \java\la
             }
             $view = $viewCompositeInterface->getView_0();
             $inputMethodManager->toggleSoftInputFromWindow_3($view->getWindowToken_0(), \android\view\inputmethod\InputMethodManager::$SHOW_FORCED, 0);
-        } catch (\Throwable $jxN67627) {
-            $jcN67627 = \JR::caught($jxN67627);
-            if (($jcN67627 is \java\lang\Exception)) {
-                $e = $jcN67627;
+        } catch (\Throwable $jxN69153) {
+            $jcN69153 = \JR::caught($jxN69153);
+            if (($jcN69153 is \java\lang\Exception)) {
+                $e = $jcN69153;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN67627;
+                throw $jxN69153;
             }
         }
     }

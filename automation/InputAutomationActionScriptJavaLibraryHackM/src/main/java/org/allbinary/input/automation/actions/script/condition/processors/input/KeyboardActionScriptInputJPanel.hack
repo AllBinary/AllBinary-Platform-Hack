@@ -47,7 +47,7 @@ class KeyboardActionScriptInputJPanel extends \javax\swing\JPanel {
         $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->CONSTRUCTOR);
         $this->initComponents_0();
         $this->keyActionScriptInputInterface = $keyActionScriptInputInterface;
-        $defaultComboBoxModel = (new \org\allbinary\input\automation\actions\script\condition\processors\input\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
+        $defaultComboBoxModel = (new \javax\swing\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
         $defaultComboBoxModel->addElement_1(\org\allbinary\input\automation\robot\TempInputRobotNames::$DX_NAME);
         $defaultComboBoxModel->addElement_1(\org\allbinary\input\automation\robot\InputRobot::$NAME);
         $this->inputAutomationTypeJComboBox->setModel_1($defaultComboBoxModel);
@@ -214,13 +214,13 @@ class KeyboardActionScriptInputJPanel extends \javax\swing\JPanel {
         try {
             $this->update_0();
             $this->getKeyActionJDialog_0()->setVisible_1(false);
-        } catch (\Throwable $jxN78997) {
-            $jcN78997 = \JR::caught($jxN78997);
-            if (($jcN78997 is \java\lang\Exception)) {
-                $e = $jcN78997;
+        } catch (\Throwable $jxN79158) {
+            $jcN79158 = \JR::caught($jxN79158);
+            if (($jcN79158 is \java\lang\Exception)) {
+                $e = $jcN79158;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'okButtonActionPerformed', $e);
             } else {
-                throw $jxN78997;
+                throw $jxN79158;
             }
         }
     }

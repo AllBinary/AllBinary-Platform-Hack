@@ -86,13 +86,13 @@ class InputPersistance extends \org\allbinary\game\configuration\persistance\Bas
                 } else {
                 }
             }
-        } catch (\Throwable $jxN72853) {
-            $jcN72853 = \JR::caught($jxN72853);
-            if (($jcN72853 is \java\lang\Exception)) {
-                $e = $jcN72853;
+        } catch (\Throwable $jxN72963) {
+            $jcN72963 = \JR::caught($jxN72963);
+            if (($jcN72963 is \java\lang\Exception)) {
+                $e = $jcN72963;
             throw \JR::t($e);
             } else {
-                throw $jxN72853;
+                throw $jxN72963;
             }
         } finally {
             if (($recordStore !== null)) {
@@ -133,13 +133,13 @@ class InputPersistance extends \org\allbinary\game\configuration\persistance\Bas
             }
             $savedGameBytes = $byteArrayOutputStream->toByteArray_0();
             $recordStore->addRecord_3($savedGameBytes, 0, \JR::alen($savedGameBytes));
-        } catch (\Throwable $jxN75372) {
-            $jcN75372 = \JR::caught($jxN75372);
-            if (($jcN75372 is \java\lang\Exception)) {
-                $e = $jcN75372;
+        } catch (\Throwable $jxN75482) {
+            $jcN75482 = \JR::caught($jxN75482);
+            if (($jcN75482 is \java\lang\Exception)) {
+                $e = $jcN75482;
             throw \JR::t($e);
             } else {
-                throw $jxN75372;
+                throw $jxN75482;
             }
         } finally {
             if (($recordStore !== null)) {

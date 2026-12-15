@@ -100,16 +100,16 @@ class InsertCustomizerValidationView extends \views\business\context\modules\sto
                 }
             }
             return $isValid;
-        } catch (\Throwable $jxN73018) {
-            $jcN73018 = \JR::caught($jxN73018);
-            if (($jcN73018 is \java\lang\Exception)) {
-                $e = $jcN73018;
+        } catch (\Throwable $jxN74216) {
+            $jcN74216 = \JR::caught($jxN74216);
+            if (($jcN74216 is \java\lang\Exception)) {
+                $e = $jcN74216;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73018;
+                throw $jxN74216;
             }
         }
     }
@@ -118,16 +118,16 @@ class InsertCustomizerValidationView extends \views\business\context\modules\sto
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Error: Template Name Is Empty.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN76083) {
-            $jcN76083 = \JR::caught($jxN76083);
-            if (($jcN76083 is \java\lang\Exception)) {
-                $e = $jcN76083;
+        } catch (\Throwable $jxN77281) {
+            $jcN77281 = \JR::caught($jxN77281);
+            if (($jcN77281 is \java\lang\Exception)) {
+                $e = $jcN77281;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN76083;
+                throw $jxN77281;
             }
         }
     }

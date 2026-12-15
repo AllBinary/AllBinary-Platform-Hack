@@ -32,17 +32,17 @@ class TransformInfoRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN70761) {
-            $jcN70761 = \JR::caught($jxN70761);
-            if (($jcN70761 is \java\lang\Exception)) {
-                $e = $jcN70761;
+        } catch (\Throwable $jxN70912) {
+            $jcN70912 = \JR::caught($jxN70912);
+            if (($jcN70912 is \java\lang\Exception)) {
+                $e = $jcN70912;
             $error = 'Failed to update storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN70761;
+                throw $jxN70912;
             }
         }
     }
@@ -55,17 +55,17 @@ class TransformInfoRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN71230) {
-            $jcN71230 = \JR::caught($jxN71230);
-            if (($jcN71230 is \java\lang\Exception)) {
-                $e = $jcN71230;
+        } catch (\Throwable $jxN71381) {
+            $jcN71381 = \JR::caught($jxN71381);
+            if (($jcN71381 is \java\lang\Exception)) {
+                $e = $jcN71381;
             $error = 'Failed to add storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert()', $e);
             }
             return $error;
             } else {
-                throw $jxN71230;
+                throw $jxN71381;
             }
         }
     }
@@ -77,17 +77,17 @@ class TransformInfoRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN71699) {
-            $jcN71699 = \JR::caught($jxN71699);
-            if (($jcN71699 is \java\lang\Exception)) {
-                $e = $jcN71699;
+        } catch (\Throwable $jxN71850) {
+            $jcN71850 = \JR::caught($jxN71850);
+            if (($jcN71850 is \java\lang\Exception)) {
+                $e = $jcN71850;
             $error = 'Failed to delete storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN71699;
+                throw $jxN71850;
             }
         }
     }

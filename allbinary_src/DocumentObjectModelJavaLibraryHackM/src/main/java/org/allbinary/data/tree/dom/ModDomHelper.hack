@@ -118,40 +118,40 @@ class ModDomHelper extends \java\lang\Object_ {
         return $node;
     }
     public static function createNameValueNodes_4(dynamic $a1, dynamic $a2, dynamic $a3, dynamic $a4): dynamic {
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isStr($a4)) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isStr($a4) || $a4 === null)) {
             return self::createNameValueNodes_4_Document_String_String_String($a1, $a2, $a3, $a4);
         }
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isA($a4, 'BasicArrayList')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'BasicArrayList') || $a4 === null)) {
             return self::createNameValueNodes_4_Document_String_String_BasicArrayList($a1, $a2, $a3, $a4);
         }
         return self::createNameValueNodes_4_Document_String_String_String($a1, $a2, $a3, $a4);
     }
     public static function createNameValueNodes_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isStr($a3)) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return self::createNameValueNodes_3_Document_String_String($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return self::createNameValueNodes_3_Document_String_HashMap($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'Document') && \JR::isA($a2, 'Node') && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return self::createNameValueNodes_3_Document_Node_HashMap($a1, $a2, $a3);
         }
         return self::createNameValueNodes_3_Document_String_String($a1, $a2, $a3);
     }
     public static function createNameValueIndexNodes_4(dynamic $a1, dynamic $a2, mixed $a3, dynamic $a4): dynamic {
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isInt($a3) && \JR::isStr($a4)) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && \JR::isInt($a3) && (\JR::isStr($a4) || $a4 === null)) {
             return self::createNameValueIndexNodes_4_Document_String_int_String($a1, $a2, \JR::asInt($a3), $a4);
         }
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isA($a4, 'BasicArrayList')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'BasicArrayList') || $a4 === null)) {
             return self::createNameValueIndexNodes_4_Document_String_String_BasicArrayList($a1, $a2, \JR::dyn($a3), $a4);
         }
         return self::createNameValueIndexNodes_4_Document_String_int_String($a1, $a2, \JR::asInt($a3), $a4);
     }
     public static function createNodeWithValueNodes_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'Document') && \JR::isStr($a2) && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return self::createNodeWithValueNodes_3_Document_String_HashMap($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'Document') && \JR::isA($a2, 'Node') && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return self::createNodeWithValueNodes_3_Document_Node_HashMap($a1, $a2, $a3);
         }
         return self::createNodeWithValueNodes_3_Document_String_HashMap($a1, $a2, $a3);

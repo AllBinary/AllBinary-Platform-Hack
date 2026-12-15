@@ -24,16 +24,16 @@ class StoreTagWorkFlowHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \taghelpers\StoreTagWorkFlowHelper())->jinit_StoreTagWorkFlowHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68635) {
-            $jcN68635 = \JR::caught($jxN68635);
-            if (($jcN68635 is \java\lang\Exception)) {
-                $e = $jcN68635;
+        } catch (\Throwable $jxN68663) {
+            $jcN68663 = \JR::caught($jxN68663);
+            if (($jcN68663 is \java\lang\Exception)) {
+                $e = $jcN68663;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68635;
+                throw $jxN68663;
             }
         }
     }

@@ -54,10 +54,10 @@ class TileLayerItem extends \org\allbinary\graphics\form\item\ABCustomItem imple
         (new \ReflectionMethod(parent::class, 'setOwner_1_Displayable'))->invoke($this, $a1);
     }
     public function setOwner_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'Screen')) {
+        if ((\JR::isA($a1, 'Screen') || $a1 === null)) {
             $this->setOwner_1_Screen($a1); return;
         }
-        if (\JR::isA($a1, 'Displayable')) {
+        if ((\JR::isA($a1, 'Displayable') || $a1 === null)) {
             $this->setOwner_1_Displayable($a1); return;
         }
         $this->setOwner_1_Screen($a1); return;

@@ -36,16 +36,16 @@ class UserName extends \java\lang\Object_ {
     public function isValid_0(): dynamic {
         try {
             return $this->isValid_1($this->userName);
-        } catch (\Throwable $jxN69094) {
-            $jcN69094 = \JR::caught($jxN69094);
-            if (($jcN69094 is \java\lang\Exception)) {
-                $e = $jcN69094;
+        } catch (\Throwable $jxN69118) {
+            $jcN69118 = \JR::caught($jxN69118);
+            if (($jcN69118 is \java\lang\Exception)) {
+                $e = $jcN69118;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, 'isUserNameValid()', $e);
             }
             return false;
             } else {
-                throw $jxN69094;
+                throw $jxN69118;
             }
         }
     }
@@ -67,16 +67,16 @@ class UserName extends \java\lang\Object_ {
                 $valid = $booleanFactory->FALSE;
             }
             return $valid;
-        } catch (\Throwable $jxN69423) {
-            $jcN69423 = \JR::caught($jxN69423);
-            if (($jcN69423 is \java\lang\Exception)) {
-                $e = $jcN69423;
+        } catch (\Throwable $jxN69447) {
+            $jcN69447 = \JR::caught($jxN69447);
+            if (($jcN69447 is \java\lang\Exception)) {
+                $e = $jcN69447;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69423;
+                throw $jxN69447;
             }
         }
     }

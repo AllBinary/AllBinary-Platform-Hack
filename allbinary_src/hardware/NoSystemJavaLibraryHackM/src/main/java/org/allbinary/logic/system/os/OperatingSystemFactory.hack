@@ -34,13 +34,13 @@ class OperatingSystemFactory extends \java\lang\Object_ {
             $osString = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('OperatingSystem Info: ')->append_1($this->genericOperatingSystem->toString_0())->toString_0();
             \java\lang\System::$out->println_1($osString);
             $this->logUtil->putF_3($osString, $this, $commonStrings->GET_INSTANCE);
-        } catch (\Throwable $jxN68088) {
-            $jcN68088 = \JR::caught($jxN68088);
-            if (($jcN68088 is \java\lang\Exception)) {
-                $e = $jcN68088;
+        } catch (\Throwable $jxN68108) {
+            $jcN68108 = \JR::caught($jxN68108);
+            if (($jcN68108 is \java\lang\Exception)) {
+                $e = $jcN68108;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             } else {
-                throw $jxN68088;
+                throw $jxN68108;
             }
         }
         return $this->genericOperatingSystem;

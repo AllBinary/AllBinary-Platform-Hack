@@ -45,13 +45,13 @@ class DestroyedEventHandler extends \org\allbinary\logic\util\event\handler\Basi
             try {
                 $collidableDestroyableDamageableLayer = $this->list->objectArray->a[$index];
                 $collidableDestroyableDamageableLayer->onDestroyed_1($eventObject);
-            } catch (\Throwable $jxN74346) {
-                $jcN74346 = \JR::caught($jxN74346);
-                if (($jcN74346 is \java\lang\Exception)) {
-                    $e = $jcN74346;
+            } catch (\Throwable $jxN74443) {
+                $jcN74443 = \JR::caught($jxN74443);
+                if (($jcN74443 is \java\lang\Exception)) {
+                    $e = $jcN74443;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN74346;
+                    throw $jxN74443;
                 }
             }
         }

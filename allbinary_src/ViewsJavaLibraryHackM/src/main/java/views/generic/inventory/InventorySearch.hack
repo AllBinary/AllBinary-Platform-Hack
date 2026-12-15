@@ -47,16 +47,16 @@ class InventorySearch extends \java\lang\Object_ implements \views\admin\invento
                 $filePath = (new \org\allbinary\logic\string\regex\replace\Replace())->jinit_Replace_2(\org\allbinary\string\CommonSeps::getInstance_0()->SPACE, '%20')->all_1($stringBuffer->toString_0());
                 return $filePath;
             }
-        } catch (\Throwable $jxN74797) {
-            $jcN74797 = \JR::caught($jxN74797);
-            if (($jcN74797 is \java\lang\Exception)) {
-                $e = $jcN74797;
+        } catch (\Throwable $jxN74984) {
+            $jcN74984 = \JR::caught($jxN74984);
+            if (($jcN74984 is \java\lang\Exception)) {
+                $e = $jcN74984;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRODUCTSEARCHLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'searchSingleStaticPage', $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Failed retrieve Single Product Page Static'));
             } else {
-                throw $jxN74797;
+                throw $jxN74984;
             }
         }
     }
@@ -64,16 +64,16 @@ class InventorySearch extends \java\lang\Object_ implements \views\admin\invento
         try {
             $str = $this->search_0();
             return $str->a[\JV::intValue_0($this->searchRequest->getParams_0()->getStartPageInt_0())];
-        } catch (\Throwable $jxN75832) {
-            $jcN75832 = \JR::caught($jxN75832);
-            if (($jcN75832 is \java\lang\Exception)) {
-                $e = $jcN75832;
+        } catch (\Throwable $jxN76019) {
+            $jcN76019 = \JR::caught($jxN76019);
+            if (($jcN76019 is \java\lang\Exception)) {
+                $e = $jcN76019;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRODUCTSEARCHLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'searchSingleDynamicPage', $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Failed retrieve Single Product Page Dynamically'));
             } else {
-                throw $jxN75832;
+                throw $jxN76019;
             }
         }
     }

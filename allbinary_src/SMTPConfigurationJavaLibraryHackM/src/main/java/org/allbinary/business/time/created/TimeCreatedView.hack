@@ -37,10 +37,10 @@ class TimeCreatedView extends \java\lang\Object_ implements \org\allbinary\data\
         $this->timeCreated = $timeCreated;
     }
     public function jinit_TimeCreatedView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'TimeCreated')) {
+        if ((\JR::isA($a1, 'TimeCreated') || $a1 === null)) {
             return $this->jinit_TimeCreatedView_1_TimeCreated($a1);
         }
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_TimeCreatedView_1_Node($a1);
         }
         return $this->jinit_TimeCreatedView_1_TimeCreated($a1);

@@ -79,10 +79,10 @@ class RootCategoryPropertiesAbstract extends \java\lang\Object_ implements \org\
         return null;
     }
     public function setRootFilePath_1(dynamic $a1): void {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             $this->setRootFilePath_1_String($a1); return;
         }
-        if (\JR::isA($a1, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null)) {
             $this->setRootFilePath_1_AbPath($a1); return;
         }
         $this->setRootFilePath_1_String($a1); return;

@@ -23,17 +23,17 @@ class UrlGlobalsViewFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\globals\UrlGlobalsView())->jinit_UrlGlobalsView_0();
-        } catch (\Throwable $jxN68384) {
-            $jcN68384 = \JR::caught($jxN68384);
-            if (($jcN68384 is \java\lang\Exception)) {
-                $e = $jcN68384;
+        } catch (\Throwable $jxN68508) {
+            $jcN68508 = \JR::caught($jxN68508);
+            if (($jcN68508 is \java\lang\Exception)) {
+                $e = $jcN68508;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'GlobalsViewFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68384;
+                throw $jxN68508;
             }
         }
     }

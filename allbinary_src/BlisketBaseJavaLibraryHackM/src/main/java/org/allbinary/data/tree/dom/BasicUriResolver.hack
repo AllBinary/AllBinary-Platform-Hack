@@ -51,16 +51,16 @@ class BasicUriResolver extends \java\lang\Object_ implements \javax\xml\transfor
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->uriResolverStrings->RESOLVE);
             }
             return (new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1((new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2(\org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->UNCRYPTED_EXTENSION, \org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->ENCRYPTED_EXTENSION)->getInputStream_1($abPath));
-        } catch (\Throwable $jxN69682) {
-            $jcN69682 = \JR::caught($jxN69682);
-            if (($jcN69682 is \javax\xml\transform\TransformerException)) {
-                $e = $jcN69682;
+        } catch (\Throwable $jxN69749) {
+            $jcN69749 = \JR::caught($jxN69749);
+            if (($jcN69749 is \javax\xml\transform\TransformerException)) {
+                $e = $jcN69749;
             throw \JR::t($e);
-            } else if (($jcN69682 is \java\lang\Exception)) {
-                $e = $jcN69682;
+            } else if (($jcN69749 is \java\lang\Exception)) {
+                $e = $jcN69749;
             throw \JR::t((new \javax\xml\transform\TransformerException())->jinit_TransformerException_1($e));
             } else {
-                throw $jxN69682;
+                throw $jxN69749;
             }
         }
     }
@@ -71,13 +71,13 @@ class BasicUriResolver extends \java\lang\Object_ implements \javax\xml\transfor
             $stringBuffer->append_1(\org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->XSLPATH);
             $stringBuffer->append_1($this->uriResolverStrings->IMPORT_URL);
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70814) {
-            $jcN70814 = \JR::caught($jxN70814);
-            if (($jcN70814 is \java\lang\Exception)) {
-                $e = $jcN70814;
+        } catch (\Throwable $jxN70881) {
+            $jcN70881 = \JR::caught($jxN70881);
+            if (($jcN70881 is \java\lang\Exception)) {
+                $e = $jcN70881;
             return 'BasicUriResolver - Does not work without webapp path should be changed';
             } else {
-                throw $jxN70814;
+                throw $jxN70881;
             }
         }
     }

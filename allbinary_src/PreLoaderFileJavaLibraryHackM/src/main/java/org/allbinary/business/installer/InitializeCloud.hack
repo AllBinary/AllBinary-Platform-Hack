@@ -65,14 +65,14 @@ class InitializeCloud extends \java\lang\Object_ {
                 $this->logUtil->putF_3('Copied Files To Cloud', $this, 'initialize()');
             }
             return true;
-        } catch (\Throwable $jxN70317) {
-            $jcN70317 = \JR::caught($jxN70317);
-            if (($jcN70317 is \java\lang\Exception)) {
-                $e = $jcN70317;
+        } catch (\Throwable $jxN70352) {
+            $jcN70352 = \JR::caught($jxN70352);
+            if (($jcN70352 is \java\lang\Exception)) {
+                $e = $jcN70352;
             $this->logUtil->put_4('Unable to copy installer files into cloud', $this, 'initialize()', $e);
             return false;
             } else {
-                throw $jxN70317;
+                throw $jxN70352;
             }
         }
     }

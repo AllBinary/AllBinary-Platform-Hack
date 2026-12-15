@@ -35,19 +35,19 @@ class InputAutomationModuleOSGIServiceVisitor extends \java\lang\Object_ impleme
                 \org\allbinary\input\automation\InputAutomationJFrame::getInstance_0()->onAdd_1(\org\allbinary\input\automation\configuration\InputAutomationConfigurationUtil::getChangeEvent_1($inputAutomationModuleInterfaceArray->a[$index]));
             }
             return true;
-        } catch (\Throwable $jxN68716) {
-            $jcN68716 = \JR::caught($jxN68716);
-            if (($jcN68716 is \java\lang\Exception)) {
-                $e = $jcN68716;
+        } catch (\Throwable $jxN68750) {
+            $jcN68750 = \JR::caught($jxN68750);
+            if (($jcN68750 is \java\lang\Exception)) {
+                $e = $jcN68750;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'visit', $e);
             return false;
             } else {
-                throw $jxN68716;
+                throw $jxN68750;
             }
         }
     }
     public function visit_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'OSGIServiceInterface')) {
+        if ((\JR::isA($a1, 'OSGIServiceInterface') || $a1 === null)) {
             return $this->visit_1_OSGIServiceInterface($a1);
         }
         return $this->visit_1_Any($a1);

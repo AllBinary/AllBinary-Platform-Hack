@@ -45,13 +45,13 @@ class GeographicMapEventHandler extends \org\allbinary\logic\util\event\handler\
             try {
                 $gameLayer = $this->list->get_1($index);
                 $gameLayer->move_0();
-            } catch (\Throwable $jxN69977) {
-                $jcN69977 = \JR::caught($jxN69977);
-                if (($jcN69977 is \java\lang\Exception)) {
-                    $e = $jcN69977;
+            } catch (\Throwable $jxN70033) {
+                $jcN70033 = \JR::caught($jxN70033);
+                if (($jcN70033 is \java\lang\Exception)) {
+                    $e = $jcN70033;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69977;
+                    throw $jxN70033;
                 }
             }
         }

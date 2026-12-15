@@ -60,13 +60,13 @@ class CompleteMotionGestureInputToGameMotionGestureInput extends \java\lang\Obje
             $list = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
             $list->add_1($touchMotionGestureFactory->RELEASED);
             $motionGestureConfiguration->addMotionGestureAction_2($list, \org\allbinary\input\motion\touch\action\ReleaseTouchInputToGameKeyEventAction::getInstance_0());
-        } catch (\Throwable $jxN69680) {
-            $jcN69680 = \JR::caught($jxN69680);
-            if (($jcN69680 is \java\lang\Exception)) {
-                $e = $jcN69680;
+        } catch (\Throwable $jxN69725) {
+            $jcN69725 = \JR::caught($jxN69725);
+            if (($jcN69725 is \java\lang\Exception)) {
+                $e = $jcN69725;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->INIT, $e);
             } else {
-                throw $jxN69680;
+                throw $jxN69725;
             }
         }
     }

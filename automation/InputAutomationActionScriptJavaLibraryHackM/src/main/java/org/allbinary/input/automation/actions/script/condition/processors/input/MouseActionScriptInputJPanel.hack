@@ -42,7 +42,7 @@ class MouseActionScriptInputJPanel extends \javax\swing\JPanel {
         $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->START) . \JR::str($mouseActionScriptInputInterface)), $this, $this->commonStrings->CONSTRUCTOR);
         $this->initComponents_0();
         $this->mouseActionScriptInputInterface = $mouseActionScriptInputInterface;
-        $defaultComboBoxModel = (new \org\allbinary\input\automation\actions\script\condition\processors\input\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
+        $defaultComboBoxModel = (new \javax\swing\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
         $defaultComboBoxModel->addElement_1(\org\allbinary\input\automation\robot\TempInputRobotNames::$LOW_NAME);
         $defaultComboBoxModel->addElement_1(\org\allbinary\input\automation\robot\TempInputRobotNames::$SYS_NAME);
         $defaultComboBoxModel->addElement_1(\org\allbinary\input\automation\robot\InputRobot::$NAME);
@@ -174,13 +174,13 @@ class MouseActionScriptInputJPanel extends \javax\swing\JPanel {
         try {
             $this->update_0();
             $this->getMouseActionJDialog_0()->setVisible_1(false);
-        } catch (\Throwable $jxN77502) {
-            $jcN77502 = \JR::caught($jxN77502);
-            if (($jcN77502 is \java\lang\Exception)) {
-                $e = $jcN77502;
+        } catch (\Throwable $jxN77661) {
+            $jcN77661 = \JR::caught($jxN77661);
+            if (($jcN77661 is \java\lang\Exception)) {
+                $e = $jcN77661;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'okButtonActionPerformed', $e);
             } else {
-                throw $jxN77502;
+                throw $jxN77661;
             }
         }
     }

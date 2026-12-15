@@ -43,16 +43,16 @@ class EditValidationView extends \views\generic\user\UserView implements \org\al
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN72139) {
-            $jcN72139 = \JR::caught($jxN72139);
-            if (($jcN72139 is \java\lang\Exception)) {
-                $e = $jcN72139;
+        } catch (\Throwable $jxN73329) {
+            $jcN73329 = \JR::caught($jxN73329);
+            if (($jcN73329 is \java\lang\Exception)) {
+                $e = $jcN73329;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN72139;
+                throw $jxN73329;
             }
         }
     }
@@ -78,16 +78,16 @@ class EditValidationView extends \views\generic\user\UserView implements \org\al
                 $stringBuffer->append_1($this->user->validationInfo_0());
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73001) {
-            $jcN73001 = \JR::caught($jxN73001);
-            if (($jcN73001 is \java\lang\Exception)) {
-                $e = $jcN73001;
+        } catch (\Throwable $jxN74191) {
+            $jcN74191 = \JR::caught($jxN74191);
+            if (($jcN74191 is \java\lang\Exception)) {
+                $e = $jcN74191;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN73001;
+                throw $jxN74191;
             }
         }
     }

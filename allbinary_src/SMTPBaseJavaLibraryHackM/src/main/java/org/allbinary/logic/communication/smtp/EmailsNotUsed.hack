@@ -44,17 +44,17 @@ class EmailsNotUsed extends \java\lang\Object_ implements \org\allbinary\data\tr
                 $this->logUtil->putF_3($this->commonStrings->END, $this, 'toXmlNode()');
             }
             return $node;
-        } catch (\Throwable $jxN70536) {
-            $jcN70536 = \JR::caught($jxN70536);
-            if (($jcN70536 is \java\lang\Exception)) {
-                $e = $jcN70536;
+        } catch (\Throwable $jxN71885) {
+            $jcN71885 = \JR::caught($jxN71885);
+            if (($jcN71885 is \java\lang\Exception)) {
+                $e = $jcN71885;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode()', $e);
             }
             $error = 'Error Processing Order.  Please contact us if error persists.<p/>';
             return \org\allbinary\data\tree\dom\BasicErrorNodeUtil::get_2($document, $error);
             } else {
-                throw $jxN70536;
+                throw $jxN71885;
             }
         }
     }

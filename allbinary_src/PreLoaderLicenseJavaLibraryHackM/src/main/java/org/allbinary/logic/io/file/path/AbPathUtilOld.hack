@@ -143,25 +143,25 @@ class AbPathUtilOld extends \java\lang\Object_ {
         }
     }
     public function getExtension_1(dynamic $a1): dynamic {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->getExtension_1_String($a1);
         }
-        if (\JR::isA($a1, 'AbFilePath')) {
+        if ((\JR::isA($a1, 'AbFilePath') || $a1 === null)) {
             return $this->getExtension_1_AbFilePath($a1);
         }
-        if (\JR::isA($a1, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null)) {
             return $this->getExtension_1_AbPath($a1);
         }
         return $this->getExtension_1_String($a1);
     }
     public function getWithoutExtension_1(dynamic $a1): dynamic {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->getWithoutExtension_1_String($a1);
         }
-        if (\JR::isA($a1, 'AbFilePath')) {
+        if ((\JR::isA($a1, 'AbFilePath') || $a1 === null)) {
             return $this->getWithoutExtension_1_AbFilePath($a1);
         }
-        if (\JR::isA($a1, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null)) {
             return $this->getWithoutExtension_1_AbPath($a1);
         }
         return $this->getWithoutExtension_1_String($a1);

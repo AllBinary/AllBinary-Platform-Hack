@@ -24,7 +24,7 @@ class SelectionTool extends \java\lang\Object_ implements \org\allbinary\graphic
         $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         $this->commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
         $this->active = true;
-        $this->rectColor = (new \org\allbinary\graphics\j2me\workarea\tools\Color())->jinit_Color_1(\JV::intValue_0(\org\allbinary\graphics\color\BasicColorFactory::getInstance_0()->RED));
+        $this->rectColor = (new \java\awt\Color())->jinit_Color_1(\JV::intValue_0(\org\allbinary\graphics\color\BasicColorFactory::getInstance_0()->RED));
         $this->startPoint = \org\allbinary\graphics\PointFactory::getInstance_0()->ZERO_ZERO;
         $this->endPoint = $this->startPoint;
         return $this;
@@ -83,10 +83,10 @@ class SelectionTool extends \java\lang\Object_ implements \org\allbinary\graphic
             $item = $hashMap->get_1($graphicItemArray->a[$index]);
             if ((\JR::same($item->getName_0(), \org\allbinary\graphics\j2me\workarea\tools\LinesGraphicItem::getStaticName_0()))) {
                 if (\org\allbinary\math\RectangleCollisionPointUtil::allPointsInsideCell_7($xRect, $yRect, $xRect2, $yRect2, $item->getPointsInterface_0()->getPoints_0(), $this->canvasJPanel->getXPixelsPerWorkAreaPixel_0(), $this->canvasJPanel->getYPixelsPerWorkAreaPixel_0())) {
-                    $item->setColor_1(\org\allbinary\graphics\j2me\workarea\tools\Color::$YELLOW);
+                    $item->setColor_1(\java\awt\Color::$YELLOW);
                     $item->activate_0();
                 } else if ((!$this->controlIdDown)) {
-                    $item->setColor_1(\org\allbinary\graphics\j2me\workarea\tools\Color::$WHITE);
+                    $item->setColor_1(\java\awt\Color::$WHITE);
                     $item->deactivate_0();
                 }
             }

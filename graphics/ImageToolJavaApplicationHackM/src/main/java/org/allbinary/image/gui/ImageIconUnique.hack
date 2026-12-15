@@ -1,7 +1,7 @@
 // Generated Code Do Not Modify
 namespace org\allbinary\image\gui;
 
-class ImageIconUnique extends \org\allbinary\image\gui\ImageIcon {
+class ImageIconUnique extends \javax\swing\ImageIcon {
     public int $id = 0;
     public static bool $jci_ImageIconUnique = false;
 

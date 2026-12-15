@@ -49,13 +49,13 @@ class InitDb extends \java\lang\Object_ {
             $method = $dynamicClass->getMethod_2($this->METHOD_CALL_GET_HOST_NAME, null);
             $result = $method->invoke_2($this->anyType, null);
             return $result;
-        } catch (\Throwable $jxN67857) {
-            $jcN67857 = \JR::caught($jxN67857);
-            if (($jcN67857 is \java\lang\Exception)) {
-                $e = $jcN67857;
+        } catch (\Throwable $jxN67891) {
+            $jcN67891 = \JR::caught($jxN67891);
+            if (($jcN67891 is \java\lang\Exception)) {
+                $e = $jcN67891;
             return null;
             } else {
-                throw $jxN67857;
+                throw $jxN67891;
             }
         }
     }
@@ -65,13 +65,13 @@ class InitDb extends \java\lang\Object_ {
             $method = $dynamicClass->getMethod_2($this->METHOD_CALL_ADD_USERS, null);
             $result = $method->invoke_2($this->anyType, null);
             return \JN::booleanValue_0($result);
-        } catch (\Throwable $jxN68127) {
-            $jcN68127 = \JR::caught($jxN68127);
-            if (($jcN68127 is \java\lang\Exception)) {
-                $e = $jcN68127;
+        } catch (\Throwable $jxN68161) {
+            $jcN68161 = \JR::caught($jxN68161);
+            if (($jcN68161 is \java\lang\Exception)) {
+                $e = $jcN68161;
             return false;
             } else {
-                throw $jxN68127;
+                throw $jxN68161;
             }
         }
     }
@@ -81,13 +81,13 @@ class InitDb extends \java\lang\Object_ {
             $method = $dynamicClass->getMethod_2($this->METHOD_CALL_ADD_DATABASES, null);
             $result = $method->invoke_2($this->anyType, null);
             return \JN::booleanValue_0($result);
-        } catch (\Throwable $jxN68402) {
-            $jcN68402 = \JR::caught($jxN68402);
-            if (($jcN68402 is \java\lang\Exception)) {
-                $e = $jcN68402;
+        } catch (\Throwable $jxN68436) {
+            $jcN68436 = \JR::caught($jxN68436);
+            if (($jcN68436 is \java\lang\Exception)) {
+                $e = $jcN68436;
             return false;
             } else {
-                throw $jxN68402;
+                throw $jxN68436;
             }
         }
     }
@@ -97,13 +97,13 @@ class InitDb extends \java\lang\Object_ {
             $method = $dynamicClass->getMethod_2($this->METHOD_CALL_ADD_TABLES, null);
             $result = $method->invoke_2($this->anyType, null);
             return \JN::booleanValue_0($result);
-        } catch (\Throwable $jxN68677) {
-            $jcN68677 = \JR::caught($jxN68677);
-            if (($jcN68677 is \java\lang\Exception)) {
-                $e = $jcN68677;
+        } catch (\Throwable $jxN68711) {
+            $jcN68711 = \JR::caught($jxN68711);
+            if (($jcN68711 is \java\lang\Exception)) {
+                $e = $jcN68711;
             return false;
             } else {
-                throw $jxN68677;
+                throw $jxN68711;
             }
         }
     }
@@ -113,13 +113,13 @@ class InitDb extends \java\lang\Object_ {
             $method = $dynamicClass->getMethod_2($this->METHOD_CALL_TEMP_MAIN_PATH, null);
             $result = $method->invoke_2($this->anyType, null);
             return \JN::booleanValue_0($result);
-        } catch (\Throwable $jxN68952) {
-            $jcN68952 = \JR::caught($jxN68952);
-            if (($jcN68952 is \java\lang\Exception)) {
-                $e = $jcN68952;
+        } catch (\Throwable $jxN68986) {
+            $jcN68986 = \JR::caught($jxN68986);
+            if (($jcN68986 is \java\lang\Exception)) {
+                $e = $jcN68986;
             return false;
             } else {
-                throw $jxN68952;
+                throw $jxN68986;
             }
         }
     }
@@ -129,13 +129,13 @@ class InitDb extends \java\lang\Object_ {
             $method = $dynamicClass->getMethod_2($this->METHOD_CALL_MAIN_PATH, null);
             $result = $method->invoke_2($this->anyType, null);
             return \JN::booleanValue_0($result);
-        } catch (\Throwable $jxN69227) {
-            $jcN69227 = \JR::caught($jxN69227);
-            if (($jcN69227 is \java\lang\Exception)) {
-                $e = $jcN69227;
+        } catch (\Throwable $jxN69261) {
+            $jcN69261 = \JR::caught($jxN69261);
+            if (($jcN69261 is \java\lang\Exception)) {
+                $e = $jcN69261;
             return false;
             } else {
-                throw $jxN69227;
+                throw $jxN69261;
             }
         }
     }

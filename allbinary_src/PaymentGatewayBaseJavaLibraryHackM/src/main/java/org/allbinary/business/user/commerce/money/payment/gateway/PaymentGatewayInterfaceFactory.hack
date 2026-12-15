@@ -28,16 +28,16 @@ class PaymentGatewayInterfaceFactory extends \java\lang\Object_ implements \org\
                 $this->logUtil->putF_3('Getting', $this, $commonStrings->GET_INSTANCE);
             }
             return $this->getInstance_1((new \org\allbinary\logic\communication\http\request\RequestParams())->jinit_RequestParams_1($httpServletRequest)->toHashMap_0());
-        } catch (\Throwable $jxN70579) {
-            $jcN70579 = \JR::caught($jxN70579);
-            if (($jcN70579 is \java\lang\Exception)) {
-                $e = $jcN70579;
+        } catch (\Throwable $jxN70721) {
+            $jcN70721 = \JR::caught($jxN70721);
+            if (($jcN70721 is \java\lang\Exception)) {
+                $e = $jcN70721;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HttpServletRequest)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70579;
+                throw $jxN70721;
             }
         }
     }
@@ -56,27 +56,27 @@ class PaymentGatewayInterfaceFactory extends \java\lang\Object_ implements \org\
             }
             $paymentGatewayInterfaceFactoryInterface = $paymentType->getPaymentGatewayInterfaceFactoryInterface_0();
             return $paymentGatewayInterfaceFactoryInterface->getInstance_1($hashMap);
-        } catch (\Throwable $jxN71226) {
-            $jcN71226 = \JR::caught($jxN71226);
-            if (($jcN71226 is \java\lang\Exception)) {
-                $e = $jcN71226;
+        } catch (\Throwable $jxN71368) {
+            $jcN71368 = \JR::caught($jxN71368);
+            if (($jcN71368 is \java\lang\Exception)) {
+                $e = $jcN71368;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71226;
+                throw $jxN71368;
             }
         }
     }
     public function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->getInstance_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'BasicPaymentType')) {
+        if ((\JR::isA($a1, 'BasicPaymentType') || $a1 === null)) {
             return $this->getInstance_1_BasicPaymentType($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->getInstance_1_HashMap($a1);
         }
         return $this->getInstance_1_HttpServletRequest($a1);

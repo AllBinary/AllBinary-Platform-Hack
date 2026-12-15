@@ -20,11 +20,11 @@ class DefaultListModelHelper extends \java\lang\Object_ {
         $this->jinit_Object_0();
         $this->initFields_DefaultListModelHelper();
         $this->vector = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
-        $this->defaultListModel = (new \org\allbinary\input\automation\module\DefaultListModel())->jinit_DefaultListModel_0();
+        $this->defaultListModel = (new \javax\swing\DefaultListModel())->jinit_DefaultListModel_0();
         return $this;
     }
     public function initDefaultModelList_0(): void {
-        $this->defaultListModel = (new \org\allbinary\input\automation\module\DefaultListModel())->jinit_DefaultListModel_0();
+        $this->defaultListModel = (new \javax\swing\DefaultListModel())->jinit_DefaultListModel_0();
         $size = $this->vector->size_0();
         $index = 0;
         for (; ($index < $size); $index = \JR::i32($index + 1)) {

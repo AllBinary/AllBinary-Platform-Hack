@@ -29,16 +29,16 @@ class CssCustomizerView extends \views\business\context\modules\storefront\HttpS
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN69804) {
-            $jcN69804 = \JR::caught($jxN69804);
-            if (($jcN69804 is \java\lang\Exception)) {
-                $e = $jcN69804;
+        } catch (\Throwable $jxN69944) {
+            $jcN69944 = \JR::caught($jxN69944);
+            if (($jcN69944 is \java\lang\Exception)) {
+                $e = $jcN69944;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69804;
+                throw $jxN69944;
             }
         }
     }

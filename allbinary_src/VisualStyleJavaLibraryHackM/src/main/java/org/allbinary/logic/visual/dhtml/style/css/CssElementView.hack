@@ -66,16 +66,16 @@ class CssElementView extends \java\lang\Object_ implements \org\allbinary\data\t
             $this->cssElementVector = \org\allbinary\logic\visual\dhtml\style\css\CssElementsValidationFactory::getInstance_1($cssElementStyleNodeVector);
             $nodeList = $node->getChildNodes_0();
             $this->cssPropertyVector = \org\allbinary\logic\visual\dhtml\style\css\property\CssPropertiesValidationFactory::getInstance_1($nodeList);
-        } catch (\Throwable $jxN71079) {
-            $jcN71079 = \JR::caught($jxN71079);
-            if (($jcN71079 is \java\lang\Exception)) {
-                $e = $jcN71079;
+        } catch (\Throwable $jxN72426) {
+            $jcN72426 = \JR::caught($jxN72426);
+            if (($jcN72426 is \java\lang\Exception)) {
+                $e = $jcN72426;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Value: ')->append_1($this->value)->append_1("\nTitle: ")->append_1($this->title)->append_1("\nDescription: ")->append_1($this->description)->toString_0(), $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('CssElementView'));
             } else {
-                throw $jxN71079;
+                throw $jxN72426;
             }
         }
         return $this;

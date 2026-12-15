@@ -60,13 +60,13 @@ class ImagePersistanceUtil extends \java\lang\Object_ {
             $iwp->setCompressionQuality_1(\JR::f32(0.95));
             $writer->write_3(null, (new \javax\imageio\IIOImage())->jinit_IIOImage_3($bufferedImage, null, null), $iwp);
             $this->logUtil->putF_3(('Wrote Image: ' . \JR::s($file->getAbsolutePath_0())), $this, $this->commonStrings->SAVE);
-        } catch (\Throwable $jxN69792) {
-            $jcN69792 = \JR::caught($jxN69792);
-            if (($jcN69792 is \java\lang\Exception)) {
-                $e = $jcN69792;
+        } catch (\Throwable $jxN69845) {
+            $jcN69845 = \JR::caught($jxN69845);
+            if (($jcN69845 is \java\lang\Exception)) {
+                $e = $jcN69845;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e);
             } else {
-                throw $jxN69792;
+                throw $jxN69845;
             }
         } finally {
             try {
@@ -77,35 +77,35 @@ class ImagePersistanceUtil extends \java\lang\Object_ {
                             $this->logUtil->putF_3($ios->toString_0(), $ios, $this->commonStrings->CLOSE);
                             $ios->close_0();
                         }
-                    } catch (\Throwable $jxN69852) {
-                        $jcN69852 = \JR::caught($jxN69852);
-                        if (($jcN69852 is \java\lang\Exception)) {
-                            $e = $jcN69852;
+                    } catch (\Throwable $jxN69905) {
+                        $jcN69905 = \JR::caught($jxN69905);
+                        if (($jcN69905 is \java\lang\Exception)) {
+                            $e = $jcN69905;
                         $this->logUtil->put_4($this->commonStrings->EXCEPTION, $ios, $this->commonStrings->CLOSE, $e);
                         } else {
-                            throw $jxN69852;
+                            throw $jxN69905;
                         }
                     }
                 }
                 if (($writer !== null)) {
                     $writer->dispose_0();
                 }
-            } catch (\Throwable $jxN69800) {
-                $jcN69800 = \JR::caught($jxN69800);
-                if (($jcN69800 is \java\io\IOException)) {
-                    $e2 = $jcN69800;
+            } catch (\Throwable $jxN69853) {
+                $jcN69853 = \JR::caught($jxN69853);
+                if (($jcN69853 is \java\io\IOException)) {
+                    $e2 = $jcN69853;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e2);
                 } else {
-                    throw $jxN69800;
+                    throw $jxN69853;
                 }
             }
         }
     }
     public function saveWithImageIO_2(dynamic $a1, dynamic $a2): void {
-        if (\JR::isStr($a1) && \JR::isA($a2, 'BufferedImage')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isA($a2, 'BufferedImage') || $a2 === null)) {
             $this->saveWithImageIO_2_String_BufferedImage($a1, $a2); return;
         }
-        if (\JR::isA($a1, 'File') && \JR::isA($a2, 'BufferedImage')) {
+        if ((\JR::isA($a1, 'File') || $a1 === null) && (\JR::isA($a2, 'BufferedImage') || $a2 === null)) {
             $this->saveWithImageIO_2_File_BufferedImage($a1, $a2); return;
         }
         $this->saveWithImageIO_2_String_BufferedImage($a1, $a2); return;

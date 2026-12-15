@@ -29,15 +29,15 @@ class GameOptionsFormFactory extends \java\lang\Object_ {
     public function init_4(dynamic $commandListener, dynamic $title, dynamic $backgrounBasicColor, dynamic $foregroundBasicColor): dynamic {
         try {
             return (new \org\allbinary\game\configuration\GameOptionsForm())->jinit_GameOptionsForm_4($commandListener, $title, $backgrounBasicColor, $foregroundBasicColor);
-        } catch (\Throwable $jxN75236) {
-            $jcN75236 = \JR::caught($jxN75236);
-            if (($jcN75236 is \java\lang\Exception)) {
-                $e = $jcN75236;
+        } catch (\Throwable $jxN76136) {
+            $jcN76136 = \JR::caught($jxN76136);
+            if (($jcN76136 is \java\lang\Exception)) {
+                $e = $jcN76136;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->INIT, $e);
             return \org\allbinary\graphics\displayable\screen\CommandForm::getNullCommandForm_0();
             } else {
-                throw $jxN75236;
+                throw $jxN76136;
             }
         }
     }

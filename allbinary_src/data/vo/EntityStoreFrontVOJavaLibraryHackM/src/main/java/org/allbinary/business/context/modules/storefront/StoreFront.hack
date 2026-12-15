@@ -379,16 +379,16 @@ class StoreFront extends \java\lang\Object_ implements \org\allbinary\business\c
                 $stringBuffer->append_1((('Test ftp password is invalid. Must be < ' . ($this->MAXCHAR)) . ' and > 0 characters.<br>'));
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN84164) {
-            $jcN84164 = \JR::caught($jxN84164);
-            if (($jcN84164 is \java\lang\Exception)) {
-                $e = $jcN84164;
+        } catch (\Throwable $jxN85542) {
+            $jcN85542 = \JR::caught($jxN85542);
+            if (($jcN85542 is \java\lang\Exception)) {
+                $e = $jcN85542;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN84164;
+                throw $jxN85542;
             }
         }
     }
@@ -475,13 +475,13 @@ class StoreFront extends \java\lang\Object_ implements \org\allbinary\business\c
             $tokenizer = (new \org\allbinary\logic\string\tokens\Tokenizer())->jinit_Tokenizer_1(\org\allbinary\string\CommonSeps::getInstance_0()->SEMICOLON);
             $subStoreVector = $tokenizer->getTokensFromString_2($this->subStores, (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0());
             return $subStoreVector;
-        } catch (\Throwable $jxN89071) {
-            $jcN89071 = \JR::caught($jxN89071);
-            if (($jcN89071 is \java\lang\Exception)) {
-                $e = $jcN89071;
+        } catch (\Throwable $jxN90449) {
+            $jcN90449 = \JR::caught($jxN90449);
+            if (($jcN90449 is \java\lang\Exception)) {
+                $e = $jcN90449;
             throw \JR::t($e);
             } else {
-                throw $jxN89071;
+                throw $jxN90449;
             }
         }
     }
@@ -666,16 +666,16 @@ class StoreFront extends \java\lang\Object_ implements \org\allbinary\business\c
             } else {
                 $this->installMedia_3($fromDirectoryAbPath, \JR::i32($current - $installTotal), \JR::i32($total - $installTotal));
             }
-        } catch (\Throwable $jxN92856) {
-            $jcN92856 = \JR::caught($jxN92856);
-            if (($jcN92856 is \java\lang\Exception)) {
-                $e = $jcN92856;
+        } catch (\Throwable $jxN94234) {
+            $jcN94234 = \JR::caught($jxN94234);
+            if (($jcN94234 is \java\lang\Exception)) {
+                $e = $jcN94234;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'install()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN92856;
+                throw $jxN94234;
             }
         }
     }
@@ -786,10 +786,10 @@ class StoreFront extends \java\lang\Object_ implements \org\allbinary\business\c
         $this->contextConfigurationInterface = $contextConfigurationInterface;
     }
     public function jinit_StoreFront_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_StoreFront_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_StoreFront_1_HashMap($a1);
         }
         return $this->jinit_StoreFront_1_HttpServletRequest($a1);

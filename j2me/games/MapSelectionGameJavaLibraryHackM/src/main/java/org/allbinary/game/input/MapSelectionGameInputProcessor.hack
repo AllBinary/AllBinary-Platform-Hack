@@ -22,7 +22,7 @@ class MapSelectionGameInputProcessor extends \org\allbinary\canvas\Processor imp
     public function initFields_MapSelectionGameInputProcessor(): this {
         $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         $this->inputTimeHelper = (new \org\allbinary\time\TimeDelayHelper())->jinit_TimeDelayHelper_1(650);
-        $this->abRunnable = (new \org\allbinary\game\input\MapSelectionGameInputProcessor_MapSelectionRunnable())->jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1($this);
+        $this->abRunnable = (new \org\allbinary\game\input\MapSelectionGameInputProcessor_MapSelectionRunnable())->jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1($this, $this);
         return $this;
     }
     public function jinit_MapSelectionGameInputProcessor_4(dynamic $gameCanvas, dynamic $raceTrackGeographicMapInterfaceFactoryInterface, dynamic $mapSelectorPaintable, int $lockedIndex): this {
@@ -78,6 +78,7 @@ class MapSelectionGameInputProcessor extends \org\allbinary\canvas\Processor imp
 }
 
 class MapSelectionGameInputProcessor_MapSelectionRunnable extends \org\allbinary\thread\ABRunnable {
+    public dynamic $jouter = null;
     public dynamic $inputProcessor = null;
     public static bool $jci_MapSelectionGameInputProcessor_MapSelectionRunnable = false;
 
@@ -91,7 +92,8 @@ class MapSelectionGameInputProcessor_MapSelectionRunnable extends \org\allbinary
     public function initFields_MapSelectionGameInputProcessor_MapSelectionRunnable(): this {
         return $this;
     }
-        public function jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1(dynamic $inputProcessor): this {
+        public function jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1(dynamic $jouter, dynamic $inputProcessor): this {
+            $this->jouter = $jouter;
             $this->jinit_ABRunnable_0();
             $this->initFields_MapSelectionGameInputProcessor_MapSelectionRunnable();
             $this->inputProcessor = $inputProcessor;
@@ -107,16 +109,16 @@ class MapSelectionGameInputProcessor_MapSelectionRunnable extends \org\allbinary
                 $this->inputProcessor->gameCanvas->buildGameInit_1(false);
                 \org\allbinary\game\input\event\GameKeyEventHandler::getInstance_0()->removeListener_1($this->inputProcessor->getPlayerGameInput_0());
                 $this->setRunning_1(false);
-            } catch (\Throwable $jxN84906) {
-                $jcN84906 = \JR::caught($jxN84906);
-                if (($jcN84906 is \java\lang\Exception)) {
-                    $e = $jcN84906;
+            } catch (\Throwable $jxN85098) {
+                $jcN85098 = \JR::caught($jxN85098);
+                if (($jcN85098 is \java\lang\Exception)) {
+                    $e = $jcN85098;
                 $this->setRunning_1(false);
                 $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN84906;
+                    throw $jxN85098;
                 }
             }
         }

@@ -75,13 +75,13 @@ class InitializerDatabase extends \java\lang\Object_ {
             $dbConnectionInfo->setServer_1($this->getAdminServer_0());
             $dbConnectionInfo->setPort_1($this->getAdminPort_0());
             $this->initDb = (new \org\allbinary\business\installer\DynamicInitDb())->jinit_DynamicInitDb_2($abeClientInformation, $dbConnectionInfo);
-        } catch (\Throwable $jxN72632) {
-            $jcN72632 = \JR::caught($jxN72632);
-            if (($jcN72632 is \java\lang\Exception)) {
-                $e = $jcN72632;
+        } catch (\Throwable $jxN72678) {
+            $jcN72678 = \JR::caught($jxN72678);
+            if (($jcN72678 is \java\lang\Exception)) {
+                $e = $jcN72678;
             $this->logUtil->put_4('Unable to get form data', $this, 'getFormData()', $e);
             } else {
-                throw $jxN72632;
+                throw $jxN72678;
             }
         }
     }
@@ -89,17 +89,17 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             \java\lang\Class_::forName_1($jdbcDriverClassPathString)->newInstance_0();
             return true;
-        } catch (\Throwable $jxN73599) {
-            $jcN73599 = \JR::caught($jxN73599);
-            if (($jcN73599 is \java\lang\Exception)) {
-                $e = $jcN73599;
+        } catch (\Throwable $jxN73645) {
+            $jcN73645 = \JR::caught($jxN73645);
+            if (($jcN73645 is \java\lang\Exception)) {
+                $e = $jcN73645;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73599;
+                throw $jxN73645;
             }
         }
     }
@@ -148,14 +148,14 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             $this->initDb->addUsers_0();
             return true;
-        } catch (\Throwable $jxN75186) {
-            $jcN75186 = \JR::caught($jxN75186);
-            if (($jcN75186 is \java\lang\Exception)) {
-                $e = $jcN75186;
+        } catch (\Throwable $jxN75232) {
+            $jcN75232 = \JR::caught($jxN75232);
+            if (($jcN75232 is \java\lang\Exception)) {
+                $e = $jcN75232;
             $this->logUtil->put_4('Unable to Create Users', $this, 'createUsers()', $e);
             return false;
             } else {
-                throw $jxN75186;
+                throw $jxN75232;
             }
         }
     }
@@ -163,14 +163,14 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             $this->initDb->addDatabases_0();
             return true;
-        } catch (\Throwable $jxN75343) {
-            $jcN75343 = \JR::caught($jxN75343);
-            if (($jcN75343 is \java\lang\Exception)) {
-                $e = $jcN75343;
+        } catch (\Throwable $jxN75389) {
+            $jcN75389 = \JR::caught($jxN75389);
+            if (($jcN75389 is \java\lang\Exception)) {
+                $e = $jcN75389;
             $this->logUtil->put_4('Unable to Create Databases', $this, 'createDatabases()', $e);
             return false;
             } else {
-                throw $jxN75343;
+                throw $jxN75389;
             }
         }
     }
@@ -178,14 +178,14 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             $this->initDb->addTables_0();
             return true;
-        } catch (\Throwable $jxN75496) {
-            $jcN75496 = \JR::caught($jxN75496);
-            if (($jcN75496 is \java\lang\Exception)) {
-                $e = $jcN75496;
+        } catch (\Throwable $jxN75542) {
+            $jcN75542 = \JR::caught($jxN75542);
+            if (($jcN75542 is \java\lang\Exception)) {
+                $e = $jcN75542;
             $this->logUtil->put_4('Unable to Create Tables', $this, 'createTables()', $e);
             return false;
             } else {
-                throw $jxN75496;
+                throw $jxN75542;
             }
         }
     }
@@ -226,10 +226,10 @@ class InitializerDatabase extends \java\lang\Object_ {
         $this->adminPort = $adminPort;
     }
     public function jinit_InitializerDatabase_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'Map')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'Map') || $a2 === null)) {
             return $this->jinit_InitializerDatabase_2_AbeClientInformationInterface_Map($a1, $a2);
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'HashMap')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null)) {
             return $this->jinit_InitializerDatabase_2_AbeClientInformationInterface_HashMap($a1, $a2);
         }
         return $this->jinit_InitializerDatabase_2_AbeClientInformationInterface_Map($a1, $a2);

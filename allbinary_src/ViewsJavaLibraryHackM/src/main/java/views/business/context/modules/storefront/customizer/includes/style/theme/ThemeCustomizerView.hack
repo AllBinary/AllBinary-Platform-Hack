@@ -29,16 +29,16 @@ class ThemeCustomizerView extends \views\business\context\modules\storefront\Htt
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN69795) {
-            $jcN69795 = \JR::caught($jxN69795);
-            if (($jcN69795 is \java\lang\Exception)) {
-                $e = $jcN69795;
+        } catch (\Throwable $jxN69935) {
+            $jcN69935 = \JR::caught($jxN69935);
+            if (($jcN69935 is \java\lang\Exception)) {
+                $e = $jcN69935;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69795;
+                throw $jxN69935;
             }
         }
     }

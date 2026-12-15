@@ -84,10 +84,10 @@ class InputAutomationModuleConfigurations extends \java\lang\Object_ {
         $this->hashMap = $hashMap;
     }
     public function jinit_InputAutomationModuleConfigurations_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'File')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'File') || $a2 === null)) {
             return $this->jinit_InputAutomationModuleConfigurations_2_AbeClientInformationInterface_File($a1, $a2);
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'Document')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'Document') || $a2 === null)) {
             return $this->jinit_InputAutomationModuleConfigurations_2_AbeClientInformationInterface_Document($a1, $a2);
         }
         return $this->jinit_InputAutomationModuleConfigurations_2_AbeClientInformationInterface_File($a1, $a2);

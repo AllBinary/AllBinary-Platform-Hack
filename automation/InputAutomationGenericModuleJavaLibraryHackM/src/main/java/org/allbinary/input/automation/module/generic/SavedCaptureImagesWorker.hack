@@ -66,13 +66,13 @@ class SavedCaptureImagesWorker extends \org\allbinary\logic\util\event\handler\B
                 $this->setRunning_1(false);
             }
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN71972) {
-            $jcN71972 = \JR::caught($jxN71972);
-            if (($jcN71972 is \java\lang\Exception)) {
-                $e = $jcN71972;
+        } catch (\Throwable $jxN72128) {
+            $jcN72128 = \JR::caught($jxN72128);
+            if (($jcN72128 is \java\lang\Exception)) {
+                $e = $jcN72128;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN71972;
+                throw $jxN72128;
             }
         }
     }

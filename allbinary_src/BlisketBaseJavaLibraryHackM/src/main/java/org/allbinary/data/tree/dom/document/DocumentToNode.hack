@@ -36,7 +36,7 @@ class DocumentToNode extends \java\lang\Object_ {
     }
     public static function remove_3(dynamic $documentString, dynamic $start, dynamic $end): dynamic {
         $startIndex = 0;
-        while (((\JR::setL(inout $startIndex, \JS::indexOf_1($documentString, $start))) != -1)) {
+        while (((((int)\JR::setL(inout $startIndex, (int)(\JS::indexOf_1($documentString, $start))))) != -1)) {
             if (($startIndex >= 0)) {
                 $endIndex = \JS::indexOf_2($documentString, $end, $startIndex);
                 if (($endIndex >= 0)) {

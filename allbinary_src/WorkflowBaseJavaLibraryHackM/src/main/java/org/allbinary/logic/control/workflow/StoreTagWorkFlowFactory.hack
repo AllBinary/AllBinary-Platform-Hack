@@ -45,10 +45,10 @@ class StoreTagWorkFlowFactory extends \java\lang\Object_ {
             $params->a[0] = $propertiesHashMap;
             $params->a[1] = $pageContext;
             return \org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_4($abeClientInformation, $workFlowClassName, $classes, $params);
-        } catch (\Throwable $jxN69693) {
-            $jcN69693 = \JR::caught($jxN69693);
-            if (($jcN69693 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69693;
+        } catch (\Throwable $jxN69728) {
+            $jcN69728 = \JR::caught($jxN69728);
+            if (($jcN69728 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69728;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $workFlowClassName = $propertiesHashMap->get_1(\org\allbinary\business\DynamicObjectData::$NAME);
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
@@ -60,8 +60,8 @@ class StoreTagWorkFlowFactory extends \java\lang\Object_ {
                 $this->logUtil->put_4($stringBuffer->toString_0(), $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69693 is \java\lang\Exception)) {
-                $e = $jcN69693;
+            } else if (($jcN69728 is \java\lang\Exception)) {
+                $e = $jcN69728;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $workFlowClassName = $propertiesHashMap->get_1(\org\allbinary\business\DynamicObjectData::$NAME);
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
@@ -74,7 +74,7 @@ class StoreTagWorkFlowFactory extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69693;
+                throw $jxN69728;
             }
         }
     }

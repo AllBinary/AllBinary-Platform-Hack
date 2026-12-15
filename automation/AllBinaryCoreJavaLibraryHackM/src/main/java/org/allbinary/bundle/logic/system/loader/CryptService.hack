@@ -32,16 +32,16 @@ class CryptService extends \java\lang\Object_ {
             $key = \org\allbinary\logic\system\security\AbKeys::getInstance_0()->getKey_2($abeClientInformation, $name);
             $decrypted = $this->abCryptUtil->decrypt_2($inputStream, $key);
             return (new \java\io\ByteArrayInputStream())->jinit_ByteArrayInputStream_1($decrypted);
-        } catch (\Throwable $jxN70499) {
-            $jcN70499 = \JR::caught($jxN70499);
-            if (($jcN70499 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70499;
+        } catch (\Throwable $jxN70538) {
+            $jcN70538 = \JR::caught($jxN70538);
+            if (($jcN70538 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70538;
             $this->showLicenseDialog_2($abeClientInformation, $e);
-            } else if (($jcN70499 is \java\lang\Exception)) {
-                $e = $jcN70499;
+            } else if (($jcN70538 is \java\lang\Exception)) {
+                $e = $jcN70538;
             $this->showLicenseDialog_2($abeClientInformation, $e);
             } else {
-                throw $jxN70499;
+                throw $jxN70538;
             }
         }
         return null;
@@ -57,24 +57,24 @@ class CryptService extends \java\lang\Object_ {
                         $basicTextJDialog->setText_1('Subscription Invalid');
                     }
                 }
-            } catch (\Throwable $jxN71079) {
-                $jcN71079 = \JR::caught($jxN71079);
-                if (($jcN71079 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                    $e2 = $jcN71079;
+            } catch (\Throwable $jxN71118) {
+                $jcN71118 = \JR::caught($jxN71118);
+                if (($jcN71118 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                    $e2 = $jcN71118;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e2);
                 } else {
-                    throw $jxN71079;
+                    throw $jxN71118;
                 }
             }
             $basicTextJDialog->addCloseListener_1((new \org\allbinary\gui\dialog\ExitCloseListener())->jinit_ExitCloseListener_0());
             $basicTextJDialog->setVisible_1(true);
-        } catch (\Throwable $jxN70931) {
-            $jcN70931 = \JR::caught($jxN70931);
-            if (($jcN70931 is \java\lang\Exception)) {
-                $e3 = $jcN70931;
+        } catch (\Throwable $jxN70970) {
+            $jcN70970 = \JR::caught($jxN70970);
+            if (($jcN70970 is \java\lang\Exception)) {
+                $e3 = $jcN70970;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e3);
             } else {
-                throw $jxN70931;
+                throw $jxN70970;
             }
         }
     }

@@ -34,13 +34,13 @@ class FileUtil2 extends \java\lang\Object_ {
         $inputStream = \JR::nul();
         try {
             $inputStream = \org\allbinary\logic\io\AbFileInputStream::createFromAbFile_1($file);
-        } catch (\Throwable $jxN70929) {
-            $jcN70929 = \JR::caught($jxN70929);
-            if (($jcN70929 is \java\lang\Exception)) {
-                $e = $jcN70929;
+        } catch (\Throwable $jxN71634) {
+            $jcN71634 = \JR::caught($jxN71634);
+            if (($jcN71634 is \java\lang\Exception)) {
+                $e = $jcN71634;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
             } else {
-                throw $jxN70929;
+                throw $jxN71634;
             }
         }
         return \org\allbinary\logic\io\file\SimpleFileUtil::getInstance_0()->loadFileAsList_3($inputStream, $max, $byteArray1);

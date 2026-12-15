@@ -42,16 +42,16 @@ class InventoryView extends \views\business\context\modules\storefront\HttpStore
                 }
             }
             return $inventoryNode;
-        } catch (\Throwable $jxN75543) {
-            $jcN75543 = \JR::caught($jxN75543);
-            if (($jcN75543 is \java\lang\Exception)) {
-                $e = $jcN75543;
+        } catch (\Throwable $jxN76758) {
+            $jcN76758 = \JR::caught($jxN76758);
+            if (($jcN76758 is \java\lang\Exception)) {
+                $e = $jcN76758;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN75543;
+                throw $jxN76758;
             }
         }
     }
@@ -62,17 +62,17 @@ class InventoryView extends \views\business\context\modules\storefront\HttpStore
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN76626) {
-            $jcN76626 = \JR::caught($jxN76626);
-            if (($jcN76626 is \java\lang\Exception)) {
-                $e = $jcN76626;
+        } catch (\Throwable $jxN77841) {
+            $jcN77841 = \JR::caught($jxN77841);
+            if (($jcN77841 is \java\lang\Exception)) {
+                $e = $jcN77841;
             $error = 'Failed to view Inventory';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             return $error;
             } else {
-                throw $jxN76626;
+                throw $jxN77841;
             }
         }
     }

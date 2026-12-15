@@ -24,16 +24,16 @@ class InventoryHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\InventoryHelper())->jinit_InventoryHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69390) {
-            $jcN69390 = \JR::caught($jxN69390);
-            if (($jcN69390 is \java\lang\Exception)) {
-                $e = $jcN69390;
+        } catch (\Throwable $jxN69422) {
+            $jcN69422 = \JR::caught($jxN69422);
+            if (($jcN69422 is \java\lang\Exception)) {
+                $e = $jcN69422;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69390;
+                throw $jxN69422;
             }
         }
     }

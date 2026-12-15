@@ -42,13 +42,13 @@ class CssPropertyView extends \java\lang\Object_ implements \org\allbinary\data\
         return $this->cssProperty->toXmlNode_1($document);
     }
     public function jinit_CssPropertyView_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_CssPropertyView_1_String($a1);
         }
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_CssPropertyView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'CssProperty')) {
+        if ((\JR::isA($a1, 'CssProperty') || $a1 === null)) {
             return $this->jinit_CssPropertyView_1_CssProperty($a1);
         }
         return $this->jinit_CssPropertyView_1_String($a1);

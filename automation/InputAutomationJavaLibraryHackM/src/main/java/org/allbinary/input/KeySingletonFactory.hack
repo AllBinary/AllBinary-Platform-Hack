@@ -23,13 +23,13 @@ class KeySingletonFactory extends \java\lang\Object_ {
                 $keyAsString = \java\awt\event\KeyEvent::getKeyText_1(self::$keyArray->a[$index]);
                 self::$keyStringHashtable->put_2($keyAsString, self::$keyArray->a[$index]);
             }
-        } catch (\Throwable $jxN75848) {
-            $jcN75848 = \JR::caught($jxN75848);
-            if (($jcN75848 is \java\lang\Exception)) {
-                $e = $jcN75848;
+        } catch (\Throwable $jxN75930) {
+            $jcN75930 = \JR::caught($jxN75930);
+            if (($jcN75930 is \java\lang\Exception)) {
+                $e = $jcN75930;
             $logUtil->put_4($commonStrings->EXCEPTION, 'KeySingleFactory', $STATIC_BLOCK, $e);
             } else {
-                throw $jxN75848;
+                throw $jxN75930;
             }
         }
     }

@@ -127,16 +127,16 @@ class ThemeValidation extends \java\lang\Object_ implements \org\allbinary\logic
                 $this->logUtil->putF_3(('End: ' . \JR::str($isValid)), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN76457) {
-            $jcN76457 = \JR::caught($jxN76457);
-            if (($jcN76457 is \java\lang\Exception)) {
-                $e = $jcN76457;
+        } catch (\Throwable $jxN77836) {
+            $jcN77836 = \JR::caught($jxN77836);
+            if (($jcN77836 is \java\lang\Exception)) {
+                $e = $jcN77836;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN76457;
+                throw $jxN77836;
             }
         }
     }
@@ -145,16 +145,16 @@ class ThemeValidation extends \java\lang\Object_ implements \org\allbinary\logic
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Theme Validation Error');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN77305) {
-            $jcN77305 = \JR::caught($jxN77305);
-            if (($jcN77305 is \java\lang\Exception)) {
-                $e = $jcN77305;
+        } catch (\Throwable $jxN78684) {
+            $jcN78684 = \JR::caught($jxN78684);
+            if (($jcN78684 is \java\lang\Exception)) {
+                $e = $jcN78684;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN77305;
+                throw $jxN78684;
             }
         }
     }
@@ -191,10 +191,10 @@ class ThemeValidation extends \java\lang\Object_ implements \org\allbinary\logic
         return $node;
     }
     public function jinit_ThemeValidation_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'HashMap')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null)) {
             return $this->jinit_ThemeValidation_2_TransformInfoInterface_HashMap($a1, $a2);
         }
-        if (\JR::isA($a1, 'StoreThemeCategoryInterface') && \JR::isA($a2, 'Node')) {
+        if ((\JR::isA($a1, 'StoreThemeCategoryInterface') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null)) {
             return $this->jinit_ThemeValidation_2_StoreThemeCategoryInterface_Node($a1, $a2);
         }
         return $this->jinit_ThemeValidation_2_TransformInfoInterface_HashMap($a1, $a2);

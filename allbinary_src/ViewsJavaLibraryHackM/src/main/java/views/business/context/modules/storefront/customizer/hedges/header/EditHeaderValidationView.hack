@@ -26,16 +26,16 @@ class EditHeaderValidationView extends \views\business\context\modules\storefron
             $this->heading = (new \org\allbinary\logic\visual\transform\template\customizer\hedges\heading\HeadingValidation())->jinit_HeadingValidation_1(\views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->getViewDataForComponentsInObjectConfig_1($this->getTransformInfoInterface_0()));
             $isValid = $this->heading->isValid_0();
             return $isValid;
-        } catch (\Throwable $jxN70632) {
-            $jcN70632 = \JR::caught($jxN70632);
-            if (($jcN70632 is \java\lang\Exception)) {
-                $e = $jcN70632;
+        } catch (\Throwable $jxN71812) {
+            $jcN71812 = \JR::caught($jxN71812);
+            if (($jcN71812 is \java\lang\Exception)) {
+                $e = $jcN71812;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70632;
+                throw $jxN71812;
             }
         }
     }
@@ -44,16 +44,16 @@ class EditHeaderValidationView extends \views\business\context\modules\storefron
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->heading->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70978) {
-            $jcN70978 = \JR::caught($jxN70978);
-            if (($jcN70978 is \java\lang\Exception)) {
-                $e = $jcN70978;
+        } catch (\Throwable $jxN72158) {
+            $jcN72158 = \JR::caught($jxN72158);
+            if (($jcN72158 is \java\lang\Exception)) {
+                $e = $jcN72158;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70978;
+                throw $jxN72158;
             }
         }
     }

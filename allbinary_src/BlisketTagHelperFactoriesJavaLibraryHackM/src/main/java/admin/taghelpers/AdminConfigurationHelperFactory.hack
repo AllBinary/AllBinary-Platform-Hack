@@ -24,16 +24,16 @@ class AdminConfigurationHelperFactory extends \admin\taghelpers\TagHelperFactory
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\AdminConfigurationHelper())->jinit_AdminConfigurationHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68513) {
-            $jcN68513 = \JR::caught($jxN68513);
-            if (($jcN68513 is \java\lang\Exception)) {
-                $e = $jcN68513;
+        } catch (\Throwable $jxN68538) {
+            $jcN68538 = \JR::caught($jxN68538);
+            if (($jcN68538 is \java\lang\Exception)) {
+                $e = $jcN68538;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68513;
+                throw $jxN68538;
             }
         }
     }

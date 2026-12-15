@@ -46,17 +46,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN73904) {
-            $jcN73904 = \JR::caught($jxN73904);
-            if (($jcN73904 is \java\lang\Exception)) {
-                $e = $jcN73904;
+        } catch (\Throwable $jxN74076) {
+            $jcN74076 = \JR::caught($jxN74076);
+            if (($jcN74076 is \java\lang\Exception)) {
+                $e = $jcN74076;
             $error = 'Failed to drop Admin table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN73904;
+                throw $jxN74076;
             }
         }
     }
@@ -67,17 +67,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN74356) {
-            $jcN74356 = \JR::caught($jxN74356);
-            if (($jcN74356 is \java\lang\Exception)) {
-                $e = $jcN74356;
+        } catch (\Throwable $jxN74528) {
+            $jcN74528 = \JR::caught($jxN74528);
+            if (($jcN74528 is \java\lang\Exception)) {
+                $e = $jcN74528;
             $error = 'Failed to create user table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN74356;
+                throw $jxN74528;
             }
         }
     }
@@ -89,17 +89,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN74778) {
-            $jcN74778 = \JR::caught($jxN74778);
-            if (($jcN74778 is \java\lang\Exception)) {
-                $e = $jcN74778;
+        } catch (\Throwable $jxN74950) {
+            $jcN74950 = \JR::caught($jxN74950);
+            if (($jcN74950 is \java\lang\Exception)) {
+                $e = $jcN74950;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN74778;
+                throw $jxN74950;
             }
         }
     }
@@ -111,17 +111,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN75277) {
-            $jcN75277 = \JR::caught($jxN75277);
-            if (($jcN75277 is \java\lang\Exception)) {
-                $e = $jcN75277;
+        } catch (\Throwable $jxN75449) {
+            $jcN75449 = \JR::caught($jxN75449);
+            if (($jcN75449 is \java\lang\Exception)) {
+                $e = $jcN75449;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN75277;
+                throw $jxN75449;
             }
         }
     }
@@ -133,17 +133,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'insert');
             }
             return $success;
-        } catch (\Throwable $jxN75768) {
-            $jcN75768 = \JR::caught($jxN75768);
-            if (($jcN75768 is \java\lang\Exception)) {
-                $e = $jcN75768;
+        } catch (\Throwable $jxN75940) {
+            $jcN75940 = \JR::caught($jxN75940);
+            if (($jcN75940 is \java\lang\Exception)) {
+                $e = $jcN75940;
             $error = 'Failed to add Shipping streetAddress';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert', $e);
             }
             return $error;
             } else {
-                throw $jxN75768;
+                throw $jxN75940;
             }
         }
     }
@@ -155,17 +155,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3('Successfull update of a Users Shipping Address table', $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN76224) {
-            $jcN76224 = \JR::caught($jxN76224);
-            if (($jcN76224 is \java\lang\Exception)) {
-                $e = $jcN76224;
+        } catch (\Throwable $jxN76396) {
+            $jcN76396 = \JR::caught($jxN76396);
+            if (($jcN76396 is \java\lang\Exception)) {
+                $e = $jcN76396;
             $error = 'Failed update of a Users Shipping Address Table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update', $e);
             }
             return $error;
             } else {
-                throw $jxN76224;
+                throw $jxN76396;
             }
         }
     }
@@ -178,17 +178,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 return 'No Billing Address';
             }
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
-        } catch (\Throwable $jxN76676) {
-            $jcN76676 = \JR::caught($jxN76676);
-            if (($jcN76676 is \java\lang\Exception)) {
-                $e = $jcN76676;
+        } catch (\Throwable $jxN76848) {
+            $jcN76848 = \JR::caught($jxN76848);
+            if (($jcN76848 is \java\lang\Exception)) {
+                $e = $jcN76848;
             $error = 'Failed Setting Shipping address to Billing Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setToBillingAddress()', $e);
             }
             return $error;
             } else {
-                throw $jxN76676;
+                throw $jxN76848;
             }
         }
     }
@@ -200,17 +200,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'remove()');
             }
             return $success;
-        } catch (\Throwable $jxN77134) {
-            $jcN77134 = \JR::caught($jxN77134);
-            if (($jcN77134 is \java\lang\Exception)) {
-                $e = $jcN77134;
+        } catch (\Throwable $jxN77306) {
+            $jcN77306 = \JR::caught($jxN77306);
+            if (($jcN77306 is \java\lang\Exception)) {
+                $e = $jcN77306;
             $error = 'Failed to remove Shipping Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'remove()', $e);
             }
             return $error;
             } else {
-                throw $jxN77134;
+                throw $jxN77306;
             }
         }
     }
@@ -222,17 +222,17 @@ class ShippingAddressHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'set()');
             }
             return $success;
-        } catch (\Throwable $jxN77613) {
-            $jcN77613 = \JR::caught($jxN77613);
-            if (($jcN77613 is \java\lang\Exception)) {
-                $e = $jcN77613;
+        } catch (\Throwable $jxN77785) {
+            $jcN77785 = \JR::caught($jxN77785);
+            if (($jcN77785 is \java\lang\Exception)) {
+                $e = $jcN77785;
             $error = 'Failed to set Shipping Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'set()', $e);
             }
             return $error;
             } else {
-                throw $jxN77613;
+                throw $jxN77785;
             }
         }
     }

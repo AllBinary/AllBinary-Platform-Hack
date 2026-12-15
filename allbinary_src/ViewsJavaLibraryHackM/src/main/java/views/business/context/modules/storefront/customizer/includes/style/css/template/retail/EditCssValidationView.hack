@@ -27,16 +27,16 @@ class EditCssValidationView extends \views\business\context\modules\storefront\c
             $this->styleValidationInterface = (new \org\allbinary\logic\visual\transform\template\customizer\includes\style\css\template\retail\EditCssStyleValidation())->jinit_EditCssStyleValidation_1($document);
             $isValid = $this->styleValidationInterface->isValid_0();
             return $isValid;
-        } catch (\Throwable $jxN70550) {
-            $jcN70550 = \JR::caught($jxN70550);
-            if (($jcN70550 is \java\lang\Exception)) {
-                $e = $jcN70550;
+        } catch (\Throwable $jxN71728) {
+            $jcN71728 = \JR::caught($jxN71728);
+            if (($jcN71728 is \java\lang\Exception)) {
+                $e = $jcN71728;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70550;
+                throw $jxN71728;
             }
         }
     }
@@ -45,16 +45,16 @@ class EditCssValidationView extends \views\business\context\modules\storefront\c
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->styleValidationInterface->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70931) {
-            $jcN70931 = \JR::caught($jxN70931);
-            if (($jcN70931 is \java\lang\Exception)) {
-                $e = $jcN70931;
+        } catch (\Throwable $jxN72109) {
+            $jcN72109 = \JR::caught($jxN72109);
+            if (($jcN72109 is \java\lang\Exception)) {
+                $e = $jcN72109;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70931;
+                throw $jxN72109;
             }
         }
     }

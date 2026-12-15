@@ -40,15 +40,15 @@ class CategoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN73986) {
-            $jcN73986 = \JR::caught($jxN73986);
-            if (($jcN73986 is \java\lang\Exception)) {
-                $e = $jcN73986;
+        } catch (\Throwable $jxN74170) {
+            $jcN74170 = \JR::caught($jxN74170);
+            if (($jcN74170 is \java\lang\Exception)) {
+                $e = $jcN74170;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN73986;
+                throw $jxN74170;
             }
         }
     }
@@ -58,15 +58,15 @@ class CategoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN74522) {
-            $jcN74522 = \JR::caught($jxN74522);
-            if (($jcN74522 is \java\lang\Exception)) {
-                $e = $jcN74522;
+        } catch (\Throwable $jxN74706) {
+            $jcN74706 = \JR::caught($jxN74706);
+            if (($jcN74706 is \java\lang\Exception)) {
+                $e = $jcN74706;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN74522;
+                throw $jxN74706;
             }
         }
     }
@@ -97,10 +97,10 @@ class CategoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
         parent::insert_1($values);
     }
     public function insert_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'Category')) {
+        if ((\JR::isA($a1, 'Category') || $a1 === null)) {
             $this->insert_1_Category($a1); return;
         }
-        if (\JR::isA($a1, 'BasicArrayList')) {
+        if ((\JR::isA($a1, 'BasicArrayList') || $a1 === null)) {
             $this->insert_1_BasicArrayList($a1); return;
         }
         $this->insert_1_Category($a1); return;

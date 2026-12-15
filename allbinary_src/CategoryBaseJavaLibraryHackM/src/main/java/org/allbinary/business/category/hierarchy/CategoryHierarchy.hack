@@ -64,10 +64,10 @@ class CategoryHierarchy extends \java\lang\Object_ implements \org\allbinary\bus
         return $this->parentCategoryInterface;
     }
     public function jinit_CategoryHierarchy_3(dynamic $a1, dynamic $a2, mixed $a3): this {
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isInt($a3)) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && \JR::isInt($a3)) {
             return $this->jinit_CategoryHierarchy_3_CategoryInterface_CategoryInterface_int($a1, $a2, \JR::asInt($a3));
         }
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return $this->jinit_CategoryHierarchy_3_CategoryInterface_CategoryInterface_HashMap($a1, $a2, \JR::dyn($a3));
         }
         return $this->jinit_CategoryHierarchy_3_CategoryInterface_CategoryInterface_int($a1, $a2, \JR::asInt($a3));

@@ -29,13 +29,13 @@ class HardwareFactory extends \java\lang\Object_ {
     public function getInstance_1(dynamic $os): dynamic {
         try {
             return $this->SINGLETON;
-        } catch (\Throwable $jxN66934) {
-            $jcN66934 = \JR::caught($jxN66934);
-            if (($jcN66934 is \java\lang\Exception)) {
-                $e = $jcN66934;
+        } catch (\Throwable $jxN66949) {
+            $jcN66949 = \JR::caught($jxN66949);
+            if (($jcN66949 is \java\lang\Exception)) {
+                $e = $jcN66949;
             throw \JR::t($e);
             } else {
-                throw $jxN66934;
+                throw $jxN66949;
             }
         }
     }

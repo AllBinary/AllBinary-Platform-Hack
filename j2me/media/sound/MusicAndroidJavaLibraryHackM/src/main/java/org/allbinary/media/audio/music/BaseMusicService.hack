@@ -149,13 +149,13 @@ class BaseMusicService_MusicRunnable extends \org\allbinary\thread\ARunnable {
                     \java\lang\Thread::sleep_1(1200);
                 }
                 $this->baseMusicService->onStartCommandIntent_1($this->intent);
-            } catch (\Throwable $jxN73570) {
-                $jcN73570 = \JR::caught($jxN73570);
-                if (($jcN73570 is \java\lang\Exception)) {
-                    $e = $jcN73570;
+            } catch (\Throwable $jxN73605) {
+                $jcN73605 = \JR::caught($jxN73605);
+                if (($jcN73605 is \java\lang\Exception)) {
+                    $e = $jcN73605;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStateStrings->ON_START_COMMAND, $e);
                 } else {
-                    throw $jxN73570;
+                    throw $jxN73605;
                 }
             }
         }

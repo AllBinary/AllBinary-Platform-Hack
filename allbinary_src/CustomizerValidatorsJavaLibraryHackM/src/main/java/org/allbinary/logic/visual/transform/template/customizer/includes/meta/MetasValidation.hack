@@ -42,16 +42,16 @@ class MetasValidation extends \org\allbinary\logic\control\validate\Validation i
         try {
             $valid = true;
             return $valid;
-        } catch (\Throwable $jxN72451) {
-            $jcN72451 = \JR::caught($jxN72451);
-            if (($jcN72451 is \java\lang\Exception)) {
-                $e = $jcN72451;
+        } catch (\Throwable $jxN73803) {
+            $jcN73803 = \JR::caught($jxN73803);
+            if (($jcN73803 is \java\lang\Exception)) {
+                $e = $jcN73803;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN72451;
+                throw $jxN73803;
             }
         }
     }
@@ -59,16 +59,16 @@ class MetasValidation extends \org\allbinary\logic\control\validate\Validation i
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72729) {
-            $jcN72729 = \JR::caught($jxN72729);
-            if (($jcN72729 is \java\lang\Exception)) {
-                $e = $jcN72729;
+        } catch (\Throwable $jxN74081) {
+            $jcN74081 = \JR::caught($jxN74081);
+            if (($jcN74081 is \java\lang\Exception)) {
+                $e = $jcN74081;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN72729;
+                throw $jxN74081;
             }
         }
     }
@@ -90,10 +90,10 @@ class MetasValidation extends \org\allbinary\logic\control\validate\Validation i
         return $node;
     }
     public function jinit_MetasValidation_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_MetasValidation_1_String($a1);
         }
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_MetasValidation_1_Document($a1);
         }
         return $this->jinit_MetasValidation_1_String($a1);

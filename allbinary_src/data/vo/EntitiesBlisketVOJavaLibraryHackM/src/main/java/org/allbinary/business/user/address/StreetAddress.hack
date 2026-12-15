@@ -208,17 +208,17 @@ class StreetAddress extends \java\lang\Object_ {
             $node = $document->createElement_1(\org\allbinary\business\user\address\StreetAddressData::$FORM);
             $node->appendChild_1($this->toXmlNode_1($document));
             return $node;
-        } catch (\Throwable $jxN76875) {
-            $jcN76875 = \JR::caught($jxN76875);
-            if (($jcN76875 is \java\lang\Exception)) {
-                $e = $jcN76875;
+        } catch (\Throwable $jxN78220) {
+            $jcN78220 = \JR::caught($jxN78220);
+            if (($jcN78220 is \java\lang\Exception)) {
+                $e = $jcN78220;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'toValidationInfoNode', $e);
             }
             return null;
             } else {
-                throw $jxN76875;
+                throw $jxN78220;
             }
         }
     }
@@ -249,16 +249,16 @@ class StreetAddress extends \java\lang\Object_ {
         return $node;
     }
     public function jinit_StreetAddress_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_StreetAddress_1_Node($a1);
         }
-        if (\JR::isA($a1, 'StreetAddress')) {
+        if ((\JR::isA($a1, 'StreetAddress') || $a1 === null)) {
             return $this->jinit_StreetAddress_1_StreetAddress($a1);
         }
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_StreetAddress_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_StreetAddress_1_HashMap($a1);
         }
         return $this->jinit_StreetAddress_1_Node($a1);

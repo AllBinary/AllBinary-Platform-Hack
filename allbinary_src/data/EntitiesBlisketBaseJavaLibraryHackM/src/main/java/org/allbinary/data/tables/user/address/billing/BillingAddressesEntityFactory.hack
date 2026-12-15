@@ -29,17 +29,17 @@ class BillingAddressesEntityFactory extends \java\lang\Object_ {
     public function getInstance_1(dynamic $userName): dynamic {
         try {
             return (new \org\allbinary\data\tables\user\address\billing\BillingAddressesEntity())->jinit_BillingAddressesEntity_1($userName);
-        } catch (\Throwable $jxN71462) {
-            $jcN71462 = \JR::caught($jxN71462);
-            if (($jcN71462 is \java\lang\Exception)) {
-                $e = $jcN71462;
+        } catch (\Throwable $jxN71513) {
+            $jcN71513 = \JR::caught($jxN71513);
+            if (($jcN71513 is \java\lang\Exception)) {
+                $e = $jcN71513;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71462;
+                throw $jxN71513;
             }
         }
     }

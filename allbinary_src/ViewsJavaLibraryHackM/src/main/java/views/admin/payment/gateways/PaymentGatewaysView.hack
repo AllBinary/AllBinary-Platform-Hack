@@ -37,16 +37,16 @@ class PaymentGatewaysView extends \views\business\context\modules\storefront\Htt
                 $paymentGatewaysNode->appendChild_1($paymentGatewayNode);
             }
             return $paymentGatewaysNode;
-        } catch (\Throwable $jxN71165) {
-            $jcN71165 = \JR::caught($jxN71165);
-            if (($jcN71165 is \java\lang\Exception)) {
-                $e = $jcN71165;
+        } catch (\Throwable $jxN72346) {
+            $jcN72346 = \JR::caught($jxN72346);
+            if (($jcN72346 is \java\lang\Exception)) {
+                $e = $jcN72346;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71165;
+                throw $jxN72346;
             }
         }
     }
@@ -57,17 +57,17 @@ class PaymentGatewaysView extends \views\business\context\modules\storefront\Htt
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN72029) {
-            $jcN72029 = \JR::caught($jxN72029);
-            if (($jcN72029 is \java\lang\Exception)) {
-                $e = $jcN72029;
+        } catch (\Throwable $jxN73210) {
+            $jcN73210 = \JR::caught($jxN73210);
+            if (($jcN73210 is \java\lang\Exception)) {
+                $e = $jcN73210;
             $error = 'Failed to view payment gateways';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             return $error;
             } else {
-                throw $jxN72029;
+                throw $jxN73210;
             }
         }
     }

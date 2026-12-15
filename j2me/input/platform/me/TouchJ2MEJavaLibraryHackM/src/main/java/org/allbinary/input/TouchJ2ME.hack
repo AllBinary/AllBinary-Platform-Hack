@@ -30,42 +30,42 @@ class TouchJ2ME extends \java\lang\Object_ {
     public function pointerDragged_2(int $x, int $y): void {
         try {
             $this->motionRecognizer->processDraggedMotionEvent_4($x, $y, $this->DEVICE_ID, 0);
-        } catch (\Throwable $jxN68610) {
-            $jcN68610 = \JR::caught($jxN68610);
-            if (($jcN68610 is \java\lang\Exception)) {
-                $e = $jcN68610;
+        } catch (\Throwable $jxN68640) {
+            $jcN68640 = \JR::caught($jxN68640);
+            if (($jcN68640 is \java\lang\Exception)) {
+                $e = $jcN68640;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'pointerDragged', $e);
             } else {
-                throw $jxN68610;
+                throw $jxN68640;
             }
         }
     }
     public function pointerPressed_2(int $x, int $y): void {
         try {
             $this->motionRecognizer->processStartMotionEvent_4($x, $y, $this->DEVICE_ID, 0);
-        } catch (\Throwable $jxN68868) {
-            $jcN68868 = \JR::caught($jxN68868);
-            if (($jcN68868 is \java\lang\Exception)) {
-                $e = $jcN68868;
+        } catch (\Throwable $jxN68898) {
+            $jcN68898 = \JR::caught($jxN68898);
+            if (($jcN68898 is \java\lang\Exception)) {
+                $e = $jcN68898;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'pointerPressed', $e);
             } else {
-                throw $jxN68868;
+                throw $jxN68898;
             }
         }
     }
     public function pointerReleased_2(int $x, int $y): void {
         try {
             $this->motionRecognizer->processEndMotionEvent_4($x, $y, $this->DEVICE_ID, 0);
-        } catch (\Throwable $jxN69126) {
-            $jcN69126 = \JR::caught($jxN69126);
-            if (($jcN69126 is \java\lang\Exception)) {
-                $e = $jcN69126;
+        } catch (\Throwable $jxN69156) {
+            $jcN69156 = \JR::caught($jxN69156);
+            if (($jcN69156 is \java\lang\Exception)) {
+                $e = $jcN69156;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'pointerReleased', $e);
             } else {
-                throw $jxN69126;
+                throw $jxN69156;
             }
         }
     }

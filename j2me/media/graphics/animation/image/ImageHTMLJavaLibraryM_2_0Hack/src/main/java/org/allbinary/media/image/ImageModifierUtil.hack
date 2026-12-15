@@ -81,7 +81,7 @@ class ImageModifierUtil extends \java\lang\Object_ {
             if ((($image3->isReady_0() || (\JR::arith('PLUS', $image3->width_0(), $image3->height_0()) <= 0)) || (\JR::same($image->getName_0(), $this->resourceCallbackStrings->FROM_DATA)))) {
                 $this->copy_4($imageArray, $index, $image, $image3);
             } else {
-                $callback = (new \org\allbinary\media\image\ImageModifierUtil_ImageCopyCallback())->jinit_ImageModifierUtil_ImageCopyCallback_5($this, $imageArray, $index, $image, $image3);
+                $callback = (new \org\allbinary\media\image\ImageModifierUtil_ImageCopyCallback())->jinit_ImageModifierUtil_ImageCopyCallback_5($this, $this, $imageArray, $index, $image, $image3);
                 $image3->addCallback_1($callback);
             }
         } else {
@@ -94,13 +94,13 @@ class ImageModifierUtil extends \java\lang\Object_ {
             $graphics = $image2->getGraphics_0();
             $graphics->drawImage_4($image, 0, 0, \org\allbinary\graphics\Anchor::$TOP_LEFT);
             $imageArray->a[$index] = $image2;
-        } catch (\Throwable $jxN81851) {
-            $jcN81851 = \JR::caught($jxN81851);
-            if (($jcN81851 is \java\lang\Exception)) {
-                $e = $jcN81851;
+        } catch (\Throwable $jxN82019) {
+            $jcN82019 = \JR::caught($jxN82019);
+            if (($jcN82019 is \java\lang\Exception)) {
+                $e = $jcN82019;
             $this->logUtil->putF_3((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s($this->resourceCallbackStrings->DONE)), $this, $this->resourceCallbackStrings->HANDLE_IMAGE);
             } else {
-                throw $jxN81851;
+                throw $jxN82019;
             }
         }
     }
@@ -114,6 +114,7 @@ class ImageModifierUtil extends \java\lang\Object_ {
 }
 
 class ImageModifierUtil_ImageCopyCallback extends \java\lang\Object_ implements \playn\core\Callback {
+    public dynamic $jouter = null;
     public dynamic $imageModifierUtil = null;
     public dynamic $imageArray = null;
     public int $index = 0;
@@ -131,7 +132,8 @@ class ImageModifierUtil_ImageCopyCallback extends \java\lang\Object_ implements 
     public function initFields_ImageModifierUtil_ImageCopyCallback(): this {
         return $this;
     }
-        public function jinit_ImageModifierUtil_ImageCopyCallback_5(dynamic $imageModifierUtil, dynamic $imageArray, int $index, dynamic $image, dynamic $image3): this {
+        public function jinit_ImageModifierUtil_ImageCopyCallback_5(dynamic $jouter, dynamic $imageModifierUtil, dynamic $imageArray, int $index, dynamic $image, dynamic $image3): this {
+            $this->jouter = $jouter;
             $this->jinit_Object_0();
             $this->initFields_ImageModifierUtil_ImageCopyCallback();
             $this->imageModifierUtil = $imageModifierUtil;

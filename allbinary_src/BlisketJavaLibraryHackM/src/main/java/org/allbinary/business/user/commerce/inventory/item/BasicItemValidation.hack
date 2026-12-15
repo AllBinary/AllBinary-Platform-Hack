@@ -97,16 +97,16 @@ class BasicItemValidation extends \org\allbinary\logic\control\validate\Validati
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN70088) {
-            $jcN70088 = \JR::caught($jxN70088);
-            if (($jcN70088 is \java\lang\Exception)) {
-                $e = $jcN70088;
+        } catch (\Throwable $jxN71253) {
+            $jcN71253 = \JR::caught($jxN71253);
+            if (($jcN71253 is \java\lang\Exception)) {
+                $e = $jcN71253;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70088;
+                throw $jxN71253;
             }
         }
     }
@@ -181,16 +181,16 @@ class BasicItemValidation extends \org\allbinary\logic\control\validate\Validati
                 $stringBuffer->append_1((('Special item value is invalid. Must be number < ' . (\org\allbinary\logic\communication\sql\AbSqlData::$MAXNUM)) . ' and > 0 digits.<br />'));
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73476) {
-            $jcN73476 = \JR::caught($jxN73476);
-            if (($jcN73476 is \java\lang\Exception)) {
-                $e = $jcN73476;
+        } catch (\Throwable $jxN74641) {
+            $jcN74641 = \JR::caught($jxN74641);
+            if (($jcN74641 is \java\lang\Exception)) {
+                $e = $jcN74641;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN73476;
+                throw $jxN74641;
             }
         }
     }

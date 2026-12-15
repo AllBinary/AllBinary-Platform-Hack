@@ -120,15 +120,15 @@ class ImageModifierUtil extends \java\lang\Object_ {
                 $newImageArray->a[$index] = $image;
             }
             return $newImageArray;
-        } catch (\Throwable $jxN75009) {
-            $jcN75009 = \JR::caught($jxN75009);
-            if (($jcN75009 is \java\lang\Exception)) {
-                $e = $jcN75009;
+        } catch (\Throwable $jxN75072) {
+            $jcN75072 = \JR::caught($jxN75072);
+            if (($jcN75072 is \java\lang\Exception)) {
+                $e = $jcN75072;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, 'getImageArray', $e);
             return $originalImageArray;
             } else {
-                throw $jxN75009;
+                throw $jxN75072;
             }
         }
     }

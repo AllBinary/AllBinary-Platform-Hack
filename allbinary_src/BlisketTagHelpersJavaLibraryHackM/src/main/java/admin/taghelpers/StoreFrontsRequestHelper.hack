@@ -47,17 +47,17 @@ class StoreFrontsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN73958) {
-            $jcN73958 = \JR::caught($jxN73958);
-            if (($jcN73958 is \java\lang\Exception)) {
-                $e = $jcN73958;
+        } catch (\Throwable $jxN74026) {
+            $jcN74026 = \JR::caught($jxN74026);
+            if (($jcN74026 is \java\lang\Exception)) {
+                $e = $jcN74026;
             $error = 'Failed to update storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN73958;
+                throw $jxN74026;
             }
         }
     }
@@ -101,17 +101,17 @@ class StoreFrontsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'install()');
             }
             return $success;
-        } catch (\Throwable $jxN75612) {
-            $jcN75612 = \JR::caught($jxN75612);
-            if (($jcN75612 is \java\lang\Exception)) {
-                $e = $jcN75612;
+        } catch (\Throwable $jxN75680) {
+            $jcN75680 = \JR::caught($jxN75680);
+            if (($jcN75680 is \java\lang\Exception)) {
+                $e = $jcN75680;
             $error = 'Failed to Install storefront';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'install()', $e);
             }
             return $error;
             } else {
-                throw $jxN75612;
+                throw $jxN75680;
             }
         }
     }
@@ -124,17 +124,17 @@ class StoreFrontsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN76285) {
-            $jcN76285 = \JR::caught($jxN76285);
-            if (($jcN76285 is \java\lang\Exception)) {
-                $e = $jcN76285;
+        } catch (\Throwable $jxN76353) {
+            $jcN76353 = \JR::caught($jxN76353);
+            if (($jcN76353 is \java\lang\Exception)) {
+                $e = $jcN76353;
             $error = 'Failed to add storefront';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert()', $e);
             }
             return $error;
             } else {
-                throw $jxN76285;
+                throw $jxN76353;
             }
         }
     }
@@ -146,17 +146,17 @@ class StoreFrontsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN76766) {
-            $jcN76766 = \JR::caught($jxN76766);
-            if (($jcN76766 is \java\lang\Exception)) {
-                $e = $jcN76766;
+        } catch (\Throwable $jxN76834) {
+            $jcN76834 = \JR::caught($jxN76834);
+            if (($jcN76834 is \java\lang\Exception)) {
+                $e = $jcN76834;
             $error = 'Failed to delete storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN76766;
+                throw $jxN76834;
             }
         }
     }

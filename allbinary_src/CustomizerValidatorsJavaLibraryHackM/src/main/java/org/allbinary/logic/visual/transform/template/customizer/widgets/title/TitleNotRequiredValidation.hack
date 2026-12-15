@@ -49,16 +49,16 @@ class TitleNotRequiredValidation extends \org\allbinary\logic\visual\transform\t
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN69627) {
-            $jcN69627 = \JR::caught($jxN69627);
-            if (($jcN69627 is \java\lang\Exception)) {
-                $e = $jcN69627;
+        } catch (\Throwable $jxN70790) {
+            $jcN70790 = \JR::caught($jxN70790);
+            if (($jcN70790 is \java\lang\Exception)) {
+                $e = $jcN70790;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69627;
+                throw $jxN70790;
             }
         }
     }
@@ -67,16 +67,16 @@ class TitleNotRequiredValidation extends \org\allbinary\logic\visual\transform\t
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Title is not valid.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70425) {
-            $jcN70425 = \JR::caught($jxN70425);
-            if (($jcN70425 is \java\lang\Exception)) {
-                $e = $jcN70425;
+        } catch (\Throwable $jxN71588) {
+            $jcN71588 = \JR::caught($jxN71588);
+            if (($jcN71588 is \java\lang\Exception)) {
+                $e = $jcN71588;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70425;
+                throw $jxN71588;
             }
         }
     }
@@ -87,10 +87,10 @@ class TitleNotRequiredValidation extends \org\allbinary\logic\visual\transform\t
         return null;
     }
     public function jinit_TitleNotRequiredValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_TitleNotRequiredValidation_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_TitleNotRequiredValidation_1_HashMap($a1);
         }
         return $this->jinit_TitleNotRequiredValidation_1_Node($a1);

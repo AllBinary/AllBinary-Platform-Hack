@@ -23,14 +23,14 @@ class NullGameCanvas extends \org\allbinary\game\displayable\canvas\AllBinaryGam
     public static function createNull_0(): dynamic {
         try {
             return (new \org\allbinary\game\displayable\canvas\NullGameCanvas())->jinit_NullGameCanvas_1(\org\allbinary\game\layer\AllBinaryGameLayerManager::getNullInstance_0());
-        } catch (\Throwable $jxN83308) {
-            $jcN83308 = \JR::caught($jxN83308);
-            if (($jcN83308 is \java\lang\Exception)) {
-                $e = $jcN83308;
+        } catch (\Throwable $jxN83554) {
+            $jcN83554 = \JR::caught($jxN83554);
+            if (($jcN83554 is \java\lang\Exception)) {
+                $e = $jcN83554;
             \org\allbinary\logic\communication\log\LogUtil::getInstance_0()->put_4(\org\allbinary\string\CommonStrings::getInstance_0()->EXCEPTION, 'NullGameCanvas', \org\allbinary\string\CommonStrings::getInstance_0()->GET_INSTANCE, $e);
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN83308;
+                throw $jxN83554;
             }
         }
     }
@@ -79,13 +79,13 @@ class NullGameCanvas extends \org\allbinary\game\displayable\canvas\AllBinaryGam
         try {
             $this->logUtil->putF_3($this->commonStrings->START_RUNNABLE, $this, $this->commonStrings->RUN);
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN84730) {
-            $jcN84730 = \JR::caught($jxN84730);
-            if (($jcN84730 is \java\lang\Exception)) {
-                $e = $jcN84730;
+        } catch (\Throwable $jxN84976) {
+            $jcN84976 = \JR::caught($jxN84976);
+            if (($jcN84976 is \java\lang\Exception)) {
+                $e = $jcN84976;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN84730;
+                throw $jxN84976;
             }
         }
     }
@@ -96,7 +96,7 @@ class NullGameCanvas extends \org\allbinary\game\displayable\canvas\AllBinaryGam
         (new \ReflectionMethod(parent::class, 'draw_1_GL'))->invoke($this, $a1);
     }
     public function draw_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'Graphics')) {
+        if ((\JR::isA($a1, 'Graphics') || $a1 === null)) {
             $this->draw_1_Graphics($a1); return;
         }
         $this->draw_1_GL($a1); return;

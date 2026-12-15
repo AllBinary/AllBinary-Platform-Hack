@@ -79,10 +79,10 @@ class InterfaceUtil extends \java\lang\Object_ {
         return $stringBuffer->toString_0();
     }
     public static function isImplemented_2(dynamic $a1, dynamic $a2): bool {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return self::isImplemented_2_String_Any($a1, $a2);
         }
-        if (\JR::isA($a1, 'Class')) {
+        if ((\JR::isA($a1, 'Class') || $a1 === null)) {
             return self::isImplemented_2_Class_Any($a1, $a2);
         }
         return self::isImplemented_2_String_Any($a1, $a2);

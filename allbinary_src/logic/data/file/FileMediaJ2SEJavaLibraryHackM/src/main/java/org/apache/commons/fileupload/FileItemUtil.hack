@@ -63,10 +63,10 @@ class FileItemUtil extends \java\lang\Object_ {
         $fileItem->write_1(\org\allbinary\logic\io\file\AbFileNativeUtil::get_1($file));
     }
     public function getString_1(dynamic $a1): dynamic {
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             return $this->getString_1_byteA($a1);
         }
-        if (\JR::isA($a1, 'FileItemStream')) {
+        if ((\JR::isA($a1, 'FileItemStream') || $a1 === null)) {
             return $this->getString_1_FileItemStream($a1);
         }
         return $this->getString_1_byteA($a1);

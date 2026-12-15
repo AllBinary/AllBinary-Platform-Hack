@@ -39,14 +39,14 @@ class PickupBehavior extends \java\lang\Object_ implements \org\allbinary\game\l
             if ($healthInterfaceCompositeInterface->getHealthInterface_0()->isAlive_0()) {
                 $pickupProcessorInterface->process_1($this->ownerLayerInterface);
             }
-        } catch (\Throwable $jxN72897) {
-            $jcN72897 = \JR::caught($jxN72897);
-            if (($jcN72897 is \java\lang\Exception)) {
-                $e = $jcN72897;
+        } catch (\Throwable $jxN72995) {
+            $jcN72995 = \JR::caught($jxN72995);
+            if (($jcN72995 is \java\lang\Exception)) {
+                $e = $jcN72995;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'doPickup', $e);
             } else {
-                throw $jxN72897;
+                throw $jxN72995;
             }
         }
     }
@@ -66,14 +66,14 @@ class PickupBehavior extends \java\lang\Object_ implements \org\allbinary\game\l
                 $this->doPickup_1($pickupProcessorInterface);
             }
             $pickupLayerInterface->setPickedUp_0();
-        } catch (\Throwable $jxN73248) {
-            $jcN73248 = \JR::caught($jxN73248);
-            if (($jcN73248 is \java\lang\Exception)) {
-                $e = $jcN73248;
+        } catch (\Throwable $jxN73346) {
+            $jcN73346 = \JR::caught($jxN73346);
+            if (($jcN73346 is \java\lang\Exception)) {
+                $e = $jcN73346;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, 'doPickup', $e);
             } else {
-                throw $jxN73248;
+                throw $jxN73346;
             }
         }
     }

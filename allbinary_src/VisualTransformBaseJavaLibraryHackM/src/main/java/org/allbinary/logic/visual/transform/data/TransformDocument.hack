@@ -31,16 +31,16 @@ class TransformDocument extends \java\lang\Object_ implements \org\allbinary\log
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->putF_3($this->log_0(), $this, $this->commonStrings->CONSTRUCTOR);
             }
-        } catch (\Throwable $jxN69246) {
-            $jcN69246 = \JR::caught($jxN69246);
-            if (($jcN69246 is \java\lang\Exception)) {
-                $e = $jcN69246;
+        } catch (\Throwable $jxN70404) {
+            $jcN70404 = \JR::caught($jxN70404);
+            if (($jcN70404 is \java\lang\Exception)) {
+                $e = $jcN70404;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69246;
+                throw $jxN70404;
             }
         }
         return $this;

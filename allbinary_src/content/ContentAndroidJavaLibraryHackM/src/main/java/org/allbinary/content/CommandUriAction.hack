@@ -36,14 +36,14 @@ class CommandUriAction extends \java\lang\Object_ {
         try {
             $intent = $this->getIntent_1($command);
             \org\allbinary\data\resource\ResourceUtil::getInstance_0()->getContext_0()->startActivity_1($intent);
-        } catch (\Throwable $jxN71577) {
-            $jcN71577 = \JR::caught($jxN71577);
-            if (($jcN71577 is \java\lang\Exception)) {
-                $e = $jcN71577;
+        } catch (\Throwable $jxN71870) {
+            $jcN71870 = \JR::caught($jxN71870);
+            if (($jcN71870 is \java\lang\Exception)) {
+                $e = $jcN71870;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->PROCESS, $e);
             } else {
-                throw $jxN71577;
+                throw $jxN71870;
             }
         }
     }

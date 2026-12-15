@@ -62,16 +62,16 @@ class AbSqlColumn extends \org\allbinary\logic\communication\sql\AbSqlTable {
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->METHOD_GET_LARGETS_INTEGER_IN_COLUMN);
             }
             return $largestAsString;
-        } catch (\Throwable $jxN71785) {
-            $jcN71785 = \JR::caught($jxN71785);
-            if (($jcN71785 is \java\lang\Exception)) {
-                $e = $jcN71785;
+        } catch (\Throwable $jxN71833) {
+            $jcN71833 = \JR::caught($jxN71833);
+            if (($jcN71833 is \java\lang\Exception)) {
+                $e = $jcN71833;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4((\JR::str($this->FAILED_SQL_STATEMENT) . \JR::s($sqlStatement)), $this, $this->METHOD_GET_LARGETS_INTEGER_IN_COLUMN, $e);
             }
             return $this->INVALID_RESULT;
             } else {
-                throw $jxN71785;
+                throw $jxN71833;
             }
         }
     }
@@ -98,16 +98,16 @@ class AbSqlColumn extends \org\allbinary\logic\communication\sql\AbSqlTable {
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->METHOD_GET_COLUMN);
             }
             return $column;
-        } catch (\Throwable $jxN72953) {
-            $jcN72953 = \JR::caught($jxN72953);
-            if (($jcN72953 is \java\lang\Exception)) {
-                $e = $jcN72953;
+        } catch (\Throwable $jxN73001) {
+            $jcN73001 = \JR::caught($jxN73001);
+            if (($jcN73001 is \java\lang\Exception)) {
+                $e = $jcN73001;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4((\JR::str($this->FAILED_SQL_STATEMENT) . \JR::s($sqlStatement)), $this, $this->METHOD_GET_COLUMN, $e);
             }
             return $column;
             } else {
-                throw $jxN72953;
+                throw $jxN73001;
             }
         }
     }
@@ -141,16 +141,16 @@ class AbSqlColumn extends \org\allbinary\logic\communication\sql\AbSqlTable {
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->METHOD_GET_COLUMN_WHERE);
             }
             return $column;
-        } catch (\Throwable $jxN74222) {
-            $jcN74222 = \JR::caught($jxN74222);
-            if (($jcN74222 is \java\lang\Exception)) {
-                $e = $jcN74222;
+        } catch (\Throwable $jxN74270) {
+            $jcN74270 = \JR::caught($jxN74270);
+            if (($jcN74270 is \java\lang\Exception)) {
+                $e = $jcN74270;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4((\JR::str($this->FAILED_SQL_STATEMENT) . \JR::s($sqlStatement)), $this, $this->METHOD_GET_COLUMN_WHERE, $e);
             }
             return $column;
             } else {
-                throw $jxN74222;
+                throw $jxN74270;
             }
         }
     }

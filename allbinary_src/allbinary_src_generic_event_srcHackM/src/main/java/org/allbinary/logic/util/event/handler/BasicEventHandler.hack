@@ -36,14 +36,14 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
                 $eventListenerInterface = $this->eventListenerInterfaceList->objectArray->a[$index];
                 $stringBuffer->append_1($LISTENER);
                 $stringBuffer->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($eventListenerInterface));
-            } catch (\Throwable $jxN68509) {
-                $jcN68509 = \JR::caught($jxN68509);
-                if (($jcN68509 is \java\lang\Exception)) {
-                    $e = $jcN68509;
+            } catch (\Throwable $jxN68532) {
+                $jcN68532 = \JR::caught($jxN68532);
+                if (($jcN68532 is \java\lang\Exception)) {
+                    $e = $jcN68532;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN68509;
+                    throw $jxN68532;
                 }
             }
             $index = \JR::i32($index + 1);
@@ -76,14 +76,14 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
             try {
                 $eventListenerInterface = $this->eventListenerInterfaceList->objectArray->a[$index];
                 $this->process_2($eventObject, $eventListenerInterface);
-            } catch (\Throwable $jxN69494) {
-                $jcN69494 = \JR::caught($jxN69494);
-                if (($jcN69494 is \java\lang\Exception)) {
-                    $e = $jcN69494;
+            } catch (\Throwable $jxN69517) {
+                $jcN69517 = \JR::caught($jxN69517);
+                if (($jcN69517 is \java\lang\Exception)) {
+                    $e = $jcN69517;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69494;
+                    throw $jxN69517;
                 }
             }
             $index = \JR::i32($index + 1);

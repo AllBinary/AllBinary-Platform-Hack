@@ -28,7 +28,7 @@ class TimeCreated extends \org\allbinary\business\time\Time {
         if (\JR::isInt($a1)) {
             return $this->jinit_TimeCreated_1_long(\JR::asInt($a1));
         }
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_TimeCreated_1_String(\JR::dyn($a1));
         }
         return $this->jinit_TimeCreated_1_long(\JR::asInt($a1));

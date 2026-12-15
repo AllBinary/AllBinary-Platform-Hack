@@ -85,16 +85,16 @@ class PageValidationView extends \views\business\context\modules\storefront\cust
                 }
             }
             return $isValid;
-        } catch (\Throwable $jxN75278) {
-            $jcN75278 = \JR::caught($jxN75278);
-            if (($jcN75278 is \java\lang\Exception)) {
-                $e = $jcN75278;
+        } catch (\Throwable $jxN76677) {
+            $jcN76677 = \JR::caught($jxN76677);
+            if (($jcN76677 is \java\lang\Exception)) {
+                $e = $jcN76677;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN75278;
+                throw $jxN76677;
             }
         }
     }
@@ -126,16 +126,16 @@ class PageValidationView extends \views\business\context\modules\storefront\cust
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN77852) {
-            $jcN77852 = \JR::caught($jxN77852);
-            if (($jcN77852 is \java\lang\Exception)) {
-                $e = $jcN77852;
+        } catch (\Throwable $jxN79251) {
+            $jcN79251 = \JR::caught($jxN79251);
+            if (($jcN79251 is \java\lang\Exception)) {
+                $e = $jcN79251;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'An auto generated page name was invalid.';
             } else {
-                throw $jxN77852;
+                throw $jxN79251;
             }
         }
     }

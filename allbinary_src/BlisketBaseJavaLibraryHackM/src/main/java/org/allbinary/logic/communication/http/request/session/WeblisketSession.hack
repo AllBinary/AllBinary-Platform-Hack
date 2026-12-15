@@ -126,10 +126,10 @@ class WeblisketSession extends \java\lang\Object_ implements \org\allbinary\logi
         }
     }
     public function jinit_WeblisketSession_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'PageContext')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'PageContext') || $a2 === null)) {
             return $this->jinit_WeblisketSession_2_HashMap_PageContext($a1, $a2);
         }
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'HttpServletRequest') || $a2 === null)) {
             return $this->jinit_WeblisketSession_2_HashMap_HttpServletRequest($a1, $a2);
         }
         return $this->jinit_WeblisketSession_2_HashMap_PageContext($a1, $a2);

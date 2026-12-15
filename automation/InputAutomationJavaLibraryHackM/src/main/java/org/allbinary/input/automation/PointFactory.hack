@@ -24,7 +24,7 @@ class PointFactory extends \java\lang\Object_ {
     public static function getInstance_2(int $x, int $y): dynamic {
         $point = self::$pointArray->a[$x]->a[$y];
         if (($point === null)) {
-            self::$pointArray->a[$x]->a[$y] = (new \org\allbinary\input\automation\Point())->jinit_Point_2($x, $y);
+            self::$pointArray->a[$x]->a[$y] = (new \java\awt\Point())->jinit_Point_2($x, $y);
             $point = self::$pointArray->a[$x]->a[$y];
         }
         return $point;

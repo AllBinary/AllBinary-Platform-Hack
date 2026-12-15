@@ -24,16 +24,16 @@ class QuoteHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\QuoteHelper())->jinit_QuoteHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69311) {
-            $jcN69311 = \JR::caught($jxN69311);
-            if (($jcN69311 is \java\lang\Exception)) {
-                $e = $jcN69311;
+        } catch (\Throwable $jxN69341) {
+            $jcN69341 = \JR::caught($jxN69341);
+            if (($jcN69341 is \java\lang\Exception)) {
+                $e = $jcN69341;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69311;
+                throw $jxN69341;
             }
         }
     }

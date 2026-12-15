@@ -116,17 +116,17 @@ class User extends \java\lang\Object_ implements \org\allbinary\business\user\Us
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN79452) {
-            $jcN79452 = \JR::caught($jxN79452);
-            if (($jcN79452 is \java\lang\Exception)) {
-                $e = $jcN79452;
+        } catch (\Throwable $jxN79651) {
+            $jcN79651 = \JR::caught($jxN79651);
+            if (($jcN79651 is \java\lang\Exception)) {
+                $e = $jcN79651;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VALIDATIONERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4('Failed to validate form', $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN79452;
+                throw $jxN79651;
             }
         }
     }
@@ -146,16 +146,16 @@ class User extends \java\lang\Object_ implements \org\allbinary\business\user\Us
                 $stringBuffer->append_1('Please enter a valid email address.<br />');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN80332) {
-            $jcN80332 = \JR::caught($jxN80332);
-            if (($jcN80332 is \java\lang\Exception)) {
-                $e = $jcN80332;
+        } catch (\Throwable $jxN80531) {
+            $jcN80531 = \JR::caught($jxN80531);
+            if (($jcN80531 is \java\lang\Exception)) {
+                $e = $jcN80531;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN80332;
+                throw $jxN80531;
             }
         }
     }
@@ -384,10 +384,10 @@ class User extends \java\lang\Object_ implements \org\allbinary\business\user\Us
         $this->userConfigurationInterface = $userConfigurationInterface;
     }
     public function jinit_User_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_User_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_User_1_HashMap($a1);
         }
         return $this->jinit_User_1_HttpServletRequest($a1);

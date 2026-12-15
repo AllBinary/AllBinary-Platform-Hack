@@ -63,10 +63,10 @@ class OrderHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, 'setPaymentGateway()');
             }
             return $paymentGatewayBoolean;
-        } catch (\Throwable $jxN75913) {
-            $jcN75913 = \JR::caught($jxN75913);
-            if (($jcN75913 is \java\lang\Exception)) {
-                $e = $jcN75913;
+        } catch (\Throwable $jxN76096) {
+            $jcN76096 = \JR::caught($jxN76096);
+            if (($jcN76096 is \java\lang\Exception)) {
+                $e = $jcN76096;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Failed to set PaymentGateway for Order: ');
@@ -77,20 +77,20 @@ class OrderHelper extends \admin\taghelpers\TagHelper {
                         $stringBuffer->append_1(' to: ');
                         $stringBuffer->append_1($orderInterface->getPaymentMethod_0());
                     }
-                } catch (\Throwable $jxN77127) {
-                    $jcN77127 = \JR::caught($jxN77127);
-                    if (($jcN77127 is \java\lang\Exception)) {
-                        $ex = $jcN77127;
+                } catch (\Throwable $jxN77310) {
+                    $jcN77310 = \JR::caught($jxN77310);
+                    if (($jcN77310 is \java\lang\Exception)) {
+                        $ex = $jcN77310;
                     $stringBuffer->append_1(' Exception Getting');
                     } else {
-                        throw $jxN77127;
+                        throw $jxN77310;
                     }
                 }
                 $this->logUtil->put_4($stringBuffer->toString_0(), $this, 'setPaymentGateway()', $e);
             }
             return false;
             } else {
-                throw $jxN75913;
+                throw $jxN76096;
             }
         }
     }
@@ -103,21 +103,21 @@ class OrderHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3(('Successfully Processed Order: ' . \JR::s($result)), $this, 'processOrder()');
             }
             return $result;
-        } catch (\Throwable $jxN77507) {
-            $jcN77507 = \JR::caught($jxN77507);
-            if (($jcN77507 is \java\lang\Exception)) {
-                $e = $jcN77507;
+        } catch (\Throwable $jxN77690) {
+            $jcN77690 = \JR::caught($jxN77690);
+            if (($jcN77690 is \java\lang\Exception)) {
+                $e = $jcN77690;
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Failed to Process Order: ');
             try {
                 $stringBuffer->append_1($this->weblisketSession->getOrder_0()->getId_0());
-            } catch (\Throwable $jxN77909) {
-                $jcN77909 = \JR::caught($jxN77909);
-                if (($jcN77909 is \java\lang\Exception)) {
-                    $ex = $jcN77909;
+            } catch (\Throwable $jxN78092) {
+                $jcN78092 = \JR::caught($jxN78092);
+                if (($jcN78092 is \java\lang\Exception)) {
+                    $ex = $jcN78092;
                 $stringBuffer->append_1(' Exception Getting Id');
                 } else {
-                    throw $jxN77909;
+                    throw $jxN78092;
                 }
             }
             $error = $stringBuffer->toString_0();
@@ -126,7 +126,7 @@ class OrderHelper extends \admin\taghelpers\TagHelper {
             }
             return $error;
             } else {
-                throw $jxN77507;
+                throw $jxN77690;
             }
         }
     }

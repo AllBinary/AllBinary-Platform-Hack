@@ -23,17 +23,17 @@ class ProductListingFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \views\admin\inventory\listings\ProductListing())->jinit_ProductListing_1($searchRequest);
-        } catch (\Throwable $jxN70454) {
-            $jcN70454 = \JR::caught($jxN70454);
-            if (($jcN70454 is \java\lang\Exception)) {
-                $e = $jcN70454;
+        } catch (\Throwable $jxN70598) {
+            $jcN70598 = \JR::caught($jxN70598);
+            if (($jcN70598 is \java\lang\Exception)) {
+                $e = $jcN70598;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, 'ProductListingFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN70454;
+                throw $jxN70598;
             }
         }
     }

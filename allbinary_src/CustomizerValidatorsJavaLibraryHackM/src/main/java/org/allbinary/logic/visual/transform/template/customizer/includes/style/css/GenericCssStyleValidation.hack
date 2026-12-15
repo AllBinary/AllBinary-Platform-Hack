@@ -45,16 +45,16 @@ class GenericCssStyleValidation extends \org\allbinary\logic\control\validate\Va
                 $this->logUtil->putF_3(('End: ' . \JR::str($isValid)), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN69845) {
-            $jcN69845 = \JR::caught($jxN69845);
-            if (($jcN69845 is \java\lang\Exception)) {
-                $e = $jcN69845;
+        } catch (\Throwable $jxN71008) {
+            $jcN71008 = \JR::caught($jxN71008);
+            if (($jcN71008 is \java\lang\Exception)) {
+                $e = $jcN71008;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69845;
+                throw $jxN71008;
             }
         }
     }
@@ -62,16 +62,16 @@ class GenericCssStyleValidation extends \org\allbinary\logic\control\validate\Va
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70375) {
-            $jcN70375 = \JR::caught($jxN70375);
-            if (($jcN70375 is \java\lang\Exception)) {
-                $e = $jcN70375;
+        } catch (\Throwable $jxN71538) {
+            $jcN71538 = \JR::caught($jxN71538);
+            if (($jcN71538 is \java\lang\Exception)) {
+                $e = $jcN71538;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70375;
+                throw $jxN71538;
             }
         }
     }
@@ -86,10 +86,10 @@ class GenericCssStyleValidation extends \org\allbinary\logic\control\validate\Va
         return $node;
     }
     public function jinit_GenericCssStyleValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_GenericCssStyleValidation_1_Document($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_GenericCssStyleValidation_1_HashMap($a1);
         }
         return $this->jinit_GenericCssStyleValidation_1_Document($a1);

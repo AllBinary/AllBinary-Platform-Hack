@@ -24,16 +24,16 @@ class TransformInfoRequestHelperFactory extends \admin\taghelpers\TagHelperFacto
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \taghelpers\transform\info\TransformInfoRequestHelper())->jinit_TransformInfoRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68758) {
-            $jcN68758 = \JR::caught($jxN68758);
-            if (($jcN68758 is \java\lang\Exception)) {
-                $e = $jcN68758;
+        } catch (\Throwable $jxN68787) {
+            $jcN68787 = \JR::caught($jxN68787);
+            if (($jcN68787 is \java\lang\Exception)) {
+                $e = $jcN68787;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68758;
+                throw $jxN68787;
             }
         }
     }

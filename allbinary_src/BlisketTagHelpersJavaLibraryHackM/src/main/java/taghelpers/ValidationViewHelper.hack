@@ -32,64 +32,64 @@ class ValidationViewHelper extends \taghelpers\ViewHelper implements \org\allbin
                 $this->logUtil->putF_3('Started', $this, $this->commonStrings->IS_VALID);
             }
             return $this->viewInterface->isValid_0();
-        } catch (\Throwable $jxN69630) {
-            $jcN69630 = \JR::caught($jxN69630);
-            if (($jcN69630 is \java\lang\Exception)) {
-                $e = $jcN69630;
+        } catch (\Throwable $jxN70794) {
+            $jcN70794 = \JR::caught($jxN70794);
+            if (($jcN70794 is \java\lang\Exception)) {
+                $e = $jcN70794;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69630;
+                throw $jxN70794;
             }
         }
     }
     public function validationInfo_0(): dynamic {
         try {
             return $this->viewInterface->validationInfo_0();
-        } catch (\Throwable $jxN70001) {
-            $jcN70001 = \JR::caught($jxN70001);
-            if (($jcN70001 is \java\lang\Exception)) {
-                $e = $jcN70001;
+        } catch (\Throwable $jxN71165) {
+            $jcN71165 = \JR::caught($jxN71165);
+            if (($jcN71165 is \java\lang\Exception)) {
+                $e = $jcN71165;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'validationInfo()', $e);
             }
             return 'Unknown Validation Error';
             } else {
-                throw $jxN70001;
+                throw $jxN71165;
             }
         }
     }
     public function toValidationInfoDoc_0(): dynamic {
         try {
             return $this->viewInterface->toValidationInfoDoc_0();
-        } catch (\Throwable $jxN70231) {
-            $jcN70231 = \JR::caught($jxN70231);
-            if (($jcN70231 is \java\lang\Exception)) {
-                $e = $jcN70231;
+        } catch (\Throwable $jxN71395) {
+            $jcN71395 = \JR::caught($jxN71395);
+            if (($jcN71395 is \java\lang\Exception)) {
+                $e = $jcN71395;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toValidationInfoDoc()', $e);
             }
             return null;
             } else {
-                throw $jxN70231;
+                throw $jxN71395;
             }
         }
     }
     public function toValidationInfoNode_1(dynamic $document): dynamic {
         try {
             return $this->viewInterface->toValidationInfoNode_1($document);
-        } catch (\Throwable $jxN70460) {
-            $jcN70460 = \JR::caught($jxN70460);
-            if (($jcN70460 is \java\lang\Exception)) {
-                $e = $jcN70460;
+        } catch (\Throwable $jxN71624) {
+            $jcN71624 = \JR::caught($jxN71624);
+            if (($jcN71624 is \java\lang\Exception)) {
+                $e = $jcN71624;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toValidationInfoNode()', $e);
             }
             return null;
             } else {
-                throw $jxN70460;
+                throw $jxN71624;
             }
         }
     }

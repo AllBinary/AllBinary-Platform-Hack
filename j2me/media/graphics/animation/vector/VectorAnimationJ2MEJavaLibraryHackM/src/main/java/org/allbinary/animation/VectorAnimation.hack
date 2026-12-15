@@ -108,13 +108,13 @@ class VectorAnimation extends \org\allbinary\animation\IndexedAnimation implemen
                     $index = \JR::i32($index - 1);
                 }
             }
-        } catch (\Throwable $jxN71084) {
-            $jcN71084 = \JR::caught($jxN71084);
-            if (($jcN71084 is \java\lang\Exception)) {
-                $e = $jcN71084;
+        } catch (\Throwable $jxN71118) {
+            $jcN71118 = \JR::caught($jxN71118);
+            if (($jcN71118 is \java\lang\Exception)) {
+                $e = $jcN71118;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'paintVectors', $e);
             } else {
-                throw $jxN71084;
+                throw $jxN71118;
             }
         }
     }

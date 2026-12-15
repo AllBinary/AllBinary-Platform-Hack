@@ -28,16 +28,16 @@ class AdvertisementAreaView extends \views\business\context\modules\storefront\H
             $advertisementAreasEntityInterface = \org\allbinary\data\tables\advertisement\areas\AdvertisementAreasEntityFactory::getInstance_0();
             $advertisementAreaInterface = $advertisementAreasEntityInterface->get_2($this->getTransformInfoInterface_0()->getStoreName_0(), $this->advertisementAreaName);
             return null;
-        } catch (\Throwable $jxN70473) {
-            $jcN70473 = \JR::caught($jxN70473);
-            if (($jcN70473 is \java\lang\Exception)) {
-                $e = $jcN70473;
+        } catch (\Throwable $jxN71648) {
+            $jcN71648 = \JR::caught($jxN71648);
+            if (($jcN71648 is \java\lang\Exception)) {
+                $e = $jcN71648;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70473;
+                throw $jxN71648;
             }
         }
     }
@@ -48,16 +48,16 @@ class AdvertisementAreaView extends \views\business\context\modules\storefront\H
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN70904) {
-            $jcN70904 = \JR::caught($jxN70904);
-            if (($jcN70904 is \java\lang\Exception)) {
-                $e = $jcN70904;
+        } catch (\Throwable $jxN72079) {
+            $jcN72079 = \JR::caught($jxN72079);
+            if (($jcN72079 is \java\lang\Exception)) {
+                $e = $jcN72079;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70904;
+                throw $jxN72079;
             }
         }
     }

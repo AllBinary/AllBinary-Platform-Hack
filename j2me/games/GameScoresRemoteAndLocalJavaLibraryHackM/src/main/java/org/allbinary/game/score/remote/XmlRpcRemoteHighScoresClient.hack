@@ -46,26 +46,26 @@ class XmlRpcRemoteHighScoresClient extends \org\allbinary\logic\communication\xm
             $this->logUtil->putF_3((\JR::str($this->RESULT) . \JR::s(\JV::toString_0($result))), $this, $this->commonStrings->GET);
             \org\allbinary\logic\communication\xmlrpc\XmlRpcAbeClient::$isOnline = true;
             return $result;
-        } catch (\Throwable $jxN70509) {
-            $jcN70509 = \JR::caught($jxN70509);
-            if (($jcN70509 is \java\io\IOException)) {
-                $e = $jcN70509;
+        } catch (\Throwable $jxN70646) {
+            $jcN70646 = \JR::caught($jxN70646);
+            if (($jcN70646 is \java\io\IOException)) {
+                $e = $jcN70646;
             $this->logUtil->put_4((\JR::str($this->TRYING_OTHER_SERVERS) . \JR::s(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))), $this, $this->commonStrings->GET, $e);
             if ((!\JS::startsWith_1($e->getMessage_0(), $this->HOST_NOT_RESOLVED))) {
                 return $this->tryAnother_1($anyType);
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($this->HOST_NOT_RESOLVED_MSG));
             }
-            } else if (($jcN70509 is \org\apache\xmlrpc\XmlRpcException)) {
-                $e = $jcN70509;
+            } else if (($jcN70646 is \org\apache\xmlrpc\XmlRpcException)) {
+                $e = $jcN70646;
             $this->logUtil->put_4($this->SERVER_REPORTED_ERROR, $this, $this->commonStrings->GET, $e);
             return $this->tryAnother_1($anyType);
-            } else if (($jcN70509 is \java\lang\Exception)) {
-                $e = $jcN70509;
+            } else if (($jcN70646 is \java\lang\Exception)) {
+                $e = $jcN70646;
             $this->logUtil->put_4($this->UNKNOWN_ERROR, $this, $this->commonStrings->GET, $e);
             return $this->tryAnother_1($anyType);
             } else {
-                throw $jxN70509;
+                throw $jxN70646;
             }
         }
     }

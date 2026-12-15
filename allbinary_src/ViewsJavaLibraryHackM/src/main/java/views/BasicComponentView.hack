@@ -65,16 +65,16 @@ class BasicComponentView extends \java\lang\Object_ implements \org\allbinary\lo
             $success = \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($this->getDoc_0());
             $result = (new \org\allbinary\logic\visual\transform\BasicTransformer())->jinit_BasicTransformer_2($this->abeClientInformation, $this->getTransformInfoInterface_0())->translate_1($success);
             return $result;
-        } catch (\Throwable $jxN72047) {
-            $jcN72047 = \JR::caught($jxN72047);
-            if (($jcN72047 is \java\lang\Exception)) {
-                $e = $jcN72047;
+        } catch (\Throwable $jxN73229) {
+            $jcN73229 = \JR::caught($jxN73229);
+            if (($jcN73229 is \java\lang\Exception)) {
+                $e = $jcN73229;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72047;
+                throw $jxN73229;
             }
         }
     }

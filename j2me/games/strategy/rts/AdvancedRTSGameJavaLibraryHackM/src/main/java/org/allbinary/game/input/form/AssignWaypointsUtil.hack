@@ -44,14 +44,14 @@ class AssignWaypointsUtil extends \java\lang\Object_ {
                 $this->WAYPOINT_EVENT->setRtsLayer_1($waypointLayer);
                 $unitWaypointBehavior->onWaypointEvent_1($this->WAYPOINT_EVENT);
             }
-        } catch (\Throwable $jxN79033) {
-            $jcN79033 = \JR::caught($jxN79033);
-            if (($jcN79033 is \java\lang\Exception)) {
-                $e = $jcN79033;
+        } catch (\Throwable $jxN79197) {
+            $jcN79197 = \JR::caught($jxN79197);
+            if (($jcN79197 is \java\lang\Exception)) {
+                $e = $jcN79197;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'set', $e);
             } else {
-                throw $jxN79033;
+                throw $jxN79197;
             }
         }
     }

@@ -42,7 +42,7 @@ class UnitWaypointBehavior2 extends \org\allbinary\game\layer\unit\UnitWaypointB
         $this->nextUnvisitedPathGeographicMapCellPosition = \org\allbinary\media\graphics\geography\map\SimpleGeographicMapCellPositionFactory::$NULL_GEOGRAPHIC_MAP_CELL_POSITION;
         $this->afterNextUnvisitedPathGeographicMapCellPosition = \org\allbinary\media\graphics\geography\map\SimpleGeographicMapCellPositionFactory::$NULL_GEOGRAPHIC_MAP_CELL_POSITION;
         $this->targetWithoutCachedPathLayerInterface = \org\allbinary\game\layer\special\CollidableDestroyableDamageableLayer::getNullInstance_0();
-        $this->buildingSteeringVisitor = (new \org\allbinary\game\layer\unit\UnitWaypointBehavior2_BuildingSteeringVisitor())->jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0();
+        $this->buildingSteeringVisitor = (new \org\allbinary\game\layer\unit\UnitWaypointBehavior2_BuildingSteeringVisitor())->jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0($this);
         return $this;
     }
     public function jinit_UnitWaypointBehavior2_2(dynamic $ownerAdvancedRTSGameLayer, dynamic $fakeWaypoint): this {
@@ -409,6 +409,7 @@ class UnitWaypointBehavior2 extends \org\allbinary\game\layer\unit\UnitWaypointB
 }
 
 class UnitWaypointBehavior2_BuildingSteeringVisitor extends \org\allbinary\game\layer\SteeringVisitor {
+    public dynamic $jouter = null;
     public dynamic $positionList = null;
     public static bool $jci_UnitWaypointBehavior2_BuildingSteeringVisitor = false;
 
@@ -424,7 +425,8 @@ class UnitWaypointBehavior2_BuildingSteeringVisitor extends \org\allbinary\game\
         return $this;
     }
 
-    public function jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0(): this {
+    public function jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0(dynamic $jouter): this {
+        $this->jouter = $jouter;
         $this->jinit_SteeringVisitor_0();
         $this->initFields_UnitWaypointBehavior2_BuildingSteeringVisitor();
         return $this;
@@ -444,15 +446,15 @@ class UnitWaypointBehavior2_BuildingSteeringVisitor extends \org\allbinary\game\
                     return \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->FALSE;
                 }
                 return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
-            } catch (\Throwable $jxN93356) {
-                $jcN93356 = \JR::caught($jxN93356);
-                if (($jcN93356 is \java\lang\Exception)) {
-                    $e = $jcN93356;
+            } catch (\Throwable $jxN93561) {
+                $jcN93561 = \JR::caught($jxN93561);
+                if (($jcN93561 is \java\lang\Exception)) {
+                    $e = $jcN93561;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, 'visit', $e);
                 return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
                 } else {
-                    throw $jxN93356;
+                    throw $jxN93561;
                 }
             }
         }

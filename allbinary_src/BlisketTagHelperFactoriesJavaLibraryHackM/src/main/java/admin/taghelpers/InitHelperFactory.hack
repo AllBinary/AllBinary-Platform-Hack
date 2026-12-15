@@ -24,16 +24,16 @@ class InitHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\InitHelper())->jinit_InitHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68519) {
-            $jcN68519 = \JR::caught($jxN68519);
-            if (($jcN68519 is \java\lang\Exception)) {
-                $e = $jcN68519;
+        } catch (\Throwable $jxN68544) {
+            $jcN68544 = \JR::caught($jxN68544);
+            if (($jcN68544 is \java\lang\Exception)) {
+                $e = $jcN68544;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68519;
+                throw $jxN68544;
             }
         }
     }

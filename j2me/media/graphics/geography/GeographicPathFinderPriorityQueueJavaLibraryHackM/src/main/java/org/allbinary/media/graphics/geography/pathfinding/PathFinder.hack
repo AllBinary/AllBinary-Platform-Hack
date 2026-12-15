@@ -56,15 +56,15 @@ class PathFinder extends \org\allbinary\media\graphics\geography\pathfinding\Geo
     public function searchTotalPath_3(dynamic $startPathFindingNodeList, dynamic $endPathFindingNodeList, int $totalPaths): dynamic {
         try {
             return $this->search_2($startPathFindingNodeList->get_1(0), $endPathFindingNodeList->get_1(0));
-        } catch (\Throwable $jxN72373) {
-            $jcN72373 = \JR::caught($jxN72373);
-            if (($jcN72373 is \java\lang\Exception)) {
-                $e = $jcN72373;
+        } catch (\Throwable $jxN72431) {
+            $jcN72431 = \JR::caught($jxN72431);
+            if (($jcN72431 is \java\lang\Exception)) {
+                $e = $jcN72431;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'search', $e);
             return $this->basicArrayListUtil->getImmutableInstance_0();
             } else {
-                throw $jxN72373;
+                throw $jxN72431;
             }
         }
     }

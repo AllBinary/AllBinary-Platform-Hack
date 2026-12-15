@@ -24,16 +24,16 @@ class ShippingAddressHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\ShippingAddressHelper())->jinit_ShippingAddressHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69212) {
-            $jcN69212 = \JR::caught($jxN69212);
-            if (($jcN69212 is \java\lang\Exception)) {
-                $e = $jcN69212;
+        } catch (\Throwable $jxN69242) {
+            $jcN69242 = \JR::caught($jxN69242);
+            if (($jcN69242 is \java\lang\Exception)) {
+                $e = $jcN69242;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69212;
+                throw $jxN69242;
             }
         }
     }

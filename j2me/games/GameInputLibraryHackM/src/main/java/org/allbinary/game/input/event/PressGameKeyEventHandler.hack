@@ -45,13 +45,13 @@ class PressGameKeyEventHandler extends \org\allbinary\logic\util\event\handler\B
             try {
                 $playerGameInput = $this->list->objectArray->a[$index];
                 $playerGameInput->onPressGameKeyEvent_1($eventObject);
-            } catch (\Throwable $jxN68961) {
-                $jcN68961 = \JR::caught($jxN68961);
-                if (($jcN68961 is \java\lang\Exception)) {
-                    $e = $jcN68961;
+            } catch (\Throwable $jxN68991) {
+                $jcN68991 = \JR::caught($jxN68991);
+                if (($jcN68991 is \java\lang\Exception)) {
+                    $e = $jcN68991;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68961;
+                    throw $jxN68991;
                 }
             }
         }

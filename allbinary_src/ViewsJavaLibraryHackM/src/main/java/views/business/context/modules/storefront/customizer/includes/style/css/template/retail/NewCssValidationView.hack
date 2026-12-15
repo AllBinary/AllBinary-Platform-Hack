@@ -31,16 +31,16 @@ class NewCssValidationView extends \views\business\context\modules\storefront\cu
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this->styleValidationInterface);
             }
             return true;
-        } catch (\Throwable $jxN70679) {
-            $jcN70679 = \JR::caught($jxN70679);
-            if (($jcN70679 is \java\lang\Exception)) {
-                $e = $jcN70679;
+        } catch (\Throwable $jxN71857) {
+            $jcN71857 = \JR::caught($jxN71857);
+            if (($jcN71857 is \java\lang\Exception)) {
+                $e = $jcN71857;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70679;
+                throw $jxN71857;
             }
         }
     }
@@ -49,16 +49,16 @@ class NewCssValidationView extends \views\business\context\modules\storefront\cu
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->styleValidationInterface->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70998) {
-            $jcN70998 = \JR::caught($jxN70998);
-            if (($jcN70998 is \java\lang\Exception)) {
-                $e = $jcN70998;
+        } catch (\Throwable $jxN72176) {
+            $jcN72176 = \JR::caught($jxN72176);
+            if (($jcN72176 is \java\lang\Exception)) {
+                $e = $jcN72176;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70998;
+                throw $jxN72176;
             }
         }
     }

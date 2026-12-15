@@ -29,17 +29,17 @@ class QuoteRequestEntityFactory extends \java\lang\Object_ {
     public function getQuoteRequestEntityInstance_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\user\quoterequest\QuoteRequestEntity())->jinit_QuoteRequestEntity_0();
-        } catch (\Throwable $jxN71302) {
-            $jcN71302 = \JR::caught($jxN71302);
-            if (($jcN71302 is \java\lang\Exception)) {
-                $e = $jcN71302;
+        } catch (\Throwable $jxN71352) {
+            $jcN71352 = \JR::caught($jxN71352);
+            if (($jcN71352 is \java\lang\Exception)) {
+                $e = $jcN71352;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71302;
+                throw $jxN71352;
             }
         }
     }

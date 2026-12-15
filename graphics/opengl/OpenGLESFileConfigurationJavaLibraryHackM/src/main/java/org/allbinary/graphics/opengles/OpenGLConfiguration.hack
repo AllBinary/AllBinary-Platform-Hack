@@ -49,13 +49,13 @@ class OpenGLConfiguration extends \java\lang\Object_ {
             } else {
                 $this->write_0();
             }
-        } catch (\Throwable $jxN72863) {
-            $jcN72863 = \JR::caught($jxN72863);
-            if (($jcN72863 is \java\lang\Exception)) {
-                $e = $jcN72863;
+        } catch (\Throwable $jxN73040) {
+            $jcN73040 = \JR::caught($jxN73040);
+            if (($jcN73040 is \java\lang\Exception)) {
+                $e = $jcN73040;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN72863;
+                throw $jxN73040;
             }
         }
         return $this;
@@ -129,13 +129,13 @@ class OpenGLConfiguration extends \java\lang\Object_ {
             $dataOutputStream->writeUTF_1($this->getImageColor_0()->getName_0());
             $dataOutputStream->writeUTF_1($this->getColor_0()->getName_0());
             $dataOutputStream->flush_0();
-        } catch (\Throwable $jxN75083) {
-            $jcN75083 = \JR::caught($jxN75083);
-            if (($jcN75083 is \java\lang\Exception)) {
-                $e = $jcN75083;
+        } catch (\Throwable $jxN75260) {
+            $jcN75260 = \JR::caught($jxN75260);
+            if (($jcN75260 is \java\lang\Exception)) {
+                $e = $jcN75260;
             throw \JR::t($e);
             } else {
-                throw $jxN75083;
+                throw $jxN75260;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($closeable);

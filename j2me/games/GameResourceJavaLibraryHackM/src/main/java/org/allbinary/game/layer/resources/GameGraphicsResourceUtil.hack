@@ -35,14 +35,14 @@ class GameGraphicsResourceUtil extends \java\lang\Object_ {
         $this->initFields_GameGraphicsResourceUtil();
         try {
             $this->name = $this->getString_0();
-        } catch (\Throwable $jxN69075) {
-            $jcN69075 = \JR::caught($jxN69075);
-            if (($jcN69075 is \java\lang\Exception)) {
-                $e = $jcN69075;
+        } catch (\Throwable $jxN69103) {
+            $jcN69103 = \JR::caught($jxN69103);
+            if (($jcN69103 is \java\lang\Exception)) {
+                $e = $jcN69103;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN69075;
+                throw $jxN69103;
             }
         }
         return $this;

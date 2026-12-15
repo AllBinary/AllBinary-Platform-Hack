@@ -33,16 +33,16 @@ class NumberStringHudFactory extends \java\lang\Object_ {
     public function createHud_0(): dynamic {
         try {
             return (new \org\allbinary\game\ag\layer\hud\basic\NumberStringHud())->jinit_NumberStringHud_6(\org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING, 9, \org\allbinary\game\graphics\hud\BasicHudFactory::getInstance_0()->ABSOLUTE, 1, 0, \org\allbinary\graphics\color\BasicColorFactory::getInstance_0()->NULL_COLOR);
-        } catch (\Throwable $jxN69436) {
-            $jcN69436 = \JR::caught($jxN69436);
-            if (($jcN69436 is \java\lang\Exception)) {
-                $e = $jcN69436;
+        } catch (\Throwable $jxN69468) {
+            $jcN69468 = \JR::caught($jxN69468);
+            if (($jcN69468 is \java\lang\Exception)) {
+                $e = $jcN69468;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN69436;
+                throw $jxN69468;
             }
         }
     }

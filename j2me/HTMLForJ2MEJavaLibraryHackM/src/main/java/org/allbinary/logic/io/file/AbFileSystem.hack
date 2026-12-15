@@ -52,14 +52,14 @@ class AbFileSystem extends \java\lang\Object_ {
                 $inputStream->close_0();
             }
             return true;
-        } catch (\Throwable $jxN69537) {
-            $jcN69537 = \JR::caught($jxN69537);
-            if (($jcN69537 is \java\lang\Exception)) {
-                $e = $jcN69537;
+        } catch (\Throwable $jxN69558) {
+            $jcN69558 = \JR::caught($jxN69558);
+            if (($jcN69558 is \java\lang\Exception)) {
+                $e = $jcN69558;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CLOSE, $e);
             return false;
             } else {
-                throw $jxN69537;
+                throw $jxN69558;
             }
         }
     }

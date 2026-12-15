@@ -56,16 +56,16 @@ class OrderHistoryView extends \views\business\context\modules\storefront\HttpSt
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPEDNAME, \org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPED));
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\globals\GLOBALS2::$VIEWNAME, \org\allbinary\globals\GLOBALS2::$VIEW));
             return $node;
-        } catch (\Throwable $jxN76181) {
-            $jcN76181 = \JR::caught($jxN76181);
-            if (($jcN76181 is \java\lang\Exception)) {
-                $e = $jcN76181;
+        } catch (\Throwable $jxN77399) {
+            $jcN77399 = \JR::caught($jxN77399);
+            if (($jcN77399 is \java\lang\Exception)) {
+                $e = $jcN77399;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN76181;
+                throw $jxN77399;
             }
         }
     }
@@ -76,16 +76,16 @@ class OrderHistoryView extends \views\business\context\modules\storefront\HttpSt
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN77631) {
-            $jcN77631 = \JR::caught($jxN77631);
-            if (($jcN77631 is \java\lang\Exception)) {
-                $e = $jcN77631;
+        } catch (\Throwable $jxN78849) {
+            $jcN78849 = \JR::caught($jxN78849);
+            if (($jcN78849 is \java\lang\Exception)) {
+                $e = $jcN78849;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN77631;
+                throw $jxN78849;
             }
         }
     }

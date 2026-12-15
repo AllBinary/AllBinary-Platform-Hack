@@ -27,16 +27,16 @@ class EditGenericBodyValidationView extends \views\business\context\modules\stor
             $this->body = (new \org\allbinary\logic\visual\transform\template\customizer\bodies\GenericBodyValidation())->jinit_GenericBodyValidation_1($document);
             $isValid = $this->body->isValid_0();
             return $isValid;
-        } catch (\Throwable $jxN70430) {
-            $jcN70430 = \JR::caught($jxN70430);
-            if (($jcN70430 is \java\lang\Exception)) {
-                $e = $jcN70430;
+        } catch (\Throwable $jxN71607) {
+            $jcN71607 = \JR::caught($jxN71607);
+            if (($jcN71607 is \java\lang\Exception)) {
+                $e = $jcN71607;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70430;
+                throw $jxN71607;
             }
         }
     }
@@ -45,16 +45,16 @@ class EditGenericBodyValidationView extends \views\business\context\modules\stor
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->body->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70811) {
-            $jcN70811 = \JR::caught($jxN70811);
-            if (($jcN70811 is \java\lang\Exception)) {
-                $e = $jcN70811;
+        } catch (\Throwable $jxN71988) {
+            $jcN71988 = \JR::caught($jxN71988);
+            if (($jcN71988 is \java\lang\Exception)) {
+                $e = $jcN71988;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70811;
+                throw $jxN71988;
             }
         }
     }

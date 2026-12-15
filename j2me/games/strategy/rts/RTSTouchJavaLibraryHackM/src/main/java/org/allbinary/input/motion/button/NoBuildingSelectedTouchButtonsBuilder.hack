@@ -29,14 +29,14 @@ class NoBuildingSelectedTouchButtonsBuilder extends \org\allbinary\input\motion\
             $list->addAllList_1((new \org\allbinary\input\motion\button\BasicTouchButtonsBuilder())->jinit_BasicTouchButtonsBuilder_0()->getList_0());
             $list->addAllList_1((new \org\allbinary\input\motion\button\BuildingScrollTouchButtonsBuilder())->jinit_BuildingScrollTouchButtonsBuilder_0()->getList_0());
             return $list;
-        } catch (\Throwable $jxN67930) {
-            $jcN67930 = \JR::caught($jxN67930);
-            if (($jcN67930 is \java\lang\Exception)) {
-                $e = $jcN67930;
+        } catch (\Throwable $jxN67952) {
+            $jcN67952 = \JR::caught($jxN67952);
+            if (($jcN67952 is \java\lang\Exception)) {
+                $e = $jcN67952;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN67930;
+                throw $jxN67952;
             }
         }
     }

@@ -33,16 +33,16 @@ class GlobalsValidation extends \org\allbinary\logic\control\validate\Validation
         try {
             $valid = true;
             return $valid;
-        } catch (\Throwable $jxN70675) {
-            $jcN70675 = \JR::caught($jxN70675);
-            if (($jcN70675 is \java\lang\Exception)) {
-                $e = $jcN70675;
+        } catch (\Throwable $jxN71841) {
+            $jcN71841 = \JR::caught($jxN71841);
+            if (($jcN71841 is \java\lang\Exception)) {
+                $e = $jcN71841;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70675;
+                throw $jxN71841;
             }
         }
     }
@@ -50,16 +50,16 @@ class GlobalsValidation extends \org\allbinary\logic\control\validate\Validation
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70953) {
-            $jcN70953 = \JR::caught($jxN70953);
-            if (($jcN70953 is \java\lang\Exception)) {
-                $e = $jcN70953;
+        } catch (\Throwable $jxN72119) {
+            $jcN72119 = \JR::caught($jxN72119);
+            if (($jcN72119 is \java\lang\Exception)) {
+                $e = $jcN72119;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70953;
+                throw $jxN72119;
             }
         }
     }
@@ -75,10 +75,10 @@ class GlobalsValidation extends \org\allbinary\logic\control\validate\Validation
         return $node;
     }
     public function jinit_GlobalsValidation_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_GlobalsValidation_1_String($a1);
         }
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_GlobalsValidation_1_Document($a1);
         }
         return $this->jinit_GlobalsValidation_1_String($a1);

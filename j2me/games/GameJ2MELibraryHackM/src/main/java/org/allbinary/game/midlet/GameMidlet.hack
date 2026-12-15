@@ -147,13 +147,13 @@ class GameMidlet extends \org\allbinary\midlet\ProgressMidlet implements \javax\
             }
             parent::destroyApp_1(true);
             \org\allbinary\logic\communication\log\PreLogUtil::put_3($this->commonStrings->END, $this, $METHOD_NAME);
-        } catch (\Throwable $jxN103447) {
-            $jcN103447 = \JR::caught($jxN103447);
-            if (($jcN103447 is \java\lang\Exception)) {
-                $e = $jcN103447;
+        } catch (\Throwable $jxN104093) {
+            $jcN104093 = \JR::caught($jxN104093);
+            if (($jcN104093 is \java\lang\Exception)) {
+                $e = $jcN104093;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $METHOD_NAME, $e);
             } else {
-                throw $jxN103447;
+                throw $jxN104093;
             }
         }
         $this->logUtil->putF_3($this->commonStrings->END, $this, $METHOD_NAME);
@@ -176,15 +176,15 @@ class GameMidlet extends \org\allbinary\midlet\ProgressMidlet implements \javax\
                     $this->logUtil->putF_3('GameCanvasRunnableInterface is not current displayable', $this, $START_APP);
                 }
             }
-        } catch (\Throwable $jxN104027) {
-            $jcN104027 = \JR::caught($jxN104027);
-            if (($jcN104027 is \java\lang\Exception)) {
-                $e = $jcN104027;
+        } catch (\Throwable $jxN104673) {
+            $jcN104673 = \JR::caught($jxN104673);
+            if (($jcN104673 is \java\lang\Exception)) {
+                $e = $jcN104673;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'startApp', $e);
             $this->destroyApp_1(false);
             $this->notifyDestroyed_0();
             } else {
-                throw $jxN104027;
+                throw $jxN104673;
             }
         }
     }
@@ -412,16 +412,16 @@ class GameMidlet extends \org\allbinary\midlet\ProgressMidlet implements \javax\
                 }
                 $this->updateFullScreen_0();
             }
-        } catch (\Throwable $jxN104703) {
-            $jcN104703 = \JR::caught($jxN104703);
-            if (($jcN104703 is \java\lang\Exception)) {
-                $e = $jcN104703;
+        } catch (\Throwable $jxN105349) {
+            $jcN105349 = \JR::caught($jxN105349);
+            if (($jcN105349 is \java\lang\Exception)) {
+                $e = $jcN105349;
             $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->EXCEPTION_LABEL)->append_1($command->getLabel_0())->toString_0(), $this, $this->midletStrings->COMMAND_ACTION, $e);
             if ((!\JR::same($command, \org\allbinary\game\commands\GameCommandsFactory::getInstance_0()->EXIT_COMMAND))) {
                 $this->exitProgress_1(false);
             }
             } else {
-                throw $jxN104703;
+                throw $jxN105349;
             }
         }
     }

@@ -67,13 +67,13 @@ class VectorBaseRotationAnimation extends \org\allbinary\animation\RotationAnima
                     $index = \JR::i32($index - 1);
                 }
             }
-        } catch (\Throwable $jxN69618) {
-            $jcN69618 = \JR::caught($jxN69618);
-            if (($jcN69618 is \java\lang\Exception)) {
-                $e = $jcN69618;
+        } catch (\Throwable $jxN69654) {
+            $jcN69654 = \JR::caught($jxN69654);
+            if (($jcN69654 is \java\lang\Exception)) {
+                $e = $jcN69654;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'paintVectors', $e);
             } else {
-                throw $jxN69618;
+                throw $jxN69654;
             }
         }
     }

@@ -197,13 +197,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
                 $popupMenuInputProcessor->init_1($popupMenuRectangle);
             }
             $this->myFontProcessor = \org\allbinary\graphics\font\MyFontProcessor::getInstance_0();
-        } catch (\Throwable $jxN107803) {
-            $jcN107803 = \JR::caught($jxN107803);
-            if (($jcN107803 is \java\lang\Exception)) {
-                $e = $jcN107803;
+        } catch (\Throwable $jxN108267) {
+            $jcN108267 = \JR::caught($jxN108267);
+            if (($jcN108267 is \java\lang\Exception)) {
+                $e = $jcN108267;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN107803;
+                throw $jxN108267;
             }
         }
     }
@@ -225,13 +225,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->START)->append_1(\org\allbinary\graphics\displayable\DisplayInfoSingleton::getInstance_0()->toString_0())->toString_0(), $this, $this->canvasStrings->UPDATE_MEASUREMENT);
             $this->myFontProcessor = $this->updateMyFontProcessor;
             $this->menuBehavior->onDisplayChangeEvent_2($this, $displayChangeEvent);
-        } catch (\Throwable $jxN108913) {
-            $jcN108913 = \JR::caught($jxN108913);
-            if (($jcN108913 is \java\lang\Exception)) {
-                $e = $jcN108913;
+        } catch (\Throwable $jxN109377) {
+            $jcN109377 = \JR::caught($jxN109377);
+            if (($jcN109377 is \java\lang\Exception)) {
+                $e = $jcN109377;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN108913;
+                throw $jxN109377;
             }
         }
     }
@@ -269,13 +269,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
     public function initMenu_0(): void {
         try {
             $this->menuBehavior->initMenu_1($this);
-        } catch (\Throwable $jxN110272) {
-            $jcN110272 = \JR::caught($jxN110272);
-            if (($jcN110272 is \java\lang\Exception)) {
-                $e = $jcN110272;
+        } catch (\Throwable $jxN110736) {
+            $jcN110736 = \JR::caught($jxN110736);
+            if (($jcN110736 is \java\lang\Exception)) {
+                $e = $jcN110736;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'initMenu', $e);
             } else {
-                throw $jxN110272;
+                throw $jxN110736;
             }
         }
     }
@@ -303,13 +303,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
     public function updateMenu_0(): void {
         try {
             $this->menuBehavior->updateMenu_1($this);
-        } catch (\Throwable $jxN111315) {
-            $jcN111315 = \JR::caught($jxN111315);
-            if (($jcN111315 is \java\lang\Exception)) {
-                $e = $jcN111315;
+        } catch (\Throwable $jxN111779) {
+            $jcN111779 = \JR::caught($jxN111779);
+            if (($jcN111779 is \java\lang\Exception)) {
+                $e = $jcN111779;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'initMenu', $e);
             } else {
-                throw $jxN111315;
+                throw $jxN111779;
             }
         }
     }
@@ -544,13 +544,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
             $this->updateTouch_0();
             $this->updateScreenButtonPaintable_0();
             $this->sensorGameUpdateProcessor->sendNotifications_1($this->gameLayerManager);
-        } catch (\Throwable $jxN117955) {
-            $jcN117955 = \JR::caught($jxN117955);
-            if (($jcN117955 is \java\lang\Exception)) {
-                $e = $jcN117955;
+        } catch (\Throwable $jxN118419) {
+            $jcN118419 = \JR::caught($jxN118419);
+            if (($jcN118419 is \java\lang\Exception)) {
+                $e = $jcN118419;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'itemStateChanged', $e);
             } else {
-                throw $jxN117955;
+                throw $jxN118419;
             }
         }
     }
@@ -878,13 +878,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
             $gameAdState->setGameIsReady_1(true);
             $this->gameBehavior->run_1($this);
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN128092) {
-            $jcN128092 = \JR::caught($jxN128092);
-            if (($jcN128092 is \java\lang\Exception)) {
-                $e = $jcN128092;
+        } catch (\Throwable $jxN128556) {
+            $jcN128556 = \JR::caught($jxN128556);
+            if (($jcN128556 is \java\lang\Exception)) {
+                $e = $jcN128556;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN128092;
+                throw $jxN128556;
             }
         }
     }
@@ -936,13 +936,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
                     $this->end_0();
                 }
             }
-        } catch (\Throwable $jxN129824) {
-            $jcN129824 = \JR::caught($jxN129824);
-            if (($jcN129824 is \java\lang\Exception)) {
-                $e = $jcN129824;
+        } catch (\Throwable $jxN130288) {
+            $jcN130288 = \JR::caught($jxN130288);
+            if (($jcN130288 is \java\lang\Exception)) {
+                $e = $jcN130288;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->SET_RUNNING, $e);
             } else {
-                throw $jxN129824;
+                throw $jxN130288;
             }
         }
     }
@@ -1177,7 +1177,7 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
         (new \ReflectionMethod(parent::class, 'draw_1_GL'))->invoke($this, $a1);
     }
     public function draw_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'Graphics')) {
+        if ((\JR::isA($a1, 'Graphics') || $a1 === null)) {
             $this->draw_1_Graphics($a1); return;
         }
         $this->draw_1_GL($a1); return;

@@ -29,9 +29,9 @@ class MultipassWaypointPathRunnable extends \org\allbinary\game\layer\WaypointPa
         $this->done = false;
         $this->list = $this->basicArrayListUtil->getImmutableInstance_0();
         $this->pathFindingInfo = \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
-        $this->FIRST_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_FirstRunnable())->jinit_MultipassWaypointPathRunnable_FirstRunnable_1($this);
-        $this->SECOND_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_SecondRunnable())->jinit_MultipassWaypointPathRunnable_SecondRunnable_1($this);
-        $this->END_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_EndRunnable())->jinit_MultipassWaypointPathRunnable_EndRunnable_1($this);
+        $this->FIRST_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_FirstRunnable())->jinit_MultipassWaypointPathRunnable_FirstRunnable_1($this, $this);
+        $this->SECOND_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_SecondRunnable())->jinit_MultipassWaypointPathRunnable_SecondRunnable_1($this, $this);
+        $this->END_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_EndRunnable())->jinit_MultipassWaypointPathRunnable_EndRunnable_1($this, $this);
         $this->ALREADY_ENDED_RUNNABLE = (new \org\allbinary\game\layer\MultipassWaypointPathRunnable_MultipassWaypointPathRunnable_Anon_ALREADY_ENDED_RUNNABLE_1())->jinit_MultipassWaypointPathRunnable_MultipassWaypointPathRunnable_Anon_ALREADY_ENDED_RUNNABLE_1_0();
         $this->currentPassRunnable = $this->FIRST_RUNNABLE;
         return $this;
@@ -52,15 +52,15 @@ class MultipassWaypointPathRunnable extends \org\allbinary\game\layer\WaypointPa
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             $this->currentPassRunnable->run_0();
-        } catch (\Throwable $jxN72275) {
-            $jcN72275 = \JR::caught($jxN72275);
-            if (($jcN72275 is \java\lang\Exception)) {
-                $e = $jcN72275;
+        } catch (\Throwable $jxN72341) {
+            $jcN72341 = \JR::caught($jxN72341);
+            if (($jcN72341 is \java\lang\Exception)) {
+                $e = $jcN72341;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             $this->setRunning_1(false);
             } else {
-                throw $jxN72275;
+                throw $jxN72341;
             }
         }
     }
@@ -99,16 +99,16 @@ class MultipassWaypointPathRunnable extends \org\allbinary\game\layer\WaypointPa
             } else {
                 $this->currentPassRunnable = $this->SECOND_RUNNABLE;
             }
-        } catch (\Throwable $jxN72941) {
-            $jcN72941 = \JR::caught($jxN72941);
-            if (($jcN72941 is \java\lang\Exception)) {
-                $e = $jcN72941;
+        } catch (\Throwable $jxN73007) {
+            $jcN73007 = \JR::caught($jxN73007);
+            if (($jcN73007 is \java\lang\Exception)) {
+                $e = $jcN73007;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             $this->setRunning_1(false);
             $this->finish_0();
             } else {
-                throw $jxN72941;
+                throw $jxN73007;
             }
         }
     }
@@ -120,16 +120,16 @@ class MultipassWaypointPathRunnable extends \org\allbinary\game\layer\WaypointPa
             if ((!\JR::same($this->list, $this->basicArrayListUtil->getImmutableInstance_0()))) {
                 $this->END_RUNNABLE->run_0();
             }
-        } catch (\Throwable $jxN73651) {
-            $jcN73651 = \JR::caught($jxN73651);
-            if (($jcN73651 is \java\lang\Exception)) {
-                $e = $jcN73651;
+        } catch (\Throwable $jxN73717) {
+            $jcN73717 = \JR::caught($jxN73717);
+            if (($jcN73717 is \java\lang\Exception)) {
+                $e = $jcN73717;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             $this->setRunning_1(false);
             $this->finish_0();
             } else {
-                throw $jxN73651;
+                throw $jxN73717;
             }
         }
     }
@@ -138,15 +138,15 @@ class MultipassWaypointPathRunnable extends \org\allbinary\game\layer\WaypointPa
             $waypointBehavior = $this->pathFindingLayer->getWaypointBehavior_0();
             $waypointBehavior->setWaypointPathsList_1($this->list);
             $this->pathFindingLayer->getWaypointRunnableLogHelper_0()->end_1($this->pathFindingLayer);
-        } catch (\Throwable $jxN74147) {
-            $jcN74147 = \JR::caught($jxN74147);
-            if (($jcN74147 is \java\lang\Exception)) {
-                $e = $jcN74147;
+        } catch (\Throwable $jxN74213) {
+            $jcN74213 = \JR::caught($jxN74213);
+            if (($jcN74213 is \java\lang\Exception)) {
+                $e = $jcN74213;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             $this->setRunning_1(false);
             } else {
-                throw $jxN74147;
+                throw $jxN74213;
             }
         }
         $this->finish_0();
@@ -154,6 +154,7 @@ class MultipassWaypointPathRunnable extends \org\allbinary\game\layer\WaypointPa
 }
 
 class MultipassWaypointPathRunnable_FirstRunnable extends \org\allbinary\thread\ARunnable {
+    public dynamic $jouter = null;
     public dynamic $multipassWaypointPathRunnable = null;
     public static bool $jci_MultipassWaypointPathRunnable_FirstRunnable = false;
 
@@ -167,7 +168,8 @@ class MultipassWaypointPathRunnable_FirstRunnable extends \org\allbinary\thread\
     public function initFields_MultipassWaypointPathRunnable_FirstRunnable(): this {
         return $this;
     }
-        public function jinit_MultipassWaypointPathRunnable_FirstRunnable_1(dynamic $multipassWaypointPathRunnable): this {
+        public function jinit_MultipassWaypointPathRunnable_FirstRunnable_1(dynamic $jouter, dynamic $multipassWaypointPathRunnable): this {
+            $this->jouter = $jouter;
             $this->jinit_ARunnable_0();
             $this->initFields_MultipassWaypointPathRunnable_FirstRunnable();
             $this->multipassWaypointPathRunnable = $multipassWaypointPathRunnable;
@@ -179,6 +181,7 @@ class MultipassWaypointPathRunnable_FirstRunnable extends \org\allbinary\thread\
 }
 
 class MultipassWaypointPathRunnable_SecondRunnable extends \org\allbinary\thread\ARunnable {
+    public dynamic $jouter = null;
     public dynamic $multipassWaypointPathRunnable = null;
     public static bool $jci_MultipassWaypointPathRunnable_SecondRunnable = false;
 
@@ -192,7 +195,8 @@ class MultipassWaypointPathRunnable_SecondRunnable extends \org\allbinary\thread
     public function initFields_MultipassWaypointPathRunnable_SecondRunnable(): this {
         return $this;
     }
-        public function jinit_MultipassWaypointPathRunnable_SecondRunnable_1(dynamic $multipassWaypointPathRunnable): this {
+        public function jinit_MultipassWaypointPathRunnable_SecondRunnable_1(dynamic $jouter, dynamic $multipassWaypointPathRunnable): this {
+            $this->jouter = $jouter;
             $this->jinit_ARunnable_0();
             $this->initFields_MultipassWaypointPathRunnable_SecondRunnable();
             $this->multipassWaypointPathRunnable = $multipassWaypointPathRunnable;
@@ -204,6 +208,7 @@ class MultipassWaypointPathRunnable_SecondRunnable extends \org\allbinary\thread
 }
 
 class MultipassWaypointPathRunnable_EndRunnable extends \org\allbinary\thread\ARunnable {
+    public dynamic $jouter = null;
     public dynamic $multipassWaypointPathRunnable = null;
     public static bool $jci_MultipassWaypointPathRunnable_EndRunnable = false;
 
@@ -217,7 +222,8 @@ class MultipassWaypointPathRunnable_EndRunnable extends \org\allbinary\thread\AR
     public function initFields_MultipassWaypointPathRunnable_EndRunnable(): this {
         return $this;
     }
-        public function jinit_MultipassWaypointPathRunnable_EndRunnable_1(dynamic $multipassWaypointPathRunnable): this {
+        public function jinit_MultipassWaypointPathRunnable_EndRunnable_1(dynamic $jouter, dynamic $multipassWaypointPathRunnable): this {
+            $this->jouter = $jouter;
             $this->jinit_ARunnable_0();
             $this->initFields_MultipassWaypointPathRunnable_EndRunnable();
             $this->multipassWaypointPathRunnable = $multipassWaypointPathRunnable;

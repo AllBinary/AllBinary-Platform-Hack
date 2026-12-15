@@ -24,16 +24,16 @@ class PaymentHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\PaymentHelper())->jinit_PaymentHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN85543) {
-            $jcN85543 = \JR::caught($jxN85543);
-            if (($jcN85543 is \java\lang\Exception)) {
-                $e = $jcN85543;
+        } catch (\Throwable $jxN86525) {
+            $jcN86525 = \JR::caught($jxN86525);
+            if (($jcN86525 is \java\lang\Exception)) {
+                $e = $jcN86525;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN85543;
+                throw $jxN86525;
             }
         }
     }

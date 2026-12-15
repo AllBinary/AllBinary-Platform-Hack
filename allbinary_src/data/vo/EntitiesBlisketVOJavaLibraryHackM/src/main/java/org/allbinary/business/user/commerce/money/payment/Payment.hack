@@ -243,10 +243,10 @@ class Payment extends \java\lang\Object_ implements \org\allbinary\business\user
         return null;
     }
     public function jinit_Payment_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_Payment_1_HashMap($a1);
         }
-        if (\JR::isA($a1, 'ServletRequest')) {
+        if ((\JR::isA($a1, 'ServletRequest') || $a1 === null)) {
             return $this->jinit_Payment_1_ServletRequest($a1);
         }
         return $this->jinit_Payment_1_HashMap($a1);

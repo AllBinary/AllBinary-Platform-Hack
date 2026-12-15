@@ -30,17 +30,17 @@ class PermissionItemsEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\user\commerce\inventory\item\permissions\PermissionItemsEntity())->jinit_PermissionItemsEntity_0();
-        } catch (\Throwable $jxN71357) {
-            $jcN71357 = \JR::caught($jxN71357);
-            if (($jcN71357 is \java\lang\Exception)) {
-                $e = $jcN71357;
+        } catch (\Throwable $jxN71407) {
+            $jcN71407 = \JR::caught($jxN71407);
+            if (($jcN71407 is \java\lang\Exception)) {
+                $e = $jcN71407;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'PermissionItemsEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71357;
+                throw $jxN71407;
             }
         }
     }

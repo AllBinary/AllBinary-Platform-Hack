@@ -54,10 +54,10 @@ class ThemesValidation extends \org\allbinary\logic\control\validate\Validation 
         return $node;
     }
     public function jinit_ThemesValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_ThemesValidation_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_ThemesValidation_1_HashMap($a1);
         }
         return $this->jinit_ThemesValidation_1_Node($a1);

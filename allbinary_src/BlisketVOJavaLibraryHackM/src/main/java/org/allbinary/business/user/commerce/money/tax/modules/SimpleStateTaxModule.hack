@@ -104,16 +104,16 @@ class SimpleStateTaxModule extends \java\lang\Object_ implements \org\allbinary\
                 }
             }
             return false;
-        } catch (\Throwable $jxN73820) {
-            $jcN73820 = \JR::caught($jxN73820);
-            if (($jcN73820 is \java\lang\Exception)) {
-                $e = $jcN73820;
+        } catch (\Throwable $jxN75004) {
+            $jcN75004 = \JR::caught($jxN75004);
+            if (($jcN75004 is \java\lang\Exception)) {
+                $e = $jcN75004;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73820;
+                throw $jxN75004;
             }
         }
     }

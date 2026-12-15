@@ -42,16 +42,16 @@ class BasketHelper extends \admin\taghelpers\TagHelper {
             } else {
                 return false;
             }
-        } catch (\Throwable $jxN71094) {
-            $jcN71094 = \JR::caught($jxN71094);
-            if (($jcN71094 is \java\lang\Exception)) {
-                $e = $jcN71094;
+        } catch (\Throwable $jxN71129) {
+            $jcN71129 = \JR::caught($jxN71129);
+            if (($jcN71129 is \java\lang\Exception)) {
+                $e = $jcN71129;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isBasketEmpty()', $e);
             }
             return true;
             } else {
-                throw $jxN71094;
+                throw $jxN71129;
             }
         }
     }

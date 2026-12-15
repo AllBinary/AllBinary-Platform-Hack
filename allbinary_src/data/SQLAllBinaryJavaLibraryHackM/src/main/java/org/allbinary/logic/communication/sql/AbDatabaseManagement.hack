@@ -68,14 +68,14 @@ class AbDatabaseManagement extends \org\allbinary\logic\communication\sql\AbSqlB
         try {
             $addr = \java\net\InetAddress::getLocalHost_0();
             return $addr->getHostName_0();
-        } catch (\Throwable $jxN71338) {
-            $jcN71338 = \JR::caught($jxN71338);
-            if (($jcN71338 is \java\lang\Exception)) {
-                $e = $jcN71338;
+        } catch (\Throwable $jxN71381) {
+            $jcN71381 = \JR::caught($jxN71381);
+            if (($jcN71381 is \java\lang\Exception)) {
+                $e = $jcN71381;
             $this->logUtil->put_4($this->FAILED, $this, $this->GET_HOST_NAME, $e);
             return null;
             } else {
-                throw $jxN71338;
+                throw $jxN71381;
             }
         }
     }
@@ -104,14 +104,14 @@ class AbDatabaseManagement extends \org\allbinary\logic\communication\sql\AbSqlB
                 $this->addDbUser_4($hostName, $db, $userName, $password);
             }
             return true;
-        } catch (\Throwable $jxN72142) {
-            $jcN72142 = \JR::caught($jxN72142);
-            if (($jcN72142 is \java\lang\Exception)) {
-                $e = $jcN72142;
+        } catch (\Throwable $jxN72185) {
+            $jcN72185 = \JR::caught($jxN72185);
+            if (($jcN72185 is \java\lang\Exception)) {
+                $e = $jcN72185;
             $this->logUtil->put_4((\JR::s($this->UNABLE_TO_CREATE_USER) . \JR::s($userName)), $this, $this->METHOD_ADD_USER, $e);
             return false;
             } else {
-                throw $jxN72142;
+                throw $jxN72185;
             }
         }
     }
@@ -122,22 +122,22 @@ class AbDatabaseManagement extends \org\allbinary\logic\communication\sql\AbSqlB
             $this->sqlCommandLog->append_1($this->commonSeps->NEW_LINE);
             parent::executeSQLStatement_1($sqlStatement);
             return true;
-        } catch (\Throwable $jxN72521) {
-            $jcN72521 = \JR::caught($jxN72521);
-            if (($jcN72521 is \java\lang\Exception)) {
-                $e = $jcN72521;
+        } catch (\Throwable $jxN72564) {
+            $jcN72564 = \JR::caught($jxN72564);
+            if (($jcN72564 is \java\lang\Exception)) {
+                $e = $jcN72564;
             $this->logUtil->put_4((\JR::s($this->UNABLE_TO_CREATE_DATABASE) . \JR::s($db)), $this, $this->METHOD_ADD_DB, $e);
             return false;
             } else {
-                throw $jxN72521;
+                throw $jxN72564;
             }
         }
     }
     public function jinit_AbDatabaseManagement_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'DatabaseConnectionInfoInterface')) {
+        if ((\JR::isA($a1, 'DatabaseConnectionInfoInterface') || $a1 === null)) {
             return $this->jinit_AbDatabaseManagement_1_DatabaseConnectionInfoInterface($a1);
         }
-        if (\JR::isA($a1, 'DbConnectionInfo')) {
+        if ((\JR::isA($a1, 'DbConnectionInfo') || $a1 === null)) {
             return $this->jinit_AbDatabaseManagement_1_DbConnectionInfo($a1);
         }
         return $this->jinit_AbDatabaseManagement_1_DatabaseConnectionInfoInterface($a1);

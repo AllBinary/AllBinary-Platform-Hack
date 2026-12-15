@@ -108,7 +108,7 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
         $this->blueJLabel->setText_1('Blue:');
         $this->okJButton->setText_1('OK');
         $this->okJButton->addActionListener_1((new \org\allbinary\image\gui\ImageToolJFrame_ImageToolJFrame_Anon_initComponents_1())->jinit_ImageToolJFrame_ImageToolJFrame_Anon_initComponents_1_1($this));
-        $analysisActionJDialogLayout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->analysisActionJDialog->getContentPane_0());
+        $analysisActionJDialogLayout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->analysisActionJDialog->getContentPane_0());
         $this->analysisActionJDialog->getContentPane_0()->setLayout_1($analysisActionJDialogLayout);
         $analysisActionJDialogLayout->setHorizontalGroup_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($analysisActionJDialogLayout->createSequentialGroup_0()->addContainerGap_0()->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($analysisActionJDialogLayout->createSequentialGroup_0()->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($this->blueJLabel)->add_1($this->greenJLabel)->add_1($this->redJLabel)->add_1($this->colorRangeJLabel))->add_3(29, 29, 29)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_5(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING, $this->minJLabel, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, 58, \java\lang\Short::$MAX_VALUE)->add_1($analysisActionJDialogLayout->createParallelGroup_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING, false)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $this->minBlueJTextField)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $this->minGreenJTextField)->add_5(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $this->minRedJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, 42, \java\lang\Short::$MAX_VALUE)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $this->okJButton)))->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $analysisActionJDialogLayout->createSequentialGroup_0()->add_1($analysisActionJDialogLayout->createParallelGroup_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING, false)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $this->maxRedJTextField)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $analysisActionJDialogLayout->createSequentialGroup_0()->add_3(1, 1, 1)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($this->maxBlueJTextField)->add_4($this->maxGreenJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, 43, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE))))->addPreferredGap_3(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED, 17, \java\lang\Short::$MAX_VALUE))->add_5(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING, $this->maxJLabel, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, 61, \java\lang\Short::$MAX_VALUE))->addContainerGap_0())->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING, $analysisActionJDialogLayout->createSequentialGroup_0()->add_1($this->titleJLabel)->add_3(25, 25, 25)))));
         $analysisActionJDialogLayout->setVerticalGroup_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($analysisActionJDialogLayout->createSequentialGroup_0()->add_1($this->titleJLabel)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->BASELINE)->add_1($this->minJLabel)->add_1($this->colorRangeJLabel)->add_1($this->maxJLabel))->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING)->add_1($this->redJLabel)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->BASELINE)->add_4($this->minRedJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->add_4($this->maxRedJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)))->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING)->add_1($this->greenJLabel)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->BASELINE)->add_4($this->minGreenJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->add_4($this->maxGreenJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)))->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING)->add_1($this->blueJLabel)->add_1($analysisActionJDialogLayout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->BASELINE)->add_4($this->minBlueJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->add_4($this->maxBlueJTextField, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)))->add_3(16, 16, 16)->add_1($this->okJButton)->addContainerGap_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
@@ -165,13 +165,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($imageUnifierJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $imageUnifierJPanel;
-        } catch (\Throwable $jxN79263) {
-            $jcN79263 = \JR::caught($jxN79263);
-            if (($jcN79263 is \java\lang\Exception)) {
-                $e = $jcN79263;
+        } catch (\Throwable $jxN79315) {
+            $jcN79315 = \JR::caught($jxN79315);
+            if (($jcN79315 is \java\lang\Exception)) {
+                $e = $jcN79315;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'createStripImageJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN79263;
+                throw $jxN79315;
             }
         }
     }
@@ -184,13 +184,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->updateUI_0();
             $this->analysisActionJDialog->setVisible_1(false);
             self::$imageProcessorInputCompositeInterface = null;
-        } catch (\Throwable $jxN79599) {
-            $jcN79599 = \JR::caught($jxN79599);
-            if (($jcN79599 is \java\lang\Exception)) {
-                $e = $jcN79599;
+        } catch (\Throwable $jxN79651) {
+            $jcN79651 = \JR::caught($jxN79651);
+            if (($jcN79651 is \java\lang\Exception)) {
+                $e = $jcN79651;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'okJButtonActionPerformed', $e);
             } else {
-                throw $jxN79599;
+                throw $jxN79651;
             }
         }
     }
@@ -200,13 +200,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
         try {
             $this->logUtil->putF_3('Starting', $this, 'openImageJMenuItemActionPerformed');
             $this->fileJDialog->setVisible_1(true);
-        } catch (\Throwable $jxN80115) {
-            $jcN80115 = \JR::caught($jxN80115);
-            if (($jcN80115 is \java\lang\Exception)) {
-                $e = $jcN80115;
+        } catch (\Throwable $jxN80167) {
+            $jcN80167 = \JR::caught($jxN80167);
+            if (($jcN80167 is \java\lang\Exception)) {
+                $e = $jcN80167;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'openImageJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN80115;
+                throw $jxN80167;
             }
         }
     }
@@ -227,13 +227,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             if ((self::$imageProcessorInputCompositeInterface !== null)) {
                 self::$imageProcessorInputCompositeInterface->setImageProcessorInput_1($this->imageProcessorInput);
             }
-        } catch (\Throwable $jxN80352) {
-            $jcN80352 = \JR::caught($jxN80352);
-            if (($jcN80352 is \java\lang\Exception)) {
-                $e = $jcN80352;
+        } catch (\Throwable $jxN80404) {
+            $jcN80404 = \JR::caught($jxN80404);
+            if (($jcN80404 is \java\lang\Exception)) {
+                $e = $jcN80404;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onFiles', $e);
             } else {
-                throw $jxN80352;
+                throw $jxN80404;
             }
         }
     }
@@ -243,13 +243,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
         try {
             $this->logUtil->putF_3('Starting', $this, 'analyzeJMenuItemActionPerformed');
             $this->analysisActionJDialog->setVisible_1(true);
-        } catch (\Throwable $jxN81152) {
-            $jcN81152 = \JR::caught($jxN81152);
-            if (($jcN81152 is \java\lang\Exception)) {
-                $e = $jcN81152;
+        } catch (\Throwable $jxN81204) {
+            $jcN81204 = \JR::caught($jxN81204);
+            if (($jcN81204 is \java\lang\Exception)) {
+                $e = $jcN81204;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'analyzeJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN81152;
+                throw $jxN81204;
             }
         }
     }
@@ -261,13 +261,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($spriteImageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $spriteImageJPanel;
-        } catch (\Throwable $jxN81389) {
-            $jcN81389 = \JR::caught($jxN81389);
-            if (($jcN81389 is \java\lang\Exception)) {
-                $e = $jcN81389;
+        } catch (\Throwable $jxN81441) {
+            $jcN81441 = \JR::caught($jxN81441);
+            if (($jcN81441 is \java\lang\Exception)) {
+                $e = $jcN81441;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateRotationSpriteJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN81389;
+                throw $jxN81441;
             }
         }
     }
@@ -279,13 +279,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($imageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $imageJPanel;
-        } catch (\Throwable $jxN81762) {
-            $jcN81762 = \JR::caught($jxN81762);
-            if (($jcN81762 is \java\lang\Exception)) {
-                $e = $jcN81762;
+        } catch (\Throwable $jxN81814) {
+            $jcN81814 = \JR::caught($jxN81814);
+            if (($jcN81814 is \java\lang\Exception)) {
+                $e = $jcN81814;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateRotationMenuItemActionPerformed', $e);
             } else {
-                throw $jxN81762;
+                throw $jxN81814;
             }
         }
     }
@@ -297,13 +297,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($rotationImageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $rotationImageJPanel;
-        } catch (\Throwable $jxN82135) {
-            $jcN82135 = \JR::caught($jxN82135);
-            if (($jcN82135 is \java\lang\Exception)) {
-                $e = $jcN82135;
+        } catch (\Throwable $jxN82187) {
+            $jcN82187 = \JR::caught($jxN82187);
+            if (($jcN82187 is \java\lang\Exception)) {
+                $e = $jcN82187;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateRotationMenuItemActionPerformed', $e);
             } else {
-                throw $jxN82135;
+                throw $jxN82187;
             }
         }
     }
@@ -315,13 +315,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($resizeImageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $resizeImageJPanel;
-        } catch (\Throwable $jxN82508) {
-            $jcN82508 = \JR::caught($jxN82508);
-            if (($jcN82508 is \java\lang\Exception)) {
-                $e = $jcN82508;
+        } catch (\Throwable $jxN82560) {
+            $jcN82560 = \JR::caught($jxN82560);
+            if (($jcN82560 is \java\lang\Exception)) {
+                $e = $jcN82560;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'scaleImagesJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN82508;
+                throw $jxN82560;
             }
         }
     }
@@ -333,13 +333,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($createIconImagesJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $createIconImagesJPanel;
-        } catch (\Throwable $jxN82889) {
-            $jcN82889 = \JR::caught($jxN82889);
-            if (($jcN82889 is \java\lang\Exception)) {
-                $e = $jcN82889;
+        } catch (\Throwable $jxN82941) {
+            $jcN82941 = \JR::caught($jxN82941);
+            if (($jcN82941 is \java\lang\Exception)) {
+                $e = $jcN82941;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'scaleImagesJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN82889;
+                throw $jxN82941;
             }
         }
     }
@@ -351,13 +351,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($resizeImageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $resizeImageJPanel;
-        } catch (\Throwable $jxN83270) {
-            $jcN83270 = \JR::caught($jxN83270);
-            if (($jcN83270 is \java\lang\Exception)) {
-                $e = $jcN83270;
+        } catch (\Throwable $jxN83322) {
+            $jcN83322 = \JR::caught($jxN83322);
+            if (($jcN83322 is \java\lang\Exception)) {
+                $e = $jcN83322;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'scaleImagesJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN83270;
+                throw $jxN83322;
             }
         }
     }
@@ -369,13 +369,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($spriteImageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $spriteImageJPanel;
-        } catch (\Throwable $jxN83651) {
-            $jcN83651 = \JR::caught($jxN83651);
-            if (($jcN83651 is \java\lang\Exception)) {
-                $e = $jcN83651;
+        } catch (\Throwable $jxN83703) {
+            $jcN83703 = \JR::caught($jxN83703);
+            if (($jcN83703 is \java\lang\Exception)) {
+                $e = $jcN83703;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateMirrorSpriteJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN83651;
+                throw $jxN83703;
             }
         }
     }
@@ -387,13 +387,13 @@ class ImageToolJFrame extends \javax\swing\JFrame implements \org\allbinary\gui\
             $this->jPanel1->add_1($mirrorImageJPanel);
             $this->jPanel1->updateUI_0();
             self::$imageProcessorInputCompositeInterface = $mirrorImageJPanel;
-        } catch (\Throwable $jxN84006) {
-            $jcN84006 = \JR::caught($jxN84006);
-            if (($jcN84006 is \java\lang\Exception)) {
-                $e = $jcN84006;
+        } catch (\Throwable $jxN84058) {
+            $jcN84058 = \JR::caught($jxN84058);
+            if (($jcN84058 is \java\lang\Exception)) {
+                $e = $jcN84058;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateMirrorJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN84006;
+                throw $jxN84058;
             }
         }
     }
@@ -825,13 +825,13 @@ class ImageToolJFrame_ImageToolJFrame_Anon_onFiles_1 extends \java\lang\Object_ 
                 $end = \JS::lastIndexOf_1($name, 46);
                 $number = \JS::substring_2($name, $start, $end);
                 $i = \java\lang\Integer::parseInt_1($number);
-            } catch (\Throwable $jxN89320) {
-                $jcN89320 = \JR::caught($jxN89320);
-                if (($jcN89320 is \java\lang\Exception)) {
-                    $e = $jcN89320;
+            } catch (\Throwable $jxN89372) {
+                $jcN89372 = \JR::caught($jxN89372);
+                if (($jcN89372 is \java\lang\Exception)) {
+                    $e = $jcN89372;
                 $i = 0;
                 } else {
-                    throw $jxN89320;
+                    throw $jxN89372;
                 }
             }
             return $i;

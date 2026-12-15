@@ -29,14 +29,14 @@ class DemoGameRunnable extends \org\allbinary\game\displayable\canvas\GameRunnab
         try {
             $this->demoCanvas->getLoopTimeHelperP_0()->setStartTime_1($this->gameTickTimeDelayHelper->setStartTime_0());
             $this->demoCanvas->processGame_0();
-        } catch (\Throwable $jxN82124) {
-            $jcN82124 = \JR::caught($jxN82124);
-            if (($jcN82124 is \java\lang\Exception)) {
-                $e = $jcN82124;
+        } catch (\Throwable $jxN82349) {
+            $jcN82349 = \JR::caught($jxN82349);
+            if (($jcN82349 is \java\lang\Exception)) {
+                $e = $jcN82349;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN82124;
+                throw $jxN82349;
             }
         }
     }

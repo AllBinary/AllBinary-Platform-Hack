@@ -156,10 +156,10 @@ class DownloadableItem extends \java\lang\Object_ {
         return $this->retries;
     }
     public function jinit_DownloadableItem_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_DownloadableItem_1_String($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_DownloadableItem_1_HashMap($a1);
         }
         return $this->jinit_DownloadableItem_1_String($a1);

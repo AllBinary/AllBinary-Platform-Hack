@@ -112,13 +112,13 @@ class StartCanvas extends \org\allbinary\canvas\RunnableCanvas implements \org\a
                 $scrollSelectionForm->init_2($rectangle, $formType);
             }
             $this->overlayPaintable->init_0();
-        } catch (\Throwable $jxN99402) {
-            $jcN99402 = \JR::caught($jxN99402);
-            if (($jcN99402 is \java\lang\Exception)) {
-                $e = $jcN99402;
+        } catch (\Throwable $jxN99864) {
+            $jcN99864 = \JR::caught($jxN99864);
+            if (($jcN99864 is \java\lang\Exception)) {
+                $e = $jcN99864;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN99402;
+                throw $jxN99864;
             }
         }
     }
@@ -147,12 +147,12 @@ class StartCanvas extends \org\allbinary\canvas\RunnableCanvas implements \org\a
                     $commandList->add_1($gameCommandsFactory->DISPLAY_LOAD_FORM);
                     $commandList->add_1(\org\allbinary\game\displayable\canvas\GameInputMappingCanvas::$DISPLAY);
                 }
-            } catch (\Throwable $jxN100284) {
-                $jcN100284 = \JR::caught($jxN100284);
-                if (($jcN100284 is \java\lang\Exception)) {
-                    $e = $jcN100284;
+            } catch (\Throwable $jxN100746) {
+                $jcN100746 = \JR::caught($jxN100746);
+                if (($jcN100746 is \java\lang\Exception)) {
+                    $e = $jcN100746;
                 } else {
-                    throw $jxN100284;
+                    throw $jxN100746;
                 }
             }
             $commandList->add_1($gameCommandsFactory->DISPLAY_ABOUT);
@@ -223,13 +223,13 @@ class StartCanvas extends \org\allbinary\canvas\RunnableCanvas implements \org\a
             } else {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->gameInputStrings->NO_KEY)->appendint_1($keyCode)->toString_0(), $this, $this->gameInputStrings->ADD_KEY_EVENT);
             }
-        } catch (\Throwable $jxN102611) {
-            $jcN102611 = \JR::caught($jxN102611);
-            if (($jcN102611 is \java\lang\Exception)) {
-                $e = $jcN102611;
+        } catch (\Throwable $jxN103073) {
+            $jcN103073 = \JR::caught($jxN103073);
+            if (($jcN103073 is \java\lang\Exception)) {
+                $e = $jcN103073;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->ADD_KEY_EVENT, $e);
             } else {
-                throw $jxN102611;
+                throw $jxN103073;
             }
         }
     }
@@ -242,13 +242,13 @@ class StartCanvas extends \org\allbinary\canvas\RunnableCanvas implements \org\a
             } else {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->gameInputStrings->NO_KEY)->appendint_1($keyCode)->toString_0(), $this, $this->gameInputStrings->REMOVE_KEY_EVENT);
             }
-        } catch (\Throwable $jxN103098) {
-            $jcN103098 = \JR::caught($jxN103098);
-            if (($jcN103098 is \java\lang\Exception)) {
-                $e = $jcN103098;
+        } catch (\Throwable $jxN103560) {
+            $jcN103560 = \JR::caught($jxN103560);
+            if (($jcN103560 is \java\lang\Exception)) {
+                $e = $jcN103560;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->REMOVE_KEY_EVENT, $e);
             } else {
-                throw $jxN103098;
+                throw $jxN103560;
             }
         }
     }
@@ -397,13 +397,13 @@ class StartCanvas extends \org\allbinary\canvas\RunnableCanvas implements \org\a
                 }
                 $this->end_0();
             }
-        } catch (\Throwable $jxN106854) {
-            $jcN106854 = \JR::caught($jxN106854);
-            if (($jcN106854 is \java\lang\Exception)) {
-                $e = $jcN106854;
+        } catch (\Throwable $jxN107316) {
+            $jcN107316 = \JR::caught($jxN107316);
+            if (($jcN107316 is \java\lang\Exception)) {
+                $e = $jcN107316;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN106854;
+                throw $jxN107316;
             }
         }
         $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
@@ -416,13 +416,13 @@ class StartCanvas extends \org\allbinary\canvas\RunnableCanvas implements \org\a
                 $currentDisplayableFactory->clearRunnable_0();
                 $this->end_0();
             }
-        } catch (\Throwable $jxN107681) {
-            $jcN107681 = \JR::caught($jxN107681);
-            if (($jcN107681 is \java\lang\Exception)) {
-                $e = $jcN107681;
+        } catch (\Throwable $jxN108143) {
+            $jcN108143 = \JR::caught($jxN108143);
+            if (($jcN108143 is \java\lang\Exception)) {
+                $e = $jcN108143;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->SET_RUNNING, $e);
             } else {
-                throw $jxN107681;
+                throw $jxN108143;
             }
         }
     }

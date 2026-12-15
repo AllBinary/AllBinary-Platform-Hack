@@ -43,13 +43,13 @@ class GameInputMotionEventProcessorAPI1 extends \org\allbinary\android\input\mot
             } else if (($action == \android\view\MotionEvent::$ACTION_MOVE)) {
                 $this->motionRecognizer->processDraggedMotionEvent_4($x, $y, $motionEvent->getDeviceId_0(), 0);
             }
-        } catch (\Throwable $jxN68507) {
-            $jcN68507 = \JR::caught($jxN68507);
-            if (($jcN68507 is \java\lang\Exception)) {
-                $e = $jcN68507;
+        } catch (\Throwable $jxN68534) {
+            $jcN68534 = \JR::caught($jxN68534);
+            if (($jcN68534 is \java\lang\Exception)) {
+                $e = $jcN68534;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN68507;
+                throw $jxN68534;
             }
         }
     }

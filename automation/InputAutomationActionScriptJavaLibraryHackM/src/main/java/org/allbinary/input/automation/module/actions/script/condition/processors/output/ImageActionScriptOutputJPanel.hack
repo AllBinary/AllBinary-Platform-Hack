@@ -74,7 +74,7 @@ class ImageActionScriptOutputJPanel extends \javax\swing\JPanel {
         $this->capturedImageActionScriptOutputInterface->log_0();
     }
     public function setImageTypeJlistModel_0(): void {
-        $defaultListModel = (new \org\allbinary\input\automation\module\actions\script\condition\processors\output\DefaultListModel())->jinit_DefaultListModel_0();
+        $defaultListModel = (new \javax\swing\DefaultListModel())->jinit_DefaultListModel_0();
         $vector = \org\allbinary\input\media\image\InputImageType::getAllAsVector_0();
         $size = $vector->size_0();
         $index = 0;

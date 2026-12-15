@@ -35,10 +35,10 @@ class ViewHelper extends \java\lang\Object_ implements \org\allbinary\logic\visu
     public function view_0(): dynamic {
         try {
             return $this->componentInterface->view_0();
-        } catch (\Throwable $jxN70737) {
-            $jcN70737 = \JR::caught($jxN70737);
-            if (($jcN70737 is \java\lang\Exception)) {
-                $e = $jcN70737;
+        } catch (\Throwable $jxN71911) {
+            $jcN71911 = \JR::caught($jxN71911);
+            if (($jcN71911 is \java\lang\Exception)) {
+                $e = $jcN71911;
             $error = 'Failed to View: ';
             if (($this->componentInterface !== null)) {
                 $error = (\JR::str($error) . \JR::s(\JR::getClass($this->componentInterface)->getName_0()));
@@ -50,17 +50,17 @@ class ViewHelper extends \java\lang\Object_ implements \org\allbinary\logic\visu
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70737;
+                throw $jxN71911;
             }
         }
     }
     public function toXmlDoc_0(): dynamic {
         try {
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1(('Hmm: ' . \JR::str($this->componentInterface->getTransformDocumentInterface_0()->getDoc_0()))));
-        } catch (\Throwable $jxN71097) {
-            $jcN71097 = \JR::caught($jxN71097);
-            if (($jcN71097 is \java\lang\Exception)) {
-                $e = $jcN71097;
+        } catch (\Throwable $jxN72271) {
+            $jcN72271 = \JR::caught($jxN72271);
+            if (($jcN72271 is \java\lang\Exception)) {
+                $e = $jcN72271;
             $error = 'Failed to View: ';
             if (($this->componentInterface !== null)) {
                 $error = (\JR::str($error) . \JR::s(\JR::getClass($this->componentInterface)->getName_0()));
@@ -72,7 +72,7 @@ class ViewHelper extends \java\lang\Object_ implements \org\allbinary\logic\visu
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71097;
+                throw $jxN72271;
             }
         }
     }

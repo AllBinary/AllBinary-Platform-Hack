@@ -87,7 +87,7 @@ class MotionRectanglesImageInputOutput extends \java\lang\Object_ implements \or
             $rectangle = $motionRectangle->getRectangle_0();
             $index = 0;
             for (; ($index < $this->NUMBER_OF_IMAGES); $index = \JR::i32($index + 1)) {
-                $bufferedImageGraphicsArray->a[$index]->setColor_1(\org\allbinary\media\image\comparison\motion\Color::$ORANGE);
+                $bufferedImageGraphicsArray->a[$index]->setColor_1(\java\awt\Color::$ORANGE);
                 $bufferedImageGraphicsArray->a[$index]->drawRect_4($rectangle->x, $rectangle->y, $rectangle->width, $rectangle->height);
             }
         }

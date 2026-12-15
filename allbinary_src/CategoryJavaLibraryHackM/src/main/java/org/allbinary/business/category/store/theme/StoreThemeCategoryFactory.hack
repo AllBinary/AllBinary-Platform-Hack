@@ -32,16 +32,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\root\store\theme\RootStoreThemeCategoryPropertiesFactory())->jinit_RootStoreThemeCategoryPropertiesFactory_1($this->transformInfoInterface);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_3($this->transformInfoInterface, $categoryPropertiesFactoryInterface, 0);
-        } catch (\Throwable $jxN71168) {
-            $jcN71168 = \JR::caught($jxN71168);
-            if (($jcN71168 is \java\lang\Exception)) {
-                $e = $jcN71168;
+        } catch (\Throwable $jxN72350) {
+            $jcN72350 = \JR::caught($jxN72350);
+            if (($jcN72350 is \java\lang\Exception)) {
+                $e = $jcN72350;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getRootInstance()', $e);
             }
             return null;
             } else {
-                throw $jxN71168;
+                throw $jxN72350;
             }
         }
     }
@@ -50,16 +50,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
             $level = \org\allbinary\business\category\CategoryUtil::getPathLevel_1($categoryAbPath);
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\root\store\theme\RootStoreThemeCategoryPropertiesFactory())->jinit_RootStoreThemeCategoryPropertiesFactory_2($this->transformInfoInterface, $categoryAbPath);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_3($this->transformInfoInterface, $categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN71493) {
-            $jcN71493 = \JR::caught($jxN71493);
-            if (($jcN71493 is \java\lang\Exception)) {
-                $e = $jcN71493;
+        } catch (\Throwable $jxN72675) {
+            $jcN72675 = \JR::caught($jxN72675);
+            if (($jcN72675 is \java\lang\Exception)) {
+                $e = $jcN72675;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getRootInstance(String)', $e);
             }
             return null;
             } else {
-                throw $jxN71493;
+                throw $jxN72675;
             }
         }
     }
@@ -69,16 +69,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
             $categoryPath = (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2(\org\allbinary\business\category\CategoryUtil::getNameFromNode_1($node), \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
             $level = \org\allbinary\business\category\CategoryUtil::getPathLevel_1($categoryPath);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_4($this->transformInfoInterface, $node, $categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN71900) {
-            $jcN71900 = \JR::caught($jxN71900);
-            if (($jcN71900 is \java\lang\Exception)) {
-                $e = $jcN71900;
+        } catch (\Throwable $jxN73082) {
+            $jcN73082 = \JR::caught($jxN73082);
+            if (($jcN73082 is \java\lang\Exception)) {
+                $e = $jcN73082;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getRootInstance(node)', $e);
             }
             return null;
             } else {
-                throw $jxN71900;
+                throw $jxN73082;
             }
         }
     }
@@ -86,16 +86,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryPath);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_3($this->transformInfoInterface, $categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN72404) {
-            $jcN72404 = \JR::caught($jxN72404);
-            if (($jcN72404 is \java\lang\Exception)) {
-                $e = $jcN72404;
+        } catch (\Throwable $jxN73586) {
+            $jcN73586 = \JR::caught($jxN73586);
+            if (($jcN73586 is \java\lang\Exception)) {
+                $e = $jcN73586;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN72404;
+                throw $jxN73586;
             }
         }
     }
@@ -103,16 +103,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryPath);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_4($this->transformInfoInterface, $rootCategoryInterface, $parentCategoryInterface, $categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN72763) {
-            $jcN72763 = \JR::caught($jxN72763);
-            if (($jcN72763 is \java\lang\Exception)) {
-                $e = $jcN72763;
+        } catch (\Throwable $jxN73945) {
+            $jcN73945 = \JR::caught($jxN73945);
+            if (($jcN73945 is \java\lang\Exception)) {
+                $e = $jcN73945;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(CategoryInterface, CategoryInterface , String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN72763;
+                throw $jxN73945;
             }
         }
     }
@@ -120,16 +120,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($node);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_3($this->transformInfoInterface, $categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN73148) {
-            $jcN73148 = \JR::caught($jxN73148);
-            if (($jcN73148 is \java\lang\Exception)) {
-                $e = $jcN73148;
+        } catch (\Throwable $jxN74330) {
+            $jcN74330 = \JR::caught($jxN74330);
+            if (($jcN74330 is \java\lang\Exception)) {
+                $e = $jcN74330;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(Node, int)', $e);
             }
             return null;
             } else {
-                throw $jxN73148;
+                throw $jxN74330;
             }
         }
     }
@@ -137,16 +137,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($node);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_4($this->transformInfoInterface, $rootCategoryInterface, $parentCategoryInterface, $categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN73503) {
-            $jcN73503 = \JR::caught($jxN73503);
-            if (($jcN73503 is \java\lang\Exception)) {
-                $e = $jcN73503;
+        } catch (\Throwable $jxN74685) {
+            $jcN74685 = \JR::caught($jxN74685);
+            if (($jcN74685 is \java\lang\Exception)) {
+                $e = $jcN74685;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(CategoryInterface, CategoryInterface, Node, int)', $e);
             }
             return null;
             } else {
-                throw $jxN73503;
+                throw $jxN74685;
             }
         }
     }
@@ -154,16 +154,16 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryPropertiesHashMap);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_3($this->transformInfoInterface, $categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN73884) {
-            $jcN73884 = \JR::caught($jxN73884);
-            if (($jcN73884 is \java\lang\Exception)) {
-                $e = $jcN73884;
+        } catch (\Throwable $jxN75066) {
+            $jcN75066 = \JR::caught($jxN75066);
+            if (($jcN75066 is \java\lang\Exception)) {
+                $e = $jcN75066;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             return null;
             } else {
-                throw $jxN73884;
+                throw $jxN75066;
             }
         }
     }
@@ -171,39 +171,39 @@ class StoreThemeCategoryFactory extends \java\lang\Object_ implements \org\allbi
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryPropertiesHashMap);
             return (new \org\allbinary\business\category\store\theme\StoreThemeCategory())->jinit_StoreThemeCategory_4($this->transformInfoInterface, $rootCategoryInterface, $parentCategoryInterface, $categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN74243) {
-            $jcN74243 = \JR::caught($jxN74243);
-            if (($jcN74243 is \java\lang\Exception)) {
-                $e = $jcN74243;
+        } catch (\Throwable $jxN75425) {
+            $jcN75425 = \JR::caught($jxN75425);
+            if (($jcN75425 is \java\lang\Exception)) {
+                $e = $jcN75425;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(CategoryInterface, CategoryInterface, HashMap)', $e);
             }
             return null;
             } else {
-                throw $jxN74243;
+                throw $jxN75425;
             }
         }
     }
     public function getInstance_2(dynamic $a1, int $a2): dynamic {
-        if (\JR::isStr($a1) && \JR::isInt($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && \JR::isInt($a2)) {
             return $this->getInstance_2_String_int($a1, $a2);
         }
-        if (\JR::isA($a1, 'Node') && \JR::isInt($a2)) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null) && \JR::isInt($a2)) {
             return $this->getInstance_2_Node_int($a1, $a2);
         }
-        if (\JR::isA($a1, 'HashMap') && \JR::isInt($a2)) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && \JR::isInt($a2)) {
             return $this->getInstance_2_HashMap_int($a1, $a2);
         }
         return $this->getInstance_2_String_int($a1, $a2);
     }
     public function getInstance_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isStr($a3)) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return $this->getInstance_3_CategoryInterface_CategoryInterface_String($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isA($a3, 'Node')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isA($a3, 'Node') || $a3 === null)) {
             return $this->getInstance_3_CategoryInterface_CategoryInterface_Node($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return $this->getInstance_3_CategoryInterface_CategoryInterface_HashMap($a1, $a2, $a3);
         }
         return $this->getInstance_3_CategoryInterface_CategoryInterface_String($a1, $a2, $a3);

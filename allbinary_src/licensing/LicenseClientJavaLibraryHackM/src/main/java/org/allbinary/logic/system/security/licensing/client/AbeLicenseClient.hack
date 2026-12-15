@@ -50,13 +50,13 @@ class AbeLicenseClient extends \java\lang\Object_ {
             }
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->GET);
             return $abeLicenseInterface;
-        } catch (\Throwable $jxN69355) {
-            $jcN69355 = \JR::caught($jxN69355);
-            if (($jcN69355 is \java\lang\Exception)) {
-                $e = $jcN69355;
+        } catch (\Throwable $jxN69388) {
+            $jcN69388 = \JR::caught($jxN69388);
+            if (($jcN69388 is \java\lang\Exception)) {
+                $e = $jcN69388;
             throw \JR::t($e);
             } else {
-                throw $jxN69355;
+                throw $jxN69388;
             }
         }
     }

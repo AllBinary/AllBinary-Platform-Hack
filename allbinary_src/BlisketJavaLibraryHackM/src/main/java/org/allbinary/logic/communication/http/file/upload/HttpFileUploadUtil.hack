@@ -79,10 +79,10 @@ class HttpFileUploadUtil extends \java\lang\Object_ {
         }
     }
     public static function log_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'FileItemStream')) {
+        if ((\JR::isA($a1, 'FileItemStream') || $a1 === null)) {
             self::log_1_FileItemStream($a1); return;
         }
-        if (\JR::isA($a1, 'FileItem')) {
+        if ((\JR::isA($a1, 'FileItem') || $a1 === null)) {
             self::log_1_FileItem($a1); return;
         }
         self::log_1_FileItemStream($a1); return;

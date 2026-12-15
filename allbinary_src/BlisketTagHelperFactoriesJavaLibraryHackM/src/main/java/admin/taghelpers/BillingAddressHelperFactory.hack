@@ -24,16 +24,16 @@ class BillingAddressHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\BillingAddressHelper())->jinit_BillingAddressHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN85844) {
-            $jcN85844 = \JR::caught($jxN85844);
-            if (($jcN85844 is \java\lang\Exception)) {
-                $e = $jcN85844;
+        } catch (\Throwable $jxN86828) {
+            $jcN86828 = \JR::caught($jxN86828);
+            if (($jcN86828 is \java\lang\Exception)) {
+                $e = $jcN86828;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN85844;
+                throw $jxN86828;
             }
         }
     }

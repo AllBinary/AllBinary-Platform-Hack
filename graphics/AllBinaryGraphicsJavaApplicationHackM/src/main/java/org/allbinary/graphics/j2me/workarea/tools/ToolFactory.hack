@@ -39,13 +39,13 @@ class ToolFactory extends \java\lang\Object_ {
         try {
             \org\allbinary\graphics\j2me\StatusFactory::getInstance_0()->setStatus_1((\JR::s($this->SELECTED_LABEL) . \JR::s($tool)));
             $this->tool = $tool;
-        } catch (\Throwable $jxN67925) {
-            $jcN67925 = \JR::caught($jxN67925);
-            if (($jcN67925 is \java\lang\Exception)) {
-                $e = $jcN67925;
+        } catch (\Throwable $jxN67942) {
+            $jcN67942 = \JR::caught($jxN67942);
+            if (($jcN67942 is \java\lang\Exception)) {
+                $e = $jcN67942;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setSelectionTool', $e);
             } else {
-                throw $jxN67925;
+                throw $jxN67942;
             }
         }
     }

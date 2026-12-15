@@ -32,16 +32,16 @@ class DeleteValidationStoreFrontView extends \views\admin\storefront\StoreFrontC
             }
             $this->newStoreFrontInterface = \org\allbinary\business\context\modules\storefront\StoreFrontFactory::getInstance_1($this->newStoreFrontInterface->getName_0());
             return $valid;
-        } catch (\Throwable $jxN71244) {
-            $jcN71244 = \JR::caught($jxN71244);
-            if (($jcN71244 is \java\lang\Exception)) {
-                $e = $jcN71244;
+        } catch (\Throwable $jxN72420) {
+            $jcN72420 = \JR::caught($jxN72420);
+            if (($jcN72420 is \java\lang\Exception)) {
+                $e = $jcN72420;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71244;
+                throw $jxN72420;
             }
         }
     }
@@ -55,16 +55,16 @@ class DeleteValidationStoreFrontView extends \views\admin\storefront\StoreFrontC
                 $stringBuffer->append_1((\JR::str($this->newStoreFrontInterface) . ' does not exist.<br>'));
             }
             return 'Unkown Error';
-        } catch (\Throwable $jxN71746) {
-            $jcN71746 = \JR::caught($jxN71746);
-            if (($jcN71746 is \java\lang\Exception)) {
-                $e = $jcN71746;
+        } catch (\Throwable $jxN72922) {
+            $jcN72922 = \JR::caught($jxN72922);
+            if (($jcN72922 is \java\lang\Exception)) {
+                $e = $jcN72922;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71746;
+                throw $jxN72922;
             }
         }
     }

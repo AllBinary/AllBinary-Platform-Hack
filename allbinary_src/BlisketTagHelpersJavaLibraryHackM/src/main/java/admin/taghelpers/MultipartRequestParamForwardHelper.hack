@@ -40,16 +40,16 @@ class MultipartRequestParamForwardHelper extends \java\lang\Object_ {
                 $stringBuffer->append_1($params);
                 $this->pageContext->forward_1($stringBuffer->toString_0());
             }
-        } catch (\Throwable $jxN70360) {
-            $jcN70360 = \JR::caught($jxN70360);
-            if (($jcN70360 is \java\lang\Exception)) {
-                $e = $jcN70360;
+        } catch (\Throwable $jxN70402) {
+            $jcN70402 = \JR::caught($jxN70402);
+            if (($jcN70402 is \java\lang\Exception)) {
+                $e = $jcN70402;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'forward()', $e);
             }
             } else {
-                throw $jxN70360;
+                throw $jxN70402;
             }
         }
     }

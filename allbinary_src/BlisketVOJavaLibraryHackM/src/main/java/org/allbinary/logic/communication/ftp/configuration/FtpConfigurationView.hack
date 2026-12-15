@@ -49,10 +49,10 @@ class FtpConfigurationView extends \java\lang\Object_ implements \org\allbinary\
         $this->ftpConfigurationInterface = $ftpConfigurationInterface;
     }
     public function jinit_FtpConfigurationView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_FtpConfigurationView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'FtpConfigurationInterface')) {
+        if ((\JR::isA($a1, 'FtpConfigurationInterface') || $a1 === null)) {
             return $this->jinit_FtpConfigurationView_1_FtpConfigurationInterface($a1);
         }
         return $this->jinit_FtpConfigurationView_1_Node($a1);

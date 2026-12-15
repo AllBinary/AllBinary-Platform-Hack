@@ -22,7 +22,7 @@ class PreGameSelectionGameInputProcessor extends \org\allbinary\canvas\Processor
     public function initFields_PreGameSelectionGameInputProcessor(): this {
         $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         $this->inputTimeHelper = (new \org\allbinary\time\TimeDelayHelper())->jinit_TimeDelayHelper_1(650);
-        $this->abRunnable = (new \org\allbinary\game\input\PreGameSelectionGameInputProcessor_PreGameSelectionRunnable())->jinit_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable_1($this);
+        $this->abRunnable = (new \org\allbinary\game\input\PreGameSelectionGameInputProcessor_PreGameSelectionRunnable())->jinit_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable_1($this, $this);
         return $this;
     }
     public function jinit_PreGameSelectionGameInputProcessor_4(dynamic $gameCanvas, dynamic $preGameSelectorPaintable, dynamic $nextGameState, int $lockedIndex): this {
@@ -81,6 +81,7 @@ class PreGameSelectionGameInputProcessor extends \org\allbinary\canvas\Processor
 }
 
 class PreGameSelectionGameInputProcessor_PreGameSelectionRunnable extends \org\allbinary\thread\ABRunnable {
+    public dynamic $jouter = null;
     public dynamic $inputProcessor = null;
     public static bool $jci_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable = false;
 
@@ -94,7 +95,8 @@ class PreGameSelectionGameInputProcessor_PreGameSelectionRunnable extends \org\a
     public function initFields_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable(): this {
         return $this;
     }
-        public function jinit_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable_1(dynamic $inputProcessor): this {
+        public function jinit_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable_1(dynamic $jouter, dynamic $inputProcessor): this {
+            $this->jouter = $jouter;
             $this->jinit_ABRunnable_0();
             $this->initFields_PreGameSelectionGameInputProcessor_PreGameSelectionRunnable();
             $this->inputProcessor = $inputProcessor;
@@ -107,16 +109,16 @@ class PreGameSelectionGameInputProcessor_PreGameSelectionRunnable extends \org\a
                 $this->inputProcessor->gameCanvas->setGameState_1($this->inputProcessor->nextGameState);
                 \org\allbinary\game\input\event\GameKeyEventHandler::getInstance_0()->removeListener_1($this->inputProcessor->getPlayerGameInput_0());
                 $this->setRunning_1(false);
-            } catch (\Throwable $jxN84317) {
-                $jcN84317 = \JR::caught($jxN84317);
-                if (($jcN84317 is \java\lang\Exception)) {
-                    $e = $jcN84317;
+            } catch (\Throwable $jxN84501) {
+                $jcN84501 = \JR::caught($jxN84501);
+                if (($jcN84501 is \java\lang\Exception)) {
+                    $e = $jcN84501;
                 $this->setRunning_1(false);
                 $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN84317;
+                    throw $jxN84501;
                 }
             }
         }

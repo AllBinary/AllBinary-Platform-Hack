@@ -120,13 +120,13 @@ class CreateIconImagesJPanel_CreateIconImagesJPanel_Anon_process_1 extends \java
                     }
                 }
                 \JS::repaint_0($this->jouter->getParent_0());
-            } catch (\Throwable $jxN74289) {
-                $jcN74289 = \JR::caught($jxN74289);
-                if (($jcN74289 is \java\lang\Exception)) {
-                    $e = $jcN74289;
+            } catch (\Throwable $jxN74339) {
+                $jcN74339 = \JR::caught($jxN74339);
+                if (($jcN74339 is \java\lang\Exception)) {
+                    $e = $jcN74339;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN74289;
+                    throw $jxN74339;
                 }
             }
         }

@@ -36,19 +36,19 @@ class BasketTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('isBasketEmpty', null);
             $emptyBoolean = $method->invoke_2($anyType, null);
             return \JN::booleanValue_0($emptyBoolean);
-        } catch (\Throwable $jxN70780) {
-            $jcN70780 = \JR::caught($jxN70780);
-            if (($jcN70780 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70780;
+        } catch (\Throwable $jxN70841) {
+            $jcN70841 = \JR::caught($jxN70841);
+            if (($jcN70841 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70841;
             throw \JR::t($e);
-            } else if (($jcN70780 is \java\lang\Exception)) {
-                $e = $jcN70780;
+            } else if (($jcN70841 is \java\lang\Exception)) {
+                $e = $jcN70841;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isBasketEmpty()', $e);
             }
             return true;
             } else {
-                throw $jxN70780;
+                throw $jxN70841;
             }
         }
     }
@@ -58,20 +58,20 @@ class BasketTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('addItemToBasket', null);
             $emptyBoolean = $method->invoke_2($anyType, null);
             return \JN::booleanValue_0($emptyBoolean);
-        } catch (\Throwable $jxN71252) {
-            $jcN71252 = \JR::caught($jxN71252);
-            if (($jcN71252 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71252;
+        } catch (\Throwable $jxN71313) {
+            $jcN71313 = \JR::caught($jxN71313);
+            if (($jcN71313 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71313;
             throw \JR::t($e);
-            } else if (($jcN71252 is \java\lang\Exception)) {
-                $e = $jcN71252;
+            } else if (($jcN71313 is \java\lang\Exception)) {
+                $e = $jcN71313;
             $error = 'Failed to add item from Basket';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'addItemToBasket()', $e);
             }
             return false;
             } else {
-                throw $jxN71252;
+                throw $jxN71313;
             }
         }
     }
@@ -81,20 +81,20 @@ class BasketTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('removeItemFromBasket', null);
             $emptyBoolean = $method->invoke_2($anyType, null);
             return \JN::booleanValue_0($emptyBoolean);
-        } catch (\Throwable $jxN71755) {
-            $jcN71755 = \JR::caught($jxN71755);
-            if (($jcN71755 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71755;
+        } catch (\Throwable $jxN71816) {
+            $jcN71816 = \JR::caught($jxN71816);
+            if (($jcN71816 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71816;
             throw \JR::t($e);
-            } else if (($jcN71755 is \java\lang\Exception)) {
-                $e = $jcN71755;
+            } else if (($jcN71816 is \java\lang\Exception)) {
+                $e = $jcN71816;
             $error = 'Failed to remove item from Basket';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'removeItemFromBasket()', $e);
             }
             return false;
             } else {
-                throw $jxN71755;
+                throw $jxN71816;
             }
         }
     }
@@ -104,20 +104,20 @@ class BasketTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('adjustBasket', null);
             $emptyBoolean = $method->invoke_2($anyType, null);
             return \JN::booleanValue_0($emptyBoolean);
-        } catch (\Throwable $jxN72258) {
-            $jcN72258 = \JR::caught($jxN72258);
-            if (($jcN72258 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN72258;
+        } catch (\Throwable $jxN72319) {
+            $jcN72319 = \JR::caught($jxN72319);
+            if (($jcN72319 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN72319;
             throw \JR::t($e);
-            } else if (($jcN72258 is \java\lang\Exception)) {
-                $e = $jcN72258;
+            } else if (($jcN72319 is \java\lang\Exception)) {
+                $e = $jcN72319;
             $error = 'Failed to Adjust Basket';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'adjustBasket()', $e);
             }
             return false;
             } else {
-                throw $jxN72258;
+                throw $jxN72319;
             }
         }
     }
@@ -143,18 +143,18 @@ class BasketTag extends \tags\CustomTagSupport {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN72761) {
-            $jcN72761 = \JR::caught($jxN72761);
-            if (($jcN72761 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN72761;
+        } catch (\Throwable $jxN72822) {
+            $jcN72822 = \JR::caught($jxN72822);
+            if (($jcN72822 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN72822;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN72761 is \java\lang\Exception)) {
-                $e = $jcN72761;
+            } else if (($jcN72822 is \java\lang\Exception)) {
+                $e = $jcN72822;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN72761;
+                throw $jxN72822;
             }
         }
     }

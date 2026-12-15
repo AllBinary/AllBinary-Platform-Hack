@@ -66,14 +66,14 @@ class InputAutomationModuleConfiguration extends \java\lang\Object_ {
             $this->logUtil->putF_3(('Name: ' . \JR::s($this->getName_0())), $this, $this->commonStrings->INIT);
             $this->logUtil->putF_3(('ClassName: ' . \JR::s($this->className)), $this, $this->commonStrings->INIT);
             $this->setInputAutomationModuleInterface_1(\org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_0()->getInstance_2($abeClientInformation, $this->getClassName_0()));
-        } catch (\Throwable $jxN70737) {
-            $jcN70737 = \JR::caught($jxN70737);
-            if (($jcN70737 is \java\lang\Exception)) {
-                $e = $jcN70737;
+        } catch (\Throwable $jxN71906) {
+            $jcN71906 = \JR::caught($jxN71906);
+            if (($jcN71906 is \java\lang\Exception)) {
+                $e = $jcN71906;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN70737;
+                throw $jxN71906;
             }
         }
     }

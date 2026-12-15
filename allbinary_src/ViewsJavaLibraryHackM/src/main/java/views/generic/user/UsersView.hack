@@ -37,16 +37,16 @@ class UsersView extends \views\business\context\modules\storefront\HttpStoreComp
                 }
             }
             return $usersNode;
-        } catch (\Throwable $jxN73415) {
-            $jcN73415 = \JR::caught($jxN73415);
-            if (($jcN73415 is \java\lang\Exception)) {
-                $e = $jcN73415;
+        } catch (\Throwable $jxN73424) {
+            $jcN73424 = \JR::caught($jxN73424);
+            if (($jcN73424 is \java\lang\Exception)) {
+                $e = $jcN73424;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN73415;
+                throw $jxN73424;
             }
         }
     }
@@ -57,16 +57,16 @@ class UsersView extends \views\business\context\modules\storefront\HttpStoreComp
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN74130) {
-            $jcN74130 = \JR::caught($jxN74130);
-            if (($jcN74130 is \java\lang\Exception)) {
-                $e = $jcN74130;
+        } catch (\Throwable $jxN74139) {
+            $jcN74139 = \JR::caught($jxN74139);
+            if (($jcN74139 is \java\lang\Exception)) {
+                $e = $jcN74139;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74130;
+                throw $jxN74139;
             }
         }
     }

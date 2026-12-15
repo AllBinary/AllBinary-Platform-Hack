@@ -29,16 +29,16 @@ class MetaView extends \views\business\context\modules\storefront\HttpStoreCompo
     public function toXmlNode_1(dynamic $document): dynamic {
         try {
             return $this->metasValidation->toXmlNode_1($document);
-        } catch (\Throwable $jxN70787) {
-            $jcN70787 = \JR::caught($jxN70787);
-            if (($jcN70787 is \java\lang\Exception)) {
-                $e = $jcN70787;
+        } catch (\Throwable $jxN71961) {
+            $jcN71961 = \JR::caught($jxN71961);
+            if (($jcN71961 is \java\lang\Exception)) {
+                $e = $jcN71961;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70787;
+                throw $jxN71961;
             }
         }
     }
@@ -46,16 +46,16 @@ class MetaView extends \views\business\context\modules\storefront\HttpStoreCompo
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN71059) {
-            $jcN71059 = \JR::caught($jxN71059);
-            if (($jcN71059 is \java\lang\Exception)) {
-                $e = $jcN71059;
+        } catch (\Throwable $jxN72233) {
+            $jcN72233 = \JR::caught($jxN72233);
+            if (($jcN72233 is \java\lang\Exception)) {
+                $e = $jcN72233;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71059;
+                throw $jxN72233;
             }
         }
     }

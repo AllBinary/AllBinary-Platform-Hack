@@ -38,22 +38,22 @@ class ScoreComparator extends \java\lang\Object_ implements \javax\microedition\
             $inputStreamTwo->readUTF_0();
             $scoreOne = $inputStreamOne->readLong_0();
             $scoreTwo = $inputStreamTwo->readLong_0();
-        } catch (\Throwable $jxN69727) {
-            $jcN69727 = \JR::caught($jxN69727);
-            if (($jcN69727 is \java\io\EOFException)) {
-                $e = $jcN69727;
+        } catch (\Throwable $jxN69751) {
+            $jcN69751 = \JR::caught($jxN69751);
+            if (($jcN69751 is \java\io\EOFException)) {
+                $e = $jcN69751;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'compare', $e);
-            } else if (($jcN69727 is \java\io\IOException)) {
-                $e = $jcN69727;
+            } else if (($jcN69751 is \java\io\IOException)) {
+                $e = $jcN69751;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'compare', $e);
-            } else if (($jcN69727 is \java\lang\Exception)) {
-                $e = $jcN69727;
+            } else if (($jcN69751 is \java\lang\Exception)) {
+                $e = $jcN69751;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'compare', $e);
             } else {
-                throw $jxN69727;
+                throw $jxN69751;
             }
         }
         if ($this->isHighestBest) {

@@ -52,10 +52,10 @@ class UserEmailConfigurationView extends \java\lang\Object_ implements \org\allb
         return $node;
     }
     public function jinit_UserEmailConfigurationView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_UserEmailConfigurationView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'UserEmailConfigurationInterface')) {
+        if ((\JR::isA($a1, 'UserEmailConfigurationInterface') || $a1 === null)) {
             return $this->jinit_UserEmailConfigurationView_1_UserEmailConfigurationInterface($a1);
         }
         return $this->jinit_UserEmailConfigurationView_1_Node($a1);

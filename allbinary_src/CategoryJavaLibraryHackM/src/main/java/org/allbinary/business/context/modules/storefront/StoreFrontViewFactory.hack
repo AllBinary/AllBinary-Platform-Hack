@@ -26,17 +26,17 @@ class StoreFrontViewFactory extends \java\lang\Object_ {
         try {
             $storeFronts = \org\allbinary\data\tables\context\module\storefronts\StoreFrontsEntityFactory::getInstance_0()->getStoreFrontsEntityInstance_0();
             return (new \org\allbinary\business\context\modules\storefront\StoreFrontView())->jinit_StoreFrontView_1($storeFronts->getStoreFrontInterface_1($storeName));
-        } catch (\Throwable $jxN72532) {
-            $jcN72532 = \JR::caught($jxN72532);
-            if (($jcN72532 is \java\lang\Exception)) {
-                $e = $jcN72532;
+        } catch (\Throwable $jxN72691) {
+            $jcN72691 = \JR::caught($jxN72691);
+            if (($jcN72691 is \java\lang\Exception)) {
+                $e = $jcN72691;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'StoreFrontFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN72532;
+                throw $jxN72691;
             }
         }
     }

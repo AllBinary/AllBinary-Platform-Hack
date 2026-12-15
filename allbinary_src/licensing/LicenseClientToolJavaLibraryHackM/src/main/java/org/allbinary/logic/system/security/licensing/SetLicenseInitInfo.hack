@@ -52,14 +52,14 @@ class SetLicenseInitInfo extends \java\lang\Object_ {
             }
             \org\allbinary\business\init\LicenseInitInfoUtil::getInstance_0()->write_1($licenseInitInfo);
             \org\allbinary\business\init\LicenseInitInfoUtil::getInstance_0()->read_0();
-        } catch (\Throwable $jxN69162) {
-            $jcN69162 = \JR::caught($jxN69162);
-            if (($jcN69162 is \java\lang\Exception)) {
-                $e = $jcN69162;
+        } catch (\Throwable $jxN70846) {
+            $jcN70846 = \JR::caught($jxN70846);
+            if (($jcN70846 is \java\lang\Exception)) {
+                $e = $jcN70846;
             \java\lang\System::$out->print_1(('Error: ' . \JR::str($e)));
             $e->printStackTrace_0();
             } else {
-                throw $jxN69162;
+                throw $jxN70846;
             }
         }
     }

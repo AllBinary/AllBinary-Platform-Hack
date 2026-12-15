@@ -60,14 +60,14 @@ class RotateJDialog extends \javax\swing\JDialog {
             $this->hashMap->put_2(\java\lang\Integer::valueOf_1(1), \java\lang\Integer::valueOf_1($this->totalRotationJTextField->getText_0()));
             ($this->getParent_0())->onHashMap_1($this->hashMap);
             $this->setVisible_1(false);
-        } catch (\Throwable $jxN78991) {
-            $jcN78991 = \JR::caught($jxN78991);
-            if (($jcN78991 is \java\lang\Exception)) {
-                $e = $jcN78991;
+        } catch (\Throwable $jxN79193) {
+            $jcN79193 = \JR::caught($jxN79193);
+            if (($jcN79193 is \java\lang\Exception)) {
+                $e = $jcN79193;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->putF_3($commonStrings->EXCEPTION, $this, 'jButton1ActionPerformed');
             } else {
-                throw $jxN78991;
+                throw $jxN79193;
             }
         }
     }

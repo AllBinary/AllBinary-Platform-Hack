@@ -38,14 +38,14 @@ class GameKeyCompleteMotionGestureInputEvent extends \org\allbinary\game\input\C
         try {
             $this->setGameKey_1($this->inputToGameKeyMapping->getInstance_1($this->getMotionGestureInput_0()->getId_0()));
             $this->setGameKeyEvent_1($this->gameKeyEventFactory->getInstanceForInput_2($this, $this->getGameKey_0()));
-        } catch (\Throwable $jxN68482) {
-            $jcN68482 = \JR::caught($jxN68482);
-            if (($jcN68482 is \java\lang\Exception)) {
-                $e = $jcN68482;
+        } catch (\Throwable $jxN68509) {
+            $jcN68509 = \JR::caught($jxN68509);
+            if (($jcN68509 is \java\lang\Exception)) {
+                $e = $jcN68509;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->UPDATE, $e);
             } else {
-                throw $jxN68482;
+                throw $jxN68509;
             }
         }
     }

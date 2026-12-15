@@ -54,12 +54,12 @@ class LogUtil extends \java\lang\Object_ {
             } else {
                 $this->logger->log_2(\java\util\logging\Level::$INFO, $message);
             }
-        } catch (\Throwable $jxN70067) {
-            $jcN70067 = \JR::caught($jxN70067);
-            if (($jcN70067 is \java\lang\Exception)) {
-                $e = $jcN70067;
+        } catch (\Throwable $jxN70093) {
+            $jcN70093 = \JR::caught($jxN70093);
+            if (($jcN70093 is \java\lang\Exception)) {
+                $e = $jcN70093;
             } else {
-                throw $jxN70067;
+                throw $jxN70093;
             }
         }
     }
@@ -71,12 +71,12 @@ class LogUtil extends \java\lang\Object_ {
             } else {
                 $this->logger->log_2(\java\util\logging\Level::$INFO, $message);
             }
-        } catch (\Throwable $jxN70637) {
-            $jcN70637 = \JR::caught($jxN70637);
-            if (($jcN70637 is \java\lang\Exception)) {
-                $e = $jcN70637;
+        } catch (\Throwable $jxN70663) {
+            $jcN70663 = \JR::caught($jxN70663);
+            if (($jcN70663 is \java\lang\Exception)) {
+                $e = $jcN70663;
             } else {
-                throw $jxN70637;
+                throw $jxN70663;
             }
         }
     }

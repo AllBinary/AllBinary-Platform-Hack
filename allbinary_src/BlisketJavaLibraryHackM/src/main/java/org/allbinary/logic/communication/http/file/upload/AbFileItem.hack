@@ -53,16 +53,16 @@ class AbFileItem extends \java\lang\Object_ implements \org\apache\commons\fileu
     public function getString_0(): dynamic {
         try {
             return \org\apache\commons\fileupload\FileItemUtil::getInstance_0()->getString_1($this->byteArray);
-        } catch (\Throwable $jxN72069) {
-            $jcN72069 = \JR::caught($jxN72069);
-            if (($jcN72069 is \java\lang\Exception)) {
-                $e = $jcN72069;
+        } catch (\Throwable $jxN72108) {
+            $jcN72108 = \JR::caught($jxN72108);
+            if (($jcN72108 is \java\lang\Exception)) {
+                $e = $jcN72108;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->HTTPERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getString', $e);
             }
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             } else {
-                throw $jxN72069;
+                throw $jxN72108;
             }
         }
     }
@@ -100,10 +100,10 @@ class AbFileItem extends \java\lang\Object_ implements \org\apache\commons\fileu
         throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_1($this->commonStrings->NOT_IMPLEMENTED));
     }
     public function write_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'File')) {
+        if ((\JR::isA($a1, 'File') || $a1 === null)) {
             $this->write_1_File($a1); return;
         }
-        if (\JR::isA($a1, 'AbFile')) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null)) {
             $this->write_1_AbFile($a1); return;
         }
         $this->write_1_File($a1); return;

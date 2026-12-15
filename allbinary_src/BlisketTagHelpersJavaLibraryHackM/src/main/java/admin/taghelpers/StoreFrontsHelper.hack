@@ -34,17 +34,17 @@ class StoreFrontsHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN70764) {
-            $jcN70764 = \JR::caught($jxN70764);
-            if (($jcN70764 is \java\lang\Exception)) {
-                $e = $jcN70764;
+        } catch (\Throwable $jxN70807) {
+            $jcN70807 = \JR::caught($jxN70807);
+            if (($jcN70807 is \java\lang\Exception)) {
+                $e = $jcN70807;
             $error = 'Failed to drop storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN70764;
+                throw $jxN70807;
             }
         }
     }
@@ -55,17 +55,17 @@ class StoreFrontsHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN71206) {
-            $jcN71206 = \JR::caught($jxN71206);
-            if (($jcN71206 is \java\lang\Exception)) {
-                $e = $jcN71206;
+        } catch (\Throwable $jxN71249) {
+            $jcN71249 = \JR::caught($jxN71249);
+            if (($jcN71249 is \java\lang\Exception)) {
+                $e = $jcN71249;
             $error = 'Failed to create new storefronts table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN71206;
+                throw $jxN71249;
             }
         }
     }
@@ -77,17 +77,17 @@ class StoreFrontsHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN71615) {
-            $jcN71615 = \JR::caught($jxN71615);
-            if (($jcN71615 is \java\lang\Exception)) {
-                $e = $jcN71615;
+        } catch (\Throwable $jxN71658) {
+            $jcN71658 = \JR::caught($jxN71658);
+            if (($jcN71658 is \java\lang\Exception)) {
+                $e = $jcN71658;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN71615;
+                throw $jxN71658;
             }
         }
     }
@@ -99,17 +99,17 @@ class StoreFrontsHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN72099) {
-            $jcN72099 = \JR::caught($jxN72099);
-            if (($jcN72099 is \java\lang\Exception)) {
-                $e = $jcN72099;
+        } catch (\Throwable $jxN72142) {
+            $jcN72142 = \JR::caught($jxN72142);
+            if (($jcN72142 is \java\lang\Exception)) {
+                $e = $jcN72142;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN72099;
+                throw $jxN72142;
             }
         }
     }
@@ -130,17 +130,17 @@ class StoreFrontsHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'generateSelect()');
             }
             return $success;
-        } catch (\Throwable $jxN72706) {
-            $jcN72706 = \JR::caught($jxN72706);
-            if (($jcN72706 is \java\lang\Exception)) {
-                $e = $jcN72706;
+        } catch (\Throwable $jxN72749) {
+            $jcN72749 = \JR::caught($jxN72749);
+            if (($jcN72749 is \java\lang\Exception)) {
+                $e = $jcN72749;
             $error = 'Failed to generate storefronts select';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateSelect()', $e);
             }
             return $error;
             } else {
-                throw $jxN72706;
+                throw $jxN72749;
             }
         }
     }

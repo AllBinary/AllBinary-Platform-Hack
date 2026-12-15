@@ -43,16 +43,16 @@ class AbSqlTable extends \org\allbinary\logic\communication\sql\AbSqlBasic {
                 $this->logUtil->putF_3((((\JR::s($this->TABLE_CREATION_SUCCESS) . \JR::s($this->tableName)) . ' with statement: ') . \JR::s($data)), $this, $this->METHOD_CREATED_TABLE);
             }
             return (\JR::s($this->tableName) . \JR::s($this->sqlStrings->CREATE_RETURN));
-        } catch (\Throwable $jxN70953) {
-            $jcN70953 = \JR::caught($jxN70953);
-            if (($jcN70953 is \java\lang\Exception)) {
-                $e = $jcN70953;
+        } catch (\Throwable $jxN70994) {
+            $jcN70994 = \JR::caught($jxN70994);
+            if (($jcN70994 is \java\lang\Exception)) {
+                $e = $jcN70994;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4(((('Table Creation Failed: ' . \JR::s($this->tableName)) . ' with statement: ') . \JR::s($data)), $this, $this->METHOD_CREATED_TABLE, $e);
             }
             return (('Failed to Create ' . \JR::s($this->tableName)) . ' table.');
             } else {
-                throw $jxN70953;
+                throw $jxN70994;
             }
         }
     }
@@ -64,16 +64,16 @@ class AbSqlTable extends \org\allbinary\logic\communication\sql\AbSqlBasic {
                 $this->logUtil->putF_3((\JR::str($this->SUCCESS_SQL_STATEMENT) . \JR::s($sqlStatement)), $this, $this->METHOD_DROP_TABLE);
             }
             return (\JR::s($this->tableName) . \JR::s($this->DROPPED_SUCCESS));
-        } catch (\Throwable $jxN71513) {
-            $jcN71513 = \JR::caught($jxN71513);
-            if (($jcN71513 is \java\lang\Exception)) {
-                $e = $jcN71513;
+        } catch (\Throwable $jxN71554) {
+            $jcN71554 = \JR::caught($jxN71554);
+            if (($jcN71554 is \java\lang\Exception)) {
+                $e = $jcN71554;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4((\JR::str($this->FAILED_SQL_STATEMENT) . \JR::s($sqlStatement)), $this, $this->METHOD_DROP_TABLE, $e);
             }
             return (('Failed to Drop ' . \JR::s($this->tableName)) . ' table.');
             } else {
-                throw $jxN71513;
+                throw $jxN71554;
             }
         }
     }

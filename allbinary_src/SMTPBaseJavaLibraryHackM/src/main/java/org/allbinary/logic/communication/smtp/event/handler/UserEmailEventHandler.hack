@@ -52,10 +52,10 @@ class UserEmailEventHandler extends \java\lang\Object_ {
         }
     }
     public function addListener_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'BasicArrayList')) {
+        if ((\JR::isA($a1, 'BasicArrayList') || $a1 === null)) {
             $this->addListener_1_BasicArrayList($a1); return;
         }
-        if (\JR::isA($a1, 'UserEmailEventListenerInterface')) {
+        if ((\JR::isA($a1, 'UserEmailEventListenerInterface') || $a1 === null)) {
             $this->addListener_1_UserEmailEventListenerInterface($a1); return;
         }
         $this->addListener_1_BasicArrayList($a1); return;

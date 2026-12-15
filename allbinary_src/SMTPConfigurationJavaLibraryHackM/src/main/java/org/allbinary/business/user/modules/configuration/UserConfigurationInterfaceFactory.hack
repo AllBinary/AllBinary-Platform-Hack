@@ -34,10 +34,10 @@ class UserConfigurationInterfaceFactory extends \java\lang\Object_ {
         return (new \org\allbinary\business\user\modules\configuration\UserConfiguration())->jinit_UserConfiguration_0();
     }
     public static function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return self::getInstance_1_Document($a1);
         }
-        if (\JR::isA($a1, 'UserRole')) {
+        if ((\JR::isA($a1, 'UserRole') || $a1 === null)) {
             return self::getInstance_1_UserRole($a1);
         }
         return self::getInstance_1_Document($a1);

@@ -30,16 +30,16 @@ class UniqueIdGenerator extends \java\lang\Object_ implements \org\allbinary\dat
             $this->newFile->createNewFile_0();
             $idData = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($this->newFile);
             $idData->writeLong_1($value);
-        } catch (\Throwable $jxN72763) {
-            $jcN72763 = \JR::caught($jxN72763);
-            if (($jcN72763 is \java\lang\Exception)) {
-                $e = $jcN72763;
+        } catch (\Throwable $jxN72818) {
+            $jcN72818 = \JR::caught($jxN72818);
+            if (($jcN72818 is \java\lang\Exception)) {
+                $e = $jcN72818;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'initialize', $e);
             }
             } else {
-                throw $jxN72763;
+                throw $jxN72818;
             }
         }
     }
@@ -58,17 +58,17 @@ class UniqueIdGenerator extends \java\lang\Object_ implements \org\allbinary\dat
             $idOutData->writeLong_1(\JR::ladd($this->id, 1));
             $idLong = \JR::box('Long', $this->id);
             return \JN::toString_0($idLong);
-        } catch (\Throwable $jxN73352) {
-            $jcN73352 = \JR::caught($jxN73352);
-            if (($jcN73352 is \java\lang\Exception)) {
-                $e = $jcN73352;
+        } catch (\Throwable $jxN73407) {
+            $jcN73407 = \JR::caught($jxN73407);
+            if (($jcN73407 is \java\lang\Exception)) {
+                $e = $jcN73407;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getNext', $e);
             }
             return 'Error';
             } else {
-                throw $jxN73352;
+                throw $jxN73407;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($idData);

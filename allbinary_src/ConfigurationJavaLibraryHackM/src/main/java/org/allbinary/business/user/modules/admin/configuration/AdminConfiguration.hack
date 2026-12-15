@@ -56,10 +56,10 @@ class AdminConfiguration extends \java\lang\Object_ implements \org\allbinary\bu
         $this->contextConfigurationInterface = $contextConfigurationInterface;
     }
     public function jinit_AdminConfiguration_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_AdminConfiguration_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_AdminConfiguration_1_HashMap($a1);
         }
         return $this->jinit_AdminConfiguration_1_HttpServletRequest($a1);

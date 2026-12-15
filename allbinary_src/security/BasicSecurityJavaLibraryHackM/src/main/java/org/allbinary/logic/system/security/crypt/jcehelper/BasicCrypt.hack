@@ -23,14 +23,14 @@ class BasicCrypt extends \java\lang\Object_ implements \org\allbinary\init\crypt
         $key = \org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY;
         try {
             $key = \org\allbinary\TsUtil::getInstance_0()->getByteArray_1($keyAsString);
-        } catch (\Throwable $jxN67036) {
-            $jcN67036 = \JR::caught($jxN67036);
-            if (($jcN67036 is \java\lang\Exception)) {
-                $e = $jcN67036;
+        } catch (\Throwable $jxN67050) {
+            $jcN67050 = \JR::caught($jxN67050);
+            if (($jcN67050 is \java\lang\Exception)) {
+                $e = $jcN67050;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, 'AbCrypt(alg,key)', $e);
             } else {
-                throw $jxN67036;
+                throw $jxN67050;
             }
         }
         $this->key = $key;
@@ -39,28 +39,28 @@ class BasicCrypt extends \java\lang\Object_ implements \org\allbinary\init\crypt
     public function encrypt_1(dynamic $array): dynamic {
         try {
             return $this->mutilate_1($array);
-        } catch (\Throwable $jxN67309) {
-            $jcN67309 = \JR::caught($jxN67309);
-            if (($jcN67309 is \java\lang\Exception)) {
-                $e = $jcN67309;
+        } catch (\Throwable $jxN67323) {
+            $jcN67323 = \JR::caught($jxN67323);
+            if (($jcN67323 is \java\lang\Exception)) {
+                $e = $jcN67323;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('Encrypt Failed', $this, 'encrypt', $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY;
             } else {
-                throw $jxN67309;
+                throw $jxN67323;
             }
         }
     }
     public function decrypt_1(dynamic $array): dynamic {
         try {
             return $this->mutilate_1($array);
-        } catch (\Throwable $jxN67526) {
-            $jcN67526 = \JR::caught($jxN67526);
-            if (($jcN67526 is \java\lang\Exception)) {
-                $e = $jcN67526;
+        } catch (\Throwable $jxN67540) {
+            $jcN67540 = \JR::caught($jxN67540);
+            if (($jcN67540 is \java\lang\Exception)) {
+                $e = $jcN67540;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('decrypt Failed', $this, 'decrypt', $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY;
             } else {
-                throw $jxN67526;
+                throw $jxN67540;
             }
         }
     }

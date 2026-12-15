@@ -30,15 +30,15 @@ class AdvertisementCampaignInternalEntity extends \org\allbinary\logic\communica
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN73636) {
-            $jcN73636 = \JR::caught($jxN73636);
-            if (($jcN73636 is \java\lang\Exception)) {
-                $e = $jcN73636;
+        } catch (\Throwable $jxN73711) {
+            $jcN73711 = \JR::caught($jxN73711);
+            if (($jcN73711 is \java\lang\Exception)) {
+                $e = $jcN73711;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN73636;
+                throw $jxN73711;
             }
         }
     }

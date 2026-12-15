@@ -92,13 +92,13 @@ class ImageModifierUtil extends \java\lang\Object_ {
             $graphics = $image2->getGraphics_0();
             $graphics->drawImage_4($image, 0, 0, \org\allbinary\graphics\Anchor::$TOP_LEFT);
             $imageArray->a[$index] = $image2;
-        } catch (\Throwable $jxN80624) {
-            $jcN80624 = \JR::caught($jxN80624);
-            if (($jcN80624 is \java\lang\Exception)) {
-                $e = $jcN80624;
+        } catch (\Throwable $jxN80791) {
+            $jcN80791 = \JR::caught($jxN80791);
+            if (($jcN80791 is \java\lang\Exception)) {
+                $e = $jcN80791;
             $this->logUtil->putF_3((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s($this->resourceCallbackStrings->DONE)), $this, $this->resourceCallbackStrings->HANDLE_IMAGE);
             } else {
-                throw $jxN80624;
+                throw $jxN80791;
             }
         }
     }

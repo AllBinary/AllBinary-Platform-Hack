@@ -24,16 +24,16 @@ class BasketRequestHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\BasketRequestHelper())->jinit_BasketRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69446) {
-            $jcN69446 = \JR::caught($jxN69446);
-            if (($jcN69446 is \java\lang\Exception)) {
-                $e = $jcN69446;
+        } catch (\Throwable $jxN69477) {
+            $jcN69477 = \JR::caught($jxN69477);
+            if (($jcN69477 is \java\lang\Exception)) {
+                $e = $jcN69477;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69446;
+                throw $jxN69477;
             }
         }
     }

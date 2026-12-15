@@ -28,10 +28,10 @@ class AuthenticationRequestHelperFactory extends \java\lang\Object_ implements \
         return \admin\taghelpers\HelperFactory::getInstance_4(self::$FACTORYNAME, self::$CLASSNAME, $hashMap, $httpServletRequest);
     }
     public function getInstance_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'PageContext')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'PageContext') || $a2 === null)) {
             return $this->getInstance_2_HashMap_PageContext($a1, $a2);
         }
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'HttpServletRequest') || $a2 === null)) {
             return $this->getInstance_2_HashMap_HttpServletRequest($a1, $a2);
         }
         return $this->getInstance_2_HashMap_PageContext($a1, $a2);

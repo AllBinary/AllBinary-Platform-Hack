@@ -41,13 +41,13 @@ class BasicHighScoresFactory extends \org\allbinary\game\score\HighScoresBase {
         try {
             $this->highScoresArray->a[0] = \org\allbinary\game\score\RecordStoreHighScores::getInstance_6($this->abeClientInformation, $gameInfo, $this->TOP, $this->PERSONAL_HIGH_SCORES, $this->SCORES, (new \org\allbinary\game\score\ScoreComparator())->jinit_ScoreComparator_1(true));
             $highScoresResultsListener->setHighScoresArray_1($this->highScoresArray);
-        } catch (\Throwable $jxN69723) {
-            $jcN69723 = \JR::caught($jxN69723);
-            if (($jcN69723 is \java\lang\Exception)) {
-                $e = $jcN69723;
+        } catch (\Throwable $jxN69762) {
+            $jcN69762 = \JR::caught($jxN69762);
+            if (($jcN69762 is \java\lang\Exception)) {
+                $e = $jcN69762;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->FETCH, $e);
             } else {
-                throw $jxN69723;
+                throw $jxN69762;
             }
         }
     }

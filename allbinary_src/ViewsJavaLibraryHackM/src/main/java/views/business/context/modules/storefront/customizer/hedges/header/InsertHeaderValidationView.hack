@@ -41,16 +41,16 @@ class InsertHeaderValidationView extends \views\business\context\modules\storefr
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this);
             }
             return $isValid;
-        } catch (\Throwable $jxN72719) {
-            $jcN72719 = \JR::caught($jxN72719);
-            if (($jcN72719 is \java\lang\Exception)) {
-                $e = $jcN72719;
+        } catch (\Throwable $jxN73909) {
+            $jcN73909 = \JR::caught($jxN73909);
+            if (($jcN73909 is \java\lang\Exception)) {
+                $e = $jcN73909;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN72719;
+                throw $jxN73909;
             }
         }
     }
@@ -59,16 +59,16 @@ class InsertHeaderValidationView extends \views\business\context\modules\storefr
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->heading->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73207) {
-            $jcN73207 = \JR::caught($jxN73207);
-            if (($jcN73207 is \java\lang\Exception)) {
-                $e = $jcN73207;
+        } catch (\Throwable $jxN74397) {
+            $jcN74397 = \JR::caught($jxN74397);
+            if (($jcN74397 is \java\lang\Exception)) {
+                $e = $jcN74397;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN73207;
+                throw $jxN74397;
             }
         }
     }

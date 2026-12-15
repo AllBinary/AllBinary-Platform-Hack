@@ -32,15 +32,15 @@ class AdvertisementsEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN73469) {
-            $jcN73469 = \JR::caught($jxN73469);
-            if (($jcN73469 is \java\lang\Exception)) {
-                $e = $jcN73469;
+        } catch (\Throwable $jxN73544) {
+            $jcN73544 = \JR::caught($jxN73544);
+            if (($jcN73544 is \java\lang\Exception)) {
+                $e = $jcN73544;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN73469;
+                throw $jxN73544;
             }
         }
     }

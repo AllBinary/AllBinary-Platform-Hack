@@ -25,14 +25,14 @@ class AbBasicCrypt extends \java\lang\Object_ implements \org\allbinary\init\cry
             $this->algorithm = $algorithm;
             $this->key = \JS::getBytes_0($key);
             $this->init_0();
-        } catch (\Throwable $jxN66771) {
-            $jcN66771 = \JR::caught($jxN66771);
-            if (($jcN66771 is \java\lang\Exception)) {
-                $e = $jcN66771;
+        } catch (\Throwable $jxN66780) {
+            $jcN66780 = \JR::caught($jxN66780);
+            if (($jcN66780 is \java\lang\Exception)) {
+                $e = $jcN66780;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, 'AbCrypt(alg,key)', $e);
             } else {
-                throw $jxN66771;
+                throw $jxN66780;
             }
         }
         return $this;
@@ -45,14 +45,14 @@ class AbBasicCrypt extends \java\lang\Object_ implements \org\allbinary\init\cry
             $keyFactory = \javax\crypto\SecretKeyFactory::getInstance_1($this->algorithm);
             $this->secretKey = $keyFactory->generateSecret_1($keySpec);
             $this->cipher = \javax\crypto\Cipher::getInstance_1($this->algorithm);
-        } catch (\Throwable $jxN67060) {
-            $jcN67060 = \JR::caught($jxN67060);
-            if (($jcN67060 is \java\lang\Exception)) {
-                $e = $jcN67060;
+        } catch (\Throwable $jxN67069) {
+            $jcN67069 = \JR::caught($jxN67069);
+            if (($jcN67069 is \java\lang\Exception)) {
+                $e = $jcN67069;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('init Failed', $this, $commonStrings->INIT, $e);
             } else {
-                throw $jxN67060;
+                throw $jxN67069;
             }
         }
     }
@@ -72,14 +72,14 @@ class AbBasicCrypt extends \java\lang\Object_ implements \org\allbinary\init\cry
                 $result->a[\JR::i32($index + \JR::alen($ivArray))] = $encrypted->a[$index];
             }
             return $result;
-        } catch (\Throwable $jxN67536) {
-            $jcN67536 = \JR::caught($jxN67536);
-            if (($jcN67536 is \java\lang\Exception)) {
-                $e = $jcN67536;
+        } catch (\Throwable $jxN67545) {
+            $jcN67545 = \JR::caught($jxN67545);
+            if (($jcN67545 is \java\lang\Exception)) {
+                $e = $jcN67545;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('Encrypt Failed', $this, 'encrypt', $e);
             return null;
             } else {
-                throw $jxN67536;
+                throw $jxN67545;
             }
         }
     }
@@ -99,14 +99,14 @@ class AbBasicCrypt extends \java\lang\Object_ implements \org\allbinary\init\cry
             }
             $decrypted = $this->cipher->doFinal_1($result);
             return $result;
-        } catch (\Throwable $jxN68281) {
-            $jcN68281 = \JR::caught($jxN68281);
-            if (($jcN68281 is \java\lang\Exception)) {
-                $e = $jcN68281;
+        } catch (\Throwable $jxN68290) {
+            $jcN68290 = \JR::caught($jxN68290);
+            if (($jcN68290 is \java\lang\Exception)) {
+                $e = $jcN68290;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('decrypt Failed', $this, 'decrypt', $e);
             return null;
             } else {
-                throw $jxN68281;
+                throw $jxN68290;
             }
         }
     }

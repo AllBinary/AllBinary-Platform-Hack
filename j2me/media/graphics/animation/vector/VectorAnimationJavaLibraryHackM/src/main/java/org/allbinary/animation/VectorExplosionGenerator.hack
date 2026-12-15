@@ -67,13 +67,13 @@ class VectorExplosionGenerator extends \java\lang\Object_ {
                 $pointsBasicArrayList->removeAt_1(0);
             }
             return $pointsBasicArrayList;
-        } catch (\Throwable $jxN68196) {
-            $jcN68196 = \JR::caught($jxN68196);
-            if (($jcN68196 is \java\lang\Exception)) {
-                $e = $jcN68196;
+        } catch (\Throwable $jxN68216) {
+            $jcN68216 = \JR::caught($jxN68216);
+            if (($jcN68216 is \java\lang\Exception)) {
+                $e = $jcN68216;
             throw \JR::t($e);
             } else {
-                throw $jxN68196;
+                throw $jxN68216;
             }
         }
     }

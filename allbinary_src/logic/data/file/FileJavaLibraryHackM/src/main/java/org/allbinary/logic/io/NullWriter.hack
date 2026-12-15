@@ -41,19 +41,19 @@ class NullWriter extends \java\io\Writer {
         if (\JR::isInt($a1)) {
             $this->write_1_int(\JR::asInt($a1)); return;
         }
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             $this->write_1_String(\JR::dyn($a1)); return;
         }
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             $this->write_1_charA(\JR::dyn($a1)); return;
         }
         $this->write_1_int(\JR::asInt($a1)); return;
     }
     public function write_3(dynamic $a1, int $a2, int $a3): void {
-        if (\JR::isStr($a1) && \JR::isInt($a2) && \JR::isInt($a3)) {
+        if ((\JR::isStr($a1) || $a1 === null) && \JR::isInt($a2) && \JR::isInt($a3)) {
             $this->write_3_String_int_int($a1, $a2, $a3); return;
         }
-        if (\JR::isArr($a1) && \JR::isInt($a2) && \JR::isInt($a3)) {
+        if ((\JR::isArr($a1) || $a1 === null) && \JR::isInt($a2) && \JR::isInt($a3)) {
             $this->write_3_charA_int_int($a1, $a2, $a3); return;
         }
         $this->write_3_String_int_int($a1, $a2, $a3); return;

@@ -43,15 +43,15 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->END, $this, 'add');
             }
-        } catch (\Throwable $jxN76184) {
-            $jcN76184 = \JR::caught($jxN76184);
-            if (($jcN76184 is \java\lang\Exception)) {
-                $e = $jcN76184;
+        } catch (\Throwable $jxN76277) {
+            $jcN76277 = \JR::caught($jxN76277);
+            if (($jcN76277 is \java\lang\Exception)) {
+                $e = $jcN76277;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'add', $e);
             }
             } else {
-                throw $jxN76184;
+                throw $jxN76277;
             }
         }
     }
@@ -71,15 +71,15 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'update');
             }
-        } catch (\Throwable $jxN76974) {
-            $jcN76974 = \JR::caught($jxN76974);
-            if (($jcN76974 is \java\lang\Exception)) {
-                $e = $jcN76974;
+        } catch (\Throwable $jxN77067) {
+            $jcN77067 = \JR::caught($jxN77067);
+            if (($jcN77067 is \java\lang\Exception)) {
+                $e = $jcN77067;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'update', $e);
             }
             } else {
-                throw $jxN76974;
+                throw $jxN77067;
             }
         }
     }
@@ -122,16 +122,16 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             } else {
                 return (new \org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayInterfaceFactory())->jinit_PaymentGatewayInterfaceFactory_0()->getInstance_1($paymentType);
             }
-        } catch (\Throwable $jxN77815) {
-            $jcN77815 = \JR::caught($jxN77815);
-            if (($jcN77815 is \java\lang\Exception)) {
-                $e = $jcN77815;
+        } catch (\Throwable $jxN77908) {
+            $jcN77908 = \JR::caught($jxN77908);
+            if (($jcN77908 is \java\lang\Exception)) {
+                $e = $jcN77908;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4(('Command Failed for paymentType: ' . \JR::s($paymentType->getName_0())), $this, 'getPaymentGatewayInterface', $e);
             }
             return null;
             } else {
-                throw $jxN77815;
+                throw $jxN77908;
             }
         }
     }
@@ -155,16 +155,16 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             } else {
                 return (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
             }
-        } catch (\Throwable $jxN80354) {
-            $jcN80354 = \JR::caught($jxN80354);
-            if (($jcN80354 is \java\lang\Exception)) {
-                $e = $jcN80354;
+        } catch (\Throwable $jxN80447) {
+            $jcN80447 = \JR::caught($jxN80447);
+            if (($jcN80447 is \java\lang\Exception)) {
+                $e = $jcN80447;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'findPaymentTypeVectorByStore', $e);
             }
             return null;
             } else {
-                throw $jxN80354;
+                throw $jxN80447;
             }
         }
     }
@@ -177,15 +177,15 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'remove');
             }
-        } catch (\Throwable $jxN81201) {
-            $jcN81201 = \JR::caught($jxN81201);
-            if (($jcN81201 is \java\lang\Exception)) {
-                $e = $jcN81201;
+        } catch (\Throwable $jxN81294) {
+            $jcN81294 = \JR::caught($jxN81294);
+            if (($jcN81294 is \java\lang\Exception)) {
+                $e = $jcN81294;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'remove', $e);
             }
             } else {
-                throw $jxN81201;
+                throw $jxN81294;
             }
         }
     }

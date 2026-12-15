@@ -179,10 +179,10 @@ class CanvasDom extends \java\lang\Object_ {
         return $this->grid;
     }
     public function jinit_CanvasDom_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_CanvasDom_1_Node($a1);
         }
-        if (\JR::isA($a1, 'CanvasJPanel')) {
+        if ((\JR::isA($a1, 'CanvasJPanel') || $a1 === null)) {
             return $this->jinit_CanvasDom_1_CanvasJPanel($a1);
         }
         return $this->jinit_CanvasDom_1_Node($a1);

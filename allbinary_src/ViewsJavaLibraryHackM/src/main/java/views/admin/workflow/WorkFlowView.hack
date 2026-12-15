@@ -25,16 +25,16 @@ class WorkFlowView extends \views\business\context\modules\storefront\HttpStoreC
     public function toXmlNode_1(dynamic $document): dynamic {
         try {
             return null;
-        } catch (\Throwable $jxN70211) {
-            $jcN70211 = \JR::caught($jxN70211);
-            if (($jcN70211 is \java\lang\Exception)) {
-                $e = $jcN70211;
+        } catch (\Throwable $jxN71382) {
+            $jcN71382 = \JR::caught($jxN71382);
+            if (($jcN71382 is \java\lang\Exception)) {
+                $e = $jcN71382;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode()', $e);
             }
             return null;
             } else {
-                throw $jxN70211;
+                throw $jxN71382;
             }
         }
     }
@@ -45,16 +45,16 @@ class WorkFlowView extends \views\business\context\modules\storefront\HttpStoreC
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN70503) {
-            $jcN70503 = \JR::caught($jxN70503);
-            if (($jcN70503 is \java\lang\Exception)) {
-                $e = $jcN70503;
+        } catch (\Throwable $jxN71674) {
+            $jcN71674 = \JR::caught($jxN71674);
+            if (($jcN71674 is \java\lang\Exception)) {
+                $e = $jcN71674;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70503;
+                throw $jxN71674;
             }
         }
     }

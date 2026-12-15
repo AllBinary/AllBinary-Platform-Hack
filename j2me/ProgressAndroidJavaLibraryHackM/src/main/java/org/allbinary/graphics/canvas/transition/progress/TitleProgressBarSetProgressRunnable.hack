@@ -24,14 +24,14 @@ class TitleProgressBarSetProgressRunnable extends \org\allbinary\graphics\canvas
     public function run_0(): void {
         try {
             $this->midletActivity->onSetProgress_2(\JR::d2i($this->progressCanvas->getValue_0()), $this->progressCanvas->getText_0());
-        } catch (\Throwable $jxN79351) {
-            $jcN79351 = \JR::caught($jxN79351);
-            if (($jcN79351 is \java\lang\Exception)) {
-                $e = $jcN79351;
+        } catch (\Throwable $jxN79518) {
+            $jcN79518 = \JR::caught($jxN79518);
+            if (($jcN79518 is \java\lang\Exception)) {
+                $e = $jcN79518;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN79351;
+                throw $jxN79518;
             }
         }
     }

@@ -44,13 +44,13 @@ class IdGeneratorEntity extends \org\allbinary\logic\communication\sql\AbSqlBean
         try {
             parent::insert_1($values);
             $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
-        } catch (\Throwable $jxN72822) {
-            $jcN72822 = \JR::caught($jxN72822);
-            if (($jcN72822 is \java\lang\Exception)) {
-                $e = $jcN72822;
+        } catch (\Throwable $jxN72884) {
+            $jcN72884 = \JR::caught($jxN72884);
+            if (($jcN72884 is \java\lang\Exception)) {
+                $e = $jcN72884;
             $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             } else {
-                throw $jxN72822;
+                throw $jxN72884;
             }
         }
     }
@@ -58,13 +58,13 @@ class IdGeneratorEntity extends \org\allbinary\logic\communication\sql\AbSqlBean
         try {
             parent::deleteWhere_2($this->NAME, $value);
             $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
-        } catch (\Throwable $jxN73060) {
-            $jcN73060 = \JR::caught($jxN73060);
-            if (($jcN73060 is \java\lang\Exception)) {
-                $e = $jcN73060;
+        } catch (\Throwable $jxN73122) {
+            $jcN73122 = \JR::caught($jxN73122);
+            if (($jcN73122 is \java\lang\Exception)) {
+                $e = $jcN73122;
             $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             } else {
-                throw $jxN73060;
+                throw $jxN73122;
             }
         }
     }

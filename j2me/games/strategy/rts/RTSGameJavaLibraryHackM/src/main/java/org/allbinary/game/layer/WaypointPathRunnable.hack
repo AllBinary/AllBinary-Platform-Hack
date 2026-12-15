@@ -32,15 +32,15 @@ class WaypointPathRunnable extends \org\allbinary\game\layer\WaypointPathRunnabl
             $waypointBehavior->setWaypointPathsList_1($this->targetPathFindingLayer->getWaypointBehavior_0()->getWaypoint_0()->getPathsListRunnable_1($geographicMapCellPosition));
             $this->pathFindingLayer->getWaypointRunnableLogHelper_0()->end_1($this->pathFindingLayer);
             \java\lang\Thread::sleep_1(\JR::arith('PLUS', 15, (\JR::arith('MULTIPLY', $this->priorityP, 2))));
-        } catch (\Throwable $jxN71615) {
-            $jcN71615 = \JR::caught($jxN71615);
-            if (($jcN71615 is \java\lang\Exception)) {
-                $e = $jcN71615;
+        } catch (\Throwable $jxN71674) {
+            $jcN71674 = \JR::caught($jxN71674);
+            if (($jcN71674 is \java\lang\Exception)) {
+                $e = $jcN71674;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             $this->setRunning_1(false);
             } else {
-                throw $jxN71615;
+                throw $jxN71674;
             }
         }
     }

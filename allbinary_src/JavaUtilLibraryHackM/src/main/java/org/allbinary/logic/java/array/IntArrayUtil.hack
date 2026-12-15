@@ -77,13 +77,13 @@ class IntArrayUtil extends \java\lang\Object_ {
         return $stringBuffer->toString_0();
     }
     public static function toString_1(dynamic $a1): dynamic {
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             return self::toString_1_intA($a1);
         }
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             return self::toString_1_intAA($a1);
         }
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             return self::toString_1_intAAA($a1);
         }
         return self::toString_1_intA($a1);

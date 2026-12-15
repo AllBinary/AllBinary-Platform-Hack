@@ -139,13 +139,13 @@ class InputToGameKeyMapping extends \org\allbinary\game\input\mapping\InputMappi
             for (; (\JR::preIncI(inout $index, -1, 'INT') >= 0); ) {
                 $this->initGameKey_2($canvas, $this->mappedGameKeys->a[$index]);
             }
-        } catch (\Throwable $jxN78370) {
-            $jcN78370 = \JR::caught($jxN78370);
+        } catch (\Throwable $jxN78501) {
+            $jcN78501 = \JR::caught($jxN78501);
             if (true) {
-                $t = $jcN78370;
+                $t = $jcN78501;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $t);
             } else {
-                throw $jxN78370;
+                throw $jxN78501;
             }
         }
     }

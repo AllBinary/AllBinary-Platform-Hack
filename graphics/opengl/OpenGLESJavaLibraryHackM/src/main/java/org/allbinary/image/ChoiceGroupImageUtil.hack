@@ -68,7 +68,7 @@ class ChoiceGroupImageUtil extends \java\lang\Object_ {
         $choiceGroupFactory->init_1($imageArray);
     }
     public function update_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'Graphics')) {
+        if ((\JR::isA($a1, 'Graphics') || $a1 === null)) {
             $this->update_1_Graphics($a1); return;
         }
         $this->update_1_GL($a1); return;

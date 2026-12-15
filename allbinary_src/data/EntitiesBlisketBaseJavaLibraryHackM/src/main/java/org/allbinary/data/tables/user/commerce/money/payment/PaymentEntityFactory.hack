@@ -29,17 +29,17 @@ class PaymentEntityFactory extends \java\lang\Object_ {
     public function getPaymentEntityInstance_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\user\commerce\money\payment\PaymentEntity())->jinit_PaymentEntity_0();
-        } catch (\Throwable $jxN71267) {
-            $jcN71267 = \JR::caught($jxN71267);
-            if (($jcN71267 is \java\lang\Exception)) {
-                $e = $jcN71267;
+        } catch (\Throwable $jxN71317) {
+            $jcN71317 = \JR::caught($jxN71317);
+            if (($jcN71317 is \java\lang\Exception)) {
+                $e = $jcN71317;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71267;
+                throw $jxN71317;
             }
         }
     }

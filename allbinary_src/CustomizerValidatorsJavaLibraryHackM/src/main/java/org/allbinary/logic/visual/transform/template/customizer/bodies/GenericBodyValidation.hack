@@ -57,16 +57,16 @@ class GenericBodyValidation extends \org\allbinary\logic\control\validate\Valida
                 $this->logUtil->putF_3(('BodyValidation: ' . \JR::str($isValid)), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN70655) {
-            $jcN70655 = \JR::caught($jxN70655);
-            if (($jcN70655 is \java\lang\Exception)) {
-                $e = $jcN70655;
+        } catch (\Throwable $jxN71823) {
+            $jcN71823 = \JR::caught($jxN71823);
+            if (($jcN71823 is \java\lang\Exception)) {
+                $e = $jcN71823;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70655;
+                throw $jxN71823;
             }
         }
     }
@@ -80,16 +80,16 @@ class GenericBodyValidation extends \org\allbinary\logic\control\validate\Valida
                 $stringBuffer->appendint_1(\org\allbinary\logic\communication\sql\AbSqlData::$MAXBLOB);
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71308) {
-            $jcN71308 = \JR::caught($jxN71308);
-            if (($jcN71308 is \java\lang\Exception)) {
-                $e = $jcN71308;
+        } catch (\Throwable $jxN72476) {
+            $jcN72476 = \JR::caught($jxN72476);
+            if (($jcN72476 is \java\lang\Exception)) {
+                $e = $jcN72476;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71308;
+                throw $jxN72476;
             }
         }
     }
@@ -104,10 +104,10 @@ class GenericBodyValidation extends \org\allbinary\logic\control\validate\Valida
         return $node;
     }
     public function jinit_GenericBodyValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_GenericBodyValidation_1_Document($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_GenericBodyValidation_1_HashMap($a1);
         }
         return $this->jinit_GenericBodyValidation_1_Document($a1);

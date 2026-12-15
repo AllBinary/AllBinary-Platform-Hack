@@ -20,12 +20,12 @@ class KeyCharDefaultComboBoxModelFactory extends \java\lang\Object_ {
         return $this;
     }
     public static function getInstance_0(): dynamic {
-        $defaultComboBoxModel = (new \org\allbinary\input\automation\actions\script\condition\processors\input\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
+        $defaultComboBoxModel = (new \javax\swing\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
         $keyArray = \org\allbinary\input\KeySingletonFactory::getArray_0();
         $index = 0;
         for (; ($index < \JR::alen($keyArray)); $index = \JR::i32($index + 1)) {
             $nextKey = $keyArray->a[$index];
-            $keyStroke = \org\allbinary\input\automation\actions\script\condition\processors\input\KeyStroke::getKeyStroke_2(\JN::intValue_0($nextKey), 0);
+            $keyStroke = \javax\swing\KeyStroke::getKeyStroke_2(\JN::intValue_0($nextKey), 0);
             $keyChar = \abbot\tester\KeyStrokeMap::getChar_1($keyStroke);
             $defaultComboBoxModel->addElement_1(\java\lang\Character::toString_1($keyChar));
         }

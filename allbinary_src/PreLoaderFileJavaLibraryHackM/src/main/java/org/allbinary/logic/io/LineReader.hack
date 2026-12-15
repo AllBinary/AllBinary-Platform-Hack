@@ -33,15 +33,15 @@ class LineReader extends \java\lang\Object_ {
             $this->idFile = (new \org\allbinary\logic\io\AbFileInputStream())->jinit_AbFileInputStream_1($fileName);
             $this->idFile->read_1($bytes);
             $this->string = \JR::newString($bytes);
-        } catch (\Throwable $jxN69264) {
-            $jcN69264 = \JR::caught($jxN69264);
-            if (($jcN69264 is \java\lang\Exception)) {
-                $e = $jcN69264;
+        } catch (\Throwable $jxN69284) {
+            $jcN69284 = \JR::caught($jxN69284);
+            if (($jcN69284 is \java\lang\Exception)) {
+                $e = $jcN69284;
             $this->logUtil->put_4(('File: ' . \JR::s($fileName)), $this, 'LineReader', $e);
             {
             }
             } else {
-                throw $jxN69264;
+                throw $jxN69284;
             }
         }
         return $this;
@@ -53,16 +53,16 @@ class LineReader extends \java\lang\Object_ {
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN69617) {
-            $jcN69617 = \JR::caught($jxN69617);
-            if (($jcN69617 is \java\lang\Exception)) {
-                $e = $jcN69617;
+        } catch (\Throwable $jxN69637) {
+            $jcN69637 = \JR::caught($jxN69637);
+            if (($jcN69637 is \java\lang\Exception)) {
+                $e = $jcN69637;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'hasNext', $e);
             {
             }
             return false;
             } else {
-                throw $jxN69617;
+                throw $jxN69637;
             }
         }
     }
@@ -75,16 +75,16 @@ class LineReader extends \java\lang\Object_ {
             $temp = \JS::substring_2($this->string, $this->index, $nextIndex);
             $this->index = \JR::i32($nextIndex + 1);
             return $temp;
-        } catch (\Throwable $jxN69892) {
-            $jcN69892 = \JR::caught($jxN69892);
-            if (($jcN69892 is \java\lang\Exception)) {
-                $e = $jcN69892;
+        } catch (\Throwable $jxN69912) {
+            $jcN69912 = \JR::caught($jxN69912);
+            if (($jcN69912 is \java\lang\Exception)) {
+                $e = $jcN69912;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'next', $e);
             {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69892;
+                throw $jxN69912;
             }
         }
     }

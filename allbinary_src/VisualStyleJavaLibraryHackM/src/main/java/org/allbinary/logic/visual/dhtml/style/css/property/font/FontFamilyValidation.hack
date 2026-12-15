@@ -36,16 +36,16 @@ class FontFamilyValidation extends \org\allbinary\logic\visual\dhtml\style\css\p
                 $this->logUtil->putF_3(('CssValidation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN69241) {
-            $jcN69241 = \JR::caught($jxN69241);
-            if (($jcN69241 is \java\lang\Exception)) {
-                $e = $jcN69241;
+        } catch (\Throwable $jxN70402) {
+            $jcN70402 = \JR::caught($jxN70402);
+            if (($jcN70402 is \java\lang\Exception)) {
+                $e = $jcN70402;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate data', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69241;
+                throw $jxN70402;
             }
         }
     }
@@ -54,16 +54,16 @@ class FontFamilyValidation extends \org\allbinary\logic\visual\dhtml\style\css\p
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Css Font Family Property Validation Error');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN69771) {
-            $jcN69771 = \JR::caught($jxN69771);
-            if (($jcN69771 is \java\lang\Exception)) {
-                $e = $jcN69771;
+        } catch (\Throwable $jxN70932) {
+            $jcN70932 = \JR::caught($jxN70932);
+            if (($jcN70932 is \java\lang\Exception)) {
+                $e = $jcN70932;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation info error', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Data';
             } else {
-                throw $jxN69771;
+                throw $jxN70932;
             }
         }
     }

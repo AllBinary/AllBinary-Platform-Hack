@@ -32,16 +32,16 @@ class BillingAddressView extends \views\business\context\modules\storefront\Http
             $formNode = $document->createElement_1(\org\allbinary\business\user\address\StreetAddressData::$FORM);
             $formNode->appendChild_1($this->streetAddress->toXmlNode_1($document));
             return $formNode;
-        } catch (\Throwable $jxN70652) {
-            $jcN70652 = \JR::caught($jxN70652);
-            if (($jcN70652 is \java\lang\Exception)) {
-                $e = $jcN70652;
+        } catch (\Throwable $jxN71825) {
+            $jcN71825 = \JR::caught($jxN71825);
+            if (($jcN71825 is \java\lang\Exception)) {
+                $e = $jcN71825;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70652;
+                throw $jxN71825;
             }
         }
     }
@@ -53,16 +53,16 @@ class BillingAddressView extends \views\business\context\modules\storefront\Http
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN71118) {
-            $jcN71118 = \JR::caught($jxN71118);
-            if (($jcN71118 is \java\lang\Exception)) {
-                $e = $jcN71118;
+        } catch (\Throwable $jxN72291) {
+            $jcN72291 = \JR::caught($jxN72291);
+            if (($jcN72291 is \java\lang\Exception)) {
+                $e = $jcN72291;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71118;
+                throw $jxN72291;
             }
         }
     }

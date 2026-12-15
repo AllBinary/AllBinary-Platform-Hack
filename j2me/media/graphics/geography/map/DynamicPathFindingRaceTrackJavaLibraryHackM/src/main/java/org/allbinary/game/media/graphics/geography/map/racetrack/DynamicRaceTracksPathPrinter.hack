@@ -31,14 +31,14 @@ class DynamicRaceTracksPathPrinter extends \org\allbinary\media\graphics\geograp
                 \java\lang\System::$out->println_1(('Track ' . ($index)));
                 $this->printPaths_1($list);
             }
-        } catch (\Throwable $jxN70580) {
-            $jcN70580 = \JR::caught($jxN70580);
-            if (($jcN70580 is \java\lang\Exception)) {
-                $e = $jcN70580;
+        } catch (\Throwable $jxN70633) {
+            $jcN70633 = \JR::caught($jxN70633);
+            if (($jcN70633 is \java\lang\Exception)) {
+                $e = $jcN70633;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->PROCESS, $e);
             } else {
-                throw $jxN70580;
+                throw $jxN70633;
             }
         }
     }

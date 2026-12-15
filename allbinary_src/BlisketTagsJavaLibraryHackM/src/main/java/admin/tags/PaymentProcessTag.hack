@@ -28,22 +28,22 @@ class PaymentProcessTag extends \tags\StoreValidationTransformTag {
             $method = $helperClass->getMethod_2($this->commonStrings->PROCESS, null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70176) {
-            $jcN70176 = \JR::caught($jxN70176);
-            if (($jcN70176 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70176;
+        } catch (\Throwable $jxN70235) {
+            $jcN70235 = \JR::caught($jxN70235);
+            if (($jcN70235 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70235;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                 $this->logUtil->put_4('LicensingException', $this, $this->commonStrings->PROCESS, $e);
             }
             throw \JR::t($e);
-            } else if (($jcN70176 is \java\lang\Exception)) {
-                $e = $jcN70176;
+            } else if (($jcN70235 is \java\lang\Exception)) {
+                $e = $jcN70235;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70176;
+                throw $jxN70235;
             }
         }
     }
@@ -59,14 +59,14 @@ class PaymentProcessTag extends \tags\StoreValidationTransformTag {
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('No Such Payment Processing Command'));
             }
-        } catch (\Throwable $jxN70840) {
-            $jcN70840 = \JR::caught($jxN70840);
-            if (($jcN70840 is \java\lang\Exception)) {
-                $e = $jcN70840;
+        } catch (\Throwable $jxN70899) {
+            $jcN70899 = \JR::caught($jxN70899);
+            if (($jcN70899 is \java\lang\Exception)) {
+                $e = $jcN70899;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN70840;
+                throw $jxN70899;
             }
         }
     }

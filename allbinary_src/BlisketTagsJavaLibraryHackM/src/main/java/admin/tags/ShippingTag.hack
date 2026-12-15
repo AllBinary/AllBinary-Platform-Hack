@@ -37,20 +37,20 @@ class ShippingTag extends \tags\CustomTagSupport {
             $method = $addressHelperClass->getMethod_2('setShippingType', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN71210) {
-            $jcN71210 = \JR::caught($jxN71210);
-            if (($jcN71210 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71210;
+        } catch (\Throwable $jxN71272) {
+            $jcN71272 = \JR::caught($jxN71272);
+            if (($jcN71272 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71272;
             throw \JR::t($e);
-            } else if (($jcN71210 is \java\lang\Exception)) {
-                $e = $jcN71210;
+            } else if (($jcN71272 is \java\lang\Exception)) {
+                $e = $jcN71272;
             $error = 'Failed to view Shipping Type';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setShippingType()', $e);
             }
             return $error;
             } else {
-                throw $jxN71210;
+                throw $jxN71272;
             }
         }
     }
@@ -64,18 +64,18 @@ class ShippingTag extends \tags\CustomTagSupport {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71748) {
-            $jcN71748 = \JR::caught($jxN71748);
-            if (($jcN71748 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71748;
+        } catch (\Throwable $jxN71810) {
+            $jcN71810 = \JR::caught($jxN71810);
+            if (($jcN71810 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71810;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71748 is \java\lang\Exception)) {
-                $e = $jcN71748;
+            } else if (($jcN71810 is \java\lang\Exception)) {
+                $e = $jcN71810;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71748;
+                throw $jxN71810;
             }
         }
     }

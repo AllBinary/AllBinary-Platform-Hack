@@ -30,14 +30,14 @@ class TextItemNumberVisitor extends \org\allbinary\logic\util\visitor\Visitor {
             } else {
                 try {
                     \org\allbinary\game\input\TextNotificationUtil::getInstance_0()->fireError_1('Numbers Only');
-                } catch (\Throwable $jxN68639) {
-                    $jcN68639 = \JR::caught($jxN68639);
-                    if (($jcN68639 is \java\lang\Exception)) {
-                        $e = $jcN68639;
+                } catch (\Throwable $jxN68667) {
+                    $jcN68667 = \JR::caught($jxN68667);
+                    if (($jcN68667 is \java\lang\Exception)) {
+                        $e = $jcN68667;
                     $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                     $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->VISIT, $e);
                     } else {
-                        throw $jxN68639;
+                        throw $jxN68667;
                     }
                 }
                 return \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->FALSE;

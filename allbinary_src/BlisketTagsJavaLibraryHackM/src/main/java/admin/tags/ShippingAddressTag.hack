@@ -34,20 +34,20 @@ class ShippingAddressTag extends \admin\tags\TableTag {
             $method = $addressHelperClass->getMethod_2('set', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70024) {
-            $jcN70024 = \JR::caught($jxN70024);
-            if (($jcN70024 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70024;
+        } catch (\Throwable $jxN70079) {
+            $jcN70079 = \JR::caught($jxN70079);
+            if (($jcN70079 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70079;
             throw \JR::t($e);
-            } else if (($jcN70024 is \java\lang\Exception)) {
-                $e = $jcN70024;
+            } else if (($jcN70079 is \java\lang\Exception)) {
+                $e = $jcN70079;
             $error = 'Failed to set Shipping Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'set()', $e);
             }
             return $error;
             } else {
-                throw $jxN70024;
+                throw $jxN70079;
             }
         }
     }
@@ -58,20 +58,20 @@ class ShippingAddressTag extends \admin\tags\TableTag {
             $method = $addressHelperClass->getMethod_2('setToBillingAddress', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70562) {
-            $jcN70562 = \JR::caught($jxN70562);
-            if (($jcN70562 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70562;
+        } catch (\Throwable $jxN70617) {
+            $jcN70617 = \JR::caught($jxN70617);
+            if (($jcN70617 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70617;
             throw \JR::t($e);
-            } else if (($jcN70562 is \java\lang\Exception)) {
-                $e = $jcN70562;
+            } else if (($jcN70617 is \java\lang\Exception)) {
+                $e = $jcN70617;
             $error = 'Failed Setting Shipping address to Billing Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setShippingAddressToBillingAddress()', $e);
             }
             return $error;
             } else {
-                throw $jxN70562;
+                throw $jxN70617;
             }
         }
     }
@@ -90,18 +90,18 @@ class ShippingAddressTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71100) {
-            $jcN71100 = \JR::caught($jxN71100);
-            if (($jcN71100 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71100;
+        } catch (\Throwable $jxN71155) {
+            $jcN71155 = \JR::caught($jxN71155);
+            if (($jcN71155 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71155;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71100 is \java\lang\Exception)) {
-                $e = $jcN71100;
+            } else if (($jcN71155 is \java\lang\Exception)) {
+                $e = $jcN71155;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71100;
+                throw $jxN71155;
             }
         }
     }

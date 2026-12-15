@@ -69,17 +69,17 @@ class OrderHistoryHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($success, $this, 'setOrderStatus()');
             }
             return 'Error Setting Order Status';
-        } catch (\Throwable $jxN74529) {
-            $jcN74529 = \JR::caught($jxN74529);
-            if (($jcN74529 is \java\lang\Exception)) {
-                $e = $jcN74529;
+        } catch (\Throwable $jxN74692) {
+            $jcN74692 = \JR::caught($jxN74692);
+            if (($jcN74692 is \java\lang\Exception)) {
+                $e = $jcN74692;
             $error = 'Failed to set order status';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setOrderStatus()', $e);
             }
             return ((((\JR::s($error) . '<br/>') . 'Exception: ') . \JR::str($e)) . '<br/>');
             } else {
-                throw $jxN74529;
+                throw $jxN74692;
             }
         }
     }

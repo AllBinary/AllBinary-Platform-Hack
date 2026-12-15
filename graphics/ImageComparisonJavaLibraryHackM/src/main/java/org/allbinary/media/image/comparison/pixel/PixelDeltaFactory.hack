@@ -19,13 +19,13 @@ class PixelDeltaFactory extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\CacheInterfaceFactory::getInstance_2(\org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->CACHE, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->THIRTY_MINUTES_TEN_THOUSAND_MAX);
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN68485) {
-            $jcN68485 = \JR::caught($jxN68485);
-            if (($jcN68485 is \java\lang\Exception)) {
-                $e = $jcN68485;
+        } catch (\Throwable $jxN68515) {
+            $jcN68515 = \JR::caught($jxN68515);
+            if (($jcN68515 is \java\lang\Exception)) {
+                $e = $jcN68515;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN68485;
+                throw $jxN68515;
             }
         }
     }

@@ -34,13 +34,13 @@ class CommandRunnable extends \java\lang\Object_ implements \java\lang\Runnable 
             $commandListener = $canvas->getCustomCommandListener_0();
             $commandListener->commandAction_2($this->command, $canvas);
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN78268) {
-            $jcN78268 = \JR::caught($jxN78268);
-            if (($jcN78268 is \java\lang\Exception)) {
-                $e = $jcN78268;
+        } catch (\Throwable $jxN78427) {
+            $jcN78427 = \JR::caught($jxN78427);
+            if (($jcN78427 is \java\lang\Exception)) {
+                $e = $jcN78427;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN78268;
+                throw $jxN78427;
             }
         }
     }

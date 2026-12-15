@@ -38,13 +38,13 @@ class HideVirtualKeyboardRunnable extends \java\lang\Object_ implements \java\la
             }
             $token = $view->getWindowToken_0();
             $inputMethodManager->hideSoftInputFromWindow_2($token, 0);
-        } catch (\Throwable $jxN67693) {
-            $jcN67693 = \JR::caught($jxN67693);
-            if (($jcN67693 is \java\lang\Exception)) {
-                $e = $jcN67693;
+        } catch (\Throwable $jxN69219) {
+            $jcN69219 = \JR::caught($jxN69219);
+            if (($jcN69219 is \java\lang\Exception)) {
+                $e = $jcN69219;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN67693;
+                throw $jxN69219;
             }
         }
     }

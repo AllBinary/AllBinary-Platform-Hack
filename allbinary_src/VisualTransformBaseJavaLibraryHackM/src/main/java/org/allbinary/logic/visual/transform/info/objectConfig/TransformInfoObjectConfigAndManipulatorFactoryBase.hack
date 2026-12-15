@@ -32,10 +32,10 @@ class TransformInfoObjectConfigAndManipulatorFactoryBase extends \java\lang\Obje
         throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
     }
     public function getInstance_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'TransformInfoInterface') && \JR::isA($a3, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'TransformInfoInterface') || $a2 === null) && (\JR::isA($a3, 'AbPath') || $a3 === null)) {
             return $this->getInstance_3_AbeClientInformationInterface_TransformInfoInterface_AbPath($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'TransformInfoInterface') && \JR::isA($a3, 'Document')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'TransformInfoInterface') || $a2 === null) && (\JR::isA($a3, 'Document') || $a3 === null)) {
             return $this->getInstance_3_AbeClientInformationInterface_TransformInfoInterface_Document($a1, $a2, $a3);
         }
         return $this->getInstance_3_AbeClientInformationInterface_TransformInfoInterface_AbPath($a1, $a2, $a3);

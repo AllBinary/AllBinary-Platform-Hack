@@ -66,16 +66,16 @@ class UpdateFileValidationView extends \views\admin\inventory\InventoryItemView 
                 }
             }
             return true;
-        } catch (\Throwable $jxN77574) {
-            $jcN77574 = \JR::caught($jxN77574);
-            if (($jcN77574 is \java\lang\Exception)) {
-                $e = $jcN77574;
+        } catch (\Throwable $jxN78977) {
+            $jcN78977 = \JR::caught($jxN78977);
+            if (($jcN78977 is \java\lang\Exception)) {
+                $e = $jcN78977;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEW)) {
                 $this->logUtil->put_4('Exception in validation', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN77574;
+                throw $jxN78977;
             }
         }
     }
@@ -101,15 +101,15 @@ class UpdateFileValidationView extends \views\admin\inventory\InventoryItemView 
             if ((\org\allbinary\data\tables\user\commerce\inventory\item\InventoryEntityFactory::getInstance_0()->getInventoryEntityInstance_0()->getItem_1($this->itemInterface->getId_0()) === null)) {
                 $stringBuffer->append_1('Item does not exist.<br>');
             }
-        } catch (\Throwable $jxN79948) {
-            $jcN79948 = \JR::caught($jxN79948);
-            if (($jcN79948 is \org\allbinary\business\user\commerce\money\MoneyException)) {
-                $e = $jcN79948;
+        } catch (\Throwable $jxN81351) {
+            $jcN81351 = \JR::caught($jxN81351);
+            if (($jcN81351 is \org\allbinary\business\user\commerce\money\MoneyException)) {
+                $e = $jcN81351;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEW)) {
                 $this->logUtil->putF_3('Existing Item With MoneyException', $this, 'validationInfo()');
             }
             } else {
-                throw $jxN79948;
+                throw $jxN81351;
             }
         }
         $anyType = $this->getRequestHashMap_0()->get_1($this->basicItemData->IMAGE);

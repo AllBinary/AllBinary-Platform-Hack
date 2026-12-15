@@ -148,13 +148,13 @@ class ScrollCurrentSelectionForm extends \org\allbinary\graphics\form\ScrollSele
                     throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($formTypeFactory->UNK));
                 }
             }
-        } catch (\Throwable $jxN76868) {
-            $jcN76868 = \JR::caught($jxN76868);
-            if (($jcN76868 is \java\lang\Exception)) {
-                $e = $jcN76868;
+        } catch (\Throwable $jxN76953) {
+            $jcN76953 = \JR::caught($jxN76953);
+            if (($jcN76953 is \java\lang\Exception)) {
+                $e = $jcN76953;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->PAINT, $e);
             } else {
-                throw $jxN76868;
+                throw $jxN76953;
             }
         }
     }

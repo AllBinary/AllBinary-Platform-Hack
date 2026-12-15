@@ -28,13 +28,13 @@ class InventoryTag extends \tags\StoreValidationTransformTag {
             $method = $addressHelperClass->getMethod_2('search', null);
             $result = $method->invoke_2($anyType, null);
             $this->pageContext->getOut_0()->print_1($result);
-        } catch (\Throwable $jxN70477) {
-            $jcN70477 = \JR::caught($jxN70477);
-            if (($jcN70477 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70477;
+        } catch (\Throwable $jxN70538) {
+            $jcN70538 = \JR::caught($jxN70538);
+            if (($jcN70538 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70538;
             throw \JR::t($e);
-            } else if (($jcN70477 is \java\lang\Exception)) {
-                $e = $jcN70477;
+            } else if (($jcN70538 is \java\lang\Exception)) {
+                $e = $jcN70538;
             $error = 'Failed to search Inventory by keyword';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'search()', $e);
@@ -42,19 +42,19 @@ class InventoryTag extends \tags\StoreValidationTransformTag {
             try {
                 $this->pageContext->getOut_0()->print_1((\JR::s($error) . '<br>'));
                 $this->pageContext->getOut_0()->print_1((('Exception: ' . \JR::str($e)) . '<br>'));
-            } catch (\Throwable $jxN70966) {
-                $jcN70966 = \JR::caught($jxN70966);
-                if (($jcN70966 is \java\lang\Exception)) {
-                    $e2 = $jcN70966;
+            } catch (\Throwable $jxN71027) {
+                $jcN71027 = \JR::caught($jxN71027);
+                if (($jcN71027 is \java\lang\Exception)) {
+                    $e2 = $jcN71027;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                     $this->logUtil->put_4('Exception in Exception Handling', $this, 'search()', $e);
                 }
                 } else {
-                    throw $jxN70966;
+                    throw $jxN71027;
                 }
             }
             } else {
-                throw $jxN70477;
+                throw $jxN70538;
             }
         }
     }
@@ -65,13 +65,13 @@ class InventoryTag extends \tags\StoreValidationTransformTag {
             $method = $helperClass->getMethod_2('viewSummary', null);
             $result = $method->invoke_2($anyType, null);
             $this->pageContext->getOut_0()->print_1($result);
-        } catch (\Throwable $jxN71279) {
-            $jcN71279 = \JR::caught($jxN71279);
-            if (($jcN71279 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71279;
+        } catch (\Throwable $jxN71340) {
+            $jcN71340 = \JR::caught($jxN71340);
+            if (($jcN71340 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71340;
             throw \JR::t($e);
-            } else if (($jcN71279 is \java\lang\Exception)) {
-                $e = $jcN71279;
+            } else if (($jcN71340 is \java\lang\Exception)) {
+                $e = $jcN71340;
             $error = 'Failed to View Summary';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewSummary()', $e);
@@ -79,19 +79,19 @@ class InventoryTag extends \tags\StoreValidationTransformTag {
             try {
                 $this->pageContext->getOut_0()->print_1((\JR::s($error) . '<br>'));
                 $this->pageContext->getOut_0()->print_1((('Exception: ' . \JR::str($e)) . '<br>'));
-            } catch (\Throwable $jxN71768) {
-                $jcN71768 = \JR::caught($jxN71768);
-                if (($jcN71768 is \java\lang\Exception)) {
-                    $e2 = $jcN71768;
+            } catch (\Throwable $jxN71829) {
+                $jcN71829 = \JR::caught($jxN71829);
+                if (($jcN71829 is \java\lang\Exception)) {
+                    $e2 = $jcN71829;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                     $this->logUtil->put_4('Exception in Exception Handling', $this, 'viewSummary())', $e);
                 }
                 } else {
-                    throw $jxN71768;
+                    throw $jxN71829;
                 }
             }
             } else {
-                throw $jxN71279;
+                throw $jxN71340;
             }
         }
     }
@@ -117,18 +117,18 @@ class InventoryTag extends \tags\StoreValidationTransformTag {
                 }
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN72081) {
-            $jcN72081 = \JR::caught($jxN72081);
-            if (($jcN72081 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN72081;
+        } catch (\Throwable $jxN72142) {
+            $jcN72142 = \JR::caught($jxN72142);
+            if (($jcN72142 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN72142;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN72081 is \java\lang\Exception)) {
-                $e = $jcN72081;
+            } else if (($jcN72142 is \java\lang\Exception)) {
+                $e = $jcN72142;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN72081;
+                throw $jxN72142;
             }
         }
     }

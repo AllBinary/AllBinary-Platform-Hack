@@ -105,10 +105,10 @@ class FileUtil extends \java\lang\Object_ {
             $dataOutputStream = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($outFile);
             $fileInputStream = (new \org\allbinary\logic\io\AbFileLocalInputStream())->jinit_AbFileLocalInputStream_1($file);
             $this->copy_2($fileInputStream, $dataOutputStream);
-        } catch (\Throwable $jxN74927) {
-            $jcN74927 = \JR::caught($jxN74927);
-            if (($jcN74927 is \java\lang\Exception)) {
-                $e = $jcN74927;
+        } catch (\Throwable $jxN75104) {
+            $jcN75104 = \JR::caught($jxN75104);
+            if (($jcN75104 is \java\lang\Exception)) {
+                $e = $jcN75104;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILEERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Error Copying File File: ');
@@ -118,7 +118,7 @@ class FileUtil extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74927;
+                throw $jxN75104;
             }
         }
     }
@@ -144,10 +144,10 @@ class FileUtil extends \java\lang\Object_ {
             $dataOutputStream = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($outFile);
             $fileInputStream = (new \org\allbinary\logic\io\AbFileLocalInputStream())->jinit_AbFileLocalInputStream_1($file);
             $this->copy_2($fileInputStream, $dataOutputStream);
-        } catch (\Throwable $jxN76144) {
-            $jcN76144 = \JR::caught($jxN76144);
-            if (($jcN76144 is \java\lang\Exception)) {
-                $e = $jcN76144;
+        } catch (\Throwable $jxN76321) {
+            $jcN76321 = \JR::caught($jxN76321);
+            if (($jcN76321 is \java\lang\Exception)) {
+                $e = $jcN76321;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILEERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Error Copying File File: ');
@@ -157,7 +157,7 @@ class FileUtil extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN76144;
+                throw $jxN76321;
             }
         }
     }
@@ -226,10 +226,10 @@ class FileUtil extends \java\lang\Object_ {
             $dataOutputStream = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($toFile);
             $fileInputStream = \org\allbinary\logic\io\AbFileInputStream::createFromAbFile_1($fromFile);
             $this->copy_2($fileInputStream, $dataOutputStream);
-        } catch (\Throwable $jxN78533) {
-            $jcN78533 = \JR::caught($jxN78533);
-            if (($jcN78533 is \java\lang\Exception)) {
-                $e = $jcN78533;
+        } catch (\Throwable $jxN78710) {
+            $jcN78710 = \JR::caught($jxN78710);
+            if (($jcN78710 is \java\lang\Exception)) {
+                $e = $jcN78710;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILEERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Error Copying File fromFile: ');
@@ -240,7 +240,7 @@ class FileUtil extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN78533;
+                throw $jxN78710;
             }
         }
     }
@@ -338,10 +338,10 @@ class FileUtil extends \java\lang\Object_ {
                     throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('File Copy Error'));
                 }
             }
-        } catch (\Throwable $jxN81770) {
-            $jcN81770 = \JR::caught($jxN81770);
-            if (($jcN81770 is \java\lang\Exception)) {
-                $e = $jcN81770;
+        } catch (\Throwable $jxN81947) {
+            $jcN81947 = \JR::caught($jxN81947);
+            if (($jcN81947 is \java\lang\Exception)) {
+                $e = $jcN81947;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILEERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Error Copying Directory fromFile: ');
@@ -352,7 +352,7 @@ class FileUtil extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN81770;
+                throw $jxN81947;
             }
         }
     }
@@ -433,10 +433,10 @@ class FileUtil extends \java\lang\Object_ {
                 }
             }
             return true;
-        } catch (\Throwable $jxN83641) {
-            $jcN83641 = \JR::caught($jxN83641);
-            if (($jcN83641 is \java\lang\Exception)) {
-                $e = $jcN83641;
+        } catch (\Throwable $jxN83818) {
+            $jcN83818 = \JR::caught($jxN83818);
+            if (($jcN83818 is \java\lang\Exception)) {
+                $e = $jcN83818;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, $this->logConfigTypeFactory->FILEERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Error Copying fromAbPath: ');
@@ -447,7 +447,7 @@ class FileUtil extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN83641;
+                throw $jxN83818;
             }
         }
     }
@@ -480,31 +480,31 @@ class FileUtil extends \java\lang\Object_ {
         return \org\allbinary\logic\io\file\FileUtil2::getInstance_0()->loadFileAsList_3($file, $max, $byteArray1);
     }
     public function write_2(dynamic $a1, dynamic $a2): void {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             $this->write_2_String_String($a1, $a2); return;
         }
-        if (\JR::isA($a1, 'InputStream') && \JR::isA($a2, 'AbFile')) {
+        if ((\JR::isA($a1, 'InputStream') || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             $this->write_2_InputStream_AbFile($a1, $a2); return;
         }
-        if (\JR::isA($a1, 'InputStream') && \JR::isA($a2, 'AbDataOutputStream')) {
+        if ((\JR::isA($a1, 'InputStream') || $a1 === null) && (\JR::isA($a2, 'AbDataOutputStream') || $a2 === null)) {
             $this->write_2_InputStream_AbDataOutputStream($a1, $a2); return;
         }
         $this->write_2_String_String($a1, $a2); return;
     }
     public function copy_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isA($a1, 'AbFileInputStream') && \JR::isA($a2, 'AbDataOutputStream')) {
+        if ((\JR::isA($a1, 'AbFileInputStream') || $a1 === null) && (\JR::isA($a2, 'AbDataOutputStream') || $a2 === null)) {
             return $this->copy_2_AbFileInputStream_AbDataOutputStream($a1, $a2);
         }
-        if (\JR::isA($a1, 'AbPath') && \JR::isA($a2, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null)) {
             return $this->copy_2_AbPath_AbPath($a1, $a2);
         }
         return $this->copy_2_AbFileInputStream_AbDataOutputStream($a1, $a2);
     }
     public function copyToCloud_4(dynamic $a1, dynamic $a2, mixed $a3, mixed $a4): void {
-        if (\JR::isA($a1, 'AbFile') && \JR::isA($a2, 'AbFile') && \JR::isBool($a3) && \JR::isBool($a4)) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null) && \JR::isBool($a3) && \JR::isBool($a4)) {
             $this->copyToCloud_4_AbFile_AbFile_boolean_boolean($a1, $a2, \JR::asBool($a3), \JR::asBool($a4)); return;
         }
-        if (\JR::isA($a1, 'AbFile') && \JR::isA($a2, 'AbPath') && \JR::isA($a3, 'AbPath') && \JR::isStr($a4)) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null) && (\JR::isA($a3, 'AbPath') || $a3 === null) && (\JR::isStr($a4) || $a4 === null)) {
             $this->copyToCloud_4_AbFile_AbPath_AbPath_String($a1, $a2, \JR::dyn($a3), \JR::dyn($a4)); return;
         }
         $this->copyToCloud_4_AbFile_AbFile_boolean_boolean($a1, $a2, \JR::asBool($a3), \JR::asBool($a4)); return;

@@ -29,13 +29,13 @@ class GameInputProcessorComposite extends \org\allbinary\game\input\PlayerGameIn
         try {
             $list = $this->getGameKeyEventList_0();
             $this->gameInputProcessorInterface->onInput_1($list);
-        } catch (\Throwable $jxN68234) {
-            $jcN68234 = \JR::caught($jxN68234);
-            if (($jcN68234 is \java\lang\Exception)) {
-                $e = $jcN68234;
+        } catch (\Throwable $jxN68261) {
+            $jcN68261 = \JR::caught($jxN68261);
+            if (($jcN68261 is \java\lang\Exception)) {
+                $e = $jcN68261;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->UPDATE, $e);
             } else {
-                throw $jxN68234;
+                throw $jxN68261;
             }
         }
     }

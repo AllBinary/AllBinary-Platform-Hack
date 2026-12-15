@@ -148,13 +148,13 @@ class RootStoreCategoryProperties extends \java\lang\Object_ implements \org\all
         }
     }
     public function jinit_RootStoreCategoryProperties_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'AbPath')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null)) {
             return $this->jinit_RootStoreCategoryProperties_2_TransformInfoInterface_AbPath($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'Node')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null)) {
             return $this->jinit_RootStoreCategoryProperties_2_TransformInfoInterface_Node($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'HashMap')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null)) {
             return $this->jinit_RootStoreCategoryProperties_2_TransformInfoInterface_HashMap($a1, $a2);
         }
         return $this->jinit_RootStoreCategoryProperties_2_TransformInfoInterface_AbPath($a1, $a2);

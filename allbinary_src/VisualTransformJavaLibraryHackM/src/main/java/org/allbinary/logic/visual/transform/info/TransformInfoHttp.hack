@@ -110,13 +110,13 @@ class TransformInfoHttp extends \org\allbinary\logic\visual\transform\info\Trans
         return (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2((\JR::s(\org\allbinary\globals\URLGLOBALS::getMainPath_0()) . \JR::s(\org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->XSLPATH)), $this->getDataFile_0());
     }
     public function jinit_TransformInfoHttp_3(dynamic $a1, dynamic $a2, mixed $a3): this {
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'PageContext') && \JR::isBool($a3)) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'PageContext') || $a2 === null) && \JR::isBool($a3)) {
             return $this->jinit_TransformInfoHttp_3_HashMap_PageContext_boolean($a1, $a2, \JR::asBool($a3));
         }
-        if (\JR::isA($a1, 'HttpServletRequest') && \JR::isA($a2, 'HashMap') && \JR::isA($a3, 'PageContext')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null) && (\JR::isA($a3, 'PageContext') || $a3 === null)) {
             return $this->jinit_TransformInfoHttp_3_HttpServletRequest_HashMap_PageContext($a1, $a2, \JR::dyn($a3));
         }
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'HashMap') && \JR::isA($a3, 'PageContext')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null) && (\JR::isA($a3, 'PageContext') || $a3 === null)) {
             return $this->jinit_TransformInfoHttp_3_HashMap_HashMap_PageContext($a1, $a2, \JR::dyn($a3));
         }
         return $this->jinit_TransformInfoHttp_3_HashMap_PageContext_boolean($a1, $a2, \JR::asBool($a3));

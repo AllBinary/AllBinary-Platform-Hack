@@ -19,13 +19,13 @@ class AllMotionRectanglesResultsCacheSingleton extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\CacheInterfaceFactory::getInstance_2(\org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->CACHE, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->ONE_MINUTE_FIVE_MAX);
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN67912) {
-            $jcN67912 = \JR::caught($jxN67912);
-            if (($jcN67912 is \java\lang\Exception)) {
-                $e = $jcN67912;
+        } catch (\Throwable $jxN67931) {
+            $jcN67931 = \JR::caught($jxN67931);
+            if (($jcN67931 is \java\lang\Exception)) {
+                $e = $jcN67931;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN67912;
+                throw $jxN67931;
             }
         }
     }

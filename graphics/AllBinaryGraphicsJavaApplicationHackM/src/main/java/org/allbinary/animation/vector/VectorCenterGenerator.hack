@@ -96,14 +96,14 @@ class VectorCenterGenerator extends \java\lang\Object_ {
                     $this->maxY = $point->getY_0();
                 }
             }
-        } catch (\Throwable $jxN71813) {
-            $jcN71813 = \JR::caught($jxN71813);
-            if (($jcN71813 is \java\lang\Exception)) {
-                $e = $jcN71813;
+        } catch (\Throwable $jxN71946) {
+            $jcN71946 = \JR::caught($jxN71946);
+            if (($jcN71946 is \java\lang\Exception)) {
+                $e = $jcN71946;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             throw \JR::t($e);
             } else {
-                throw $jxN71813;
+                throw $jxN71946;
             }
         }
     }

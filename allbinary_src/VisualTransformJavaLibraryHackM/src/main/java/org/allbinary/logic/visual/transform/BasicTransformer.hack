@@ -40,10 +40,10 @@ class BasicTransformer extends \org\allbinary\logic\visual\transform\AbTransform
             }
             $this->setInputStream_1((new \java\io\ByteArrayInputStream())->jinit_ByteArrayInputStream_1($decrypted));
             $this->setURIResolver_1((new \org\allbinary\data\tree\dom\BasicUriResolver())->jinit_BasicUriResolver_1(\org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->ENCRYPTED_EXTENSION));
-        } catch (\Throwable $jxN73432) {
-            $jcN73432 = \JR::caught($jxN73432);
-            if (($jcN73432 is \java\lang\Exception)) {
-                $e = $jcN73432;
+        } catch (\Throwable $jxN73632) {
+            $jcN73632 = \JR::caught($jxN73632);
+            if (($jcN73632 is \java\lang\Exception)) {
+                $e = $jcN73632;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Failed to get Encrypted File: ');
@@ -54,7 +54,7 @@ class BasicTransformer extends \org\allbinary\logic\visual\transform\AbTransform
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73432;
+                throw $jxN73632;
             }
         } finally {
             $this->streamUtil->close_1($outputStream);
@@ -75,16 +75,16 @@ class BasicTransformer extends \org\allbinary\logic\visual\transform\AbTransform
             }
             $this->setInputStream_1((new \java\io\ByteArrayInputStream())->jinit_ByteArrayInputStream_1($decrypted));
             $this->setURIResolver_1((new \org\allbinary\data\tree\dom\BasicUriResolver())->jinit_BasicUriResolver_1(\org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->ENCRYPTED_EXTENSION));
-        } catch (\Throwable $jxN74576) {
-            $jcN74576 = \JR::caught($jxN74576);
-            if (($jcN74576 is \java\lang\Exception)) {
-                $e = $jcN74576;
+        } catch (\Throwable $jxN74776) {
+            $jcN74776 = \JR::caught($jxN74776);
+            if (($jcN74776 is \java\lang\Exception)) {
+                $e = $jcN74776;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4(('Failed to set with template: ' . \JR::str($this->getTransformInfoInterface_0()->getTemplateFilePath_0())), $this, 'setEncryptedTemplateFileAsInputStream()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74576;
+                throw $jxN74776;
             }
         } finally {
             $this->streamUtil->close_1($outputStream);
@@ -161,16 +161,16 @@ class BasicTransformer extends \org\allbinary\logic\visual\transform\AbTransform
             } else {
                 $this->setEncryptedTemplateAsInputStream_0();
             }
-        } catch (\Throwable $jxN75541) {
-            $jcN75541 = \JR::caught($jxN75541);
-            if (($jcN75541 is \java\lang\Exception)) {
-                $e = $jcN75541;
+        } catch (\Throwable $jxN75741) {
+            $jcN75741 = \JR::caught($jxN75741);
+            if (($jcN75741 is \java\lang\Exception)) {
+                $e = $jcN75741;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4('Failed to get Template Data', $this, 'setTemplateAsInputStream()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN75541;
+                throw $jxN75741;
             }
         } finally {
             $this->streamUtil->close_1($outputStream);

@@ -51,13 +51,13 @@ class GameCanvasInputProcessor extends \org\allbinary\game\input\InputProcessor 
             $keyCodeAsInteger = $this->smallIntegerSingletonFactory->getAtNoThrow_1($keyCode);
             $this->downKeyEventHandler->fireEventI_1($keyCodeAsInteger);
             $this->downKeyEventHandler->getInstanceForDevice_1($deviceId)->fireEventI_1($keyCodeAsInteger);
-        } catch (\Throwable $jxN83865) {
-            $jcN83865 = \JR::caught($jxN83865);
-            if (($jcN83865 is \java\lang\Exception)) {
-                $e = $jcN83865;
+        } catch (\Throwable $jxN84106) {
+            $jcN84106 = \JR::caught($jxN84106);
+            if (($jcN84106 is \java\lang\Exception)) {
+                $e = $jcN84106;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->ADD_KEY_EVENT, $e);
             } else {
-                throw $jxN83865;
+                throw $jxN84106;
             }
         }
     }
@@ -75,13 +75,13 @@ class GameCanvasInputProcessor extends \org\allbinary\game\input\InputProcessor 
             } else {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->gameInputStrings->NO_KEY)->appendint_1($keyCode)->toString_0(), $this, $this->gameInputStrings->REMOVE_KEY_EVENT);
             }
-        } catch (\Throwable $jxN84756) {
-            $jcN84756 = \JR::caught($jxN84756);
-            if (($jcN84756 is \java\lang\Exception)) {
-                $e = $jcN84756;
+        } catch (\Throwable $jxN84997) {
+            $jcN84997 = \JR::caught($jxN84997);
+            if (($jcN84997 is \java\lang\Exception)) {
+                $e = $jcN84997;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->REMOVE_KEY_EVENT, $e);
             } else {
-                throw $jxN84756;
+                throw $jxN84997;
             }
         }
     }

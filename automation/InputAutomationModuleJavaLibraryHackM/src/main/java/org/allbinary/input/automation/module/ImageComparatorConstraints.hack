@@ -90,10 +90,10 @@ class ImageComparatorConstraints extends \java\lang\Object_ implements \org\allb
         }
     }
     public function isCollisionWithAvoidRectangles_1(dynamic $a1): bool {
-        if (\JR::isA($a1, 'Rectangle')) {
+        if ((\JR::isA($a1, 'Rectangle') || $a1 === null)) {
             return $this->isCollisionWithAvoidRectangles_1_Rectangle($a1);
         }
-        if (\JR::isA($a1, 'GPoint')) {
+        if ((\JR::isA($a1, 'GPoint') || $a1 === null)) {
             return $this->isCollisionWithAvoidRectangles_1_GPoint($a1);
         }
         return $this->isCollisionWithAvoidRectangles_1_Rectangle($a1);

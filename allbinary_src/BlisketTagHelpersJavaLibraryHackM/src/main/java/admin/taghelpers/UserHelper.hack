@@ -47,17 +47,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN88984) {
-            $jcN88984 = \JR::caught($jxN88984);
-            if (($jcN88984 is \java\lang\Exception)) {
-                $e = $jcN88984;
+        } catch (\Throwable $jxN90098) {
+            $jcN90098 = \JR::caught($jxN90098);
+            if (($jcN90098 is \java\lang\Exception)) {
+                $e = $jcN90098;
             $error = (('Failed to remove user with ' . \JR::s(\org\allbinary\business\user\UserData::$USERNAME)) . ' from User table');
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN88984;
+                throw $jxN90098;
             }
         }
     }
@@ -75,17 +75,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'add()');
             }
             return $success;
-        } catch (\Throwable $jxN89782) {
-            $jcN89782 = \JR::caught($jxN89782);
-            if (($jcN89782 is \java\lang\Exception)) {
-                $e = $jcN89782;
+        } catch (\Throwable $jxN90896) {
+            $jcN90896 = \JR::caught($jxN90896);
+            if (($jcN90896 is \java\lang\Exception)) {
+                $e = $jcN90896;
             $error = 'Failed to add User';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'add()', $e);
             }
             return $error;
             } else {
-                throw $jxN89782;
+                throw $jxN90896;
             }
         }
     }
@@ -99,17 +99,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN90495) {
-            $jcN90495 = \JR::caught($jxN90495);
-            if (($jcN90495 is \java\lang\Exception)) {
-                $e = $jcN90495;
+        } catch (\Throwable $jxN91609) {
+            $jcN91609 = \JR::caught($jxN91609);
+            if (($jcN91609 is \java\lang\Exception)) {
+                $e = $jcN91609;
             $error = 'Failed to add User';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN90495;
+                throw $jxN91609;
             }
         }
     }
@@ -120,17 +120,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN91042) {
-            $jcN91042 = \JR::caught($jxN91042);
-            if (($jcN91042 is \java\lang\Exception)) {
-                $e = $jcN91042;
+        } catch (\Throwable $jxN92156) {
+            $jcN92156 = \JR::caught($jxN92156);
+            if (($jcN92156 is \java\lang\Exception)) {
+                $e = $jcN92156;
             $error = 'Failed to drop user table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN91042;
+                throw $jxN92156;
             }
         }
     }
@@ -141,17 +141,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN91476) {
-            $jcN91476 = \JR::caught($jxN91476);
-            if (($jcN91476 is \java\lang\Exception)) {
-                $e = $jcN91476;
+        } catch (\Throwable $jxN92590) {
+            $jcN92590 = \JR::caught($jxN92590);
+            if (($jcN92590 is \java\lang\Exception)) {
+                $e = $jcN92590;
             $error = 'Failed to create user table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN91476;
+                throw $jxN92590;
             }
         }
     }
@@ -163,17 +163,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN91880) {
-            $jcN91880 = \JR::caught($jxN91880);
-            if (($jcN91880 is \java\lang\Exception)) {
-                $e = $jcN91880;
+        } catch (\Throwable $jxN92994) {
+            $jcN92994 = \JR::caught($jxN92994);
+            if (($jcN92994 is \java\lang\Exception)) {
+                $e = $jcN92994;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN91880;
+                throw $jxN92994;
             }
         }
     }
@@ -185,17 +185,17 @@ class UserHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN92359) {
-            $jcN92359 = \JR::caught($jxN92359);
-            if (($jcN92359 is \java\lang\Exception)) {
-                $e = $jcN92359;
+        } catch (\Throwable $jxN93473) {
+            $jcN93473 = \JR::caught($jxN93473);
+            if (($jcN93473 is \java\lang\Exception)) {
+                $e = $jcN93473;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN92359;
+                throw $jxN93473;
             }
         }
     }

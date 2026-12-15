@@ -1,7 +1,7 @@
 // Generated Code Do Not Modify
 namespace org\allbinary\gui\swing\workers;
 
-class JListSwingWorker extends \org\allbinary\gui\swing\workers\SwingWorker {
+class JListSwingWorker extends \javax\swing\SwingWorker {
     public dynamic $jList = null;
     public dynamic $listModel = null;
     public static bool $jci_JListSwingWorker = false;

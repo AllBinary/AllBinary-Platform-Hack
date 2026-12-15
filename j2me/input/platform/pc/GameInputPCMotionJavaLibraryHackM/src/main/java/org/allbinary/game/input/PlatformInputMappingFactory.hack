@@ -34,14 +34,14 @@ class PlatformInputMappingFactory extends \java\lang\Object_ {
             if ((\JR::same($this->inputToGameKeyMapping, \org\allbinary\game\input\mapping\PersistentInputMapping::getNullInstance_0()))) {
                 $this->inputToGameKeyMapping = (new \org\allbinary\game\input\MotionLaptopGameInputMapping())->jinit_MotionLaptopGameInputMapping_0();
             }
-        } catch (\Throwable $jxN68221) {
-            $jcN68221 = \JR::caught($jxN68221);
-            if (($jcN68221 is \java\lang\Exception)) {
-                $e = $jcN68221;
+        } catch (\Throwable $jxN68247) {
+            $jcN68247 = \JR::caught($jxN68247);
+            if (($jcN68247 is \java\lang\Exception)) {
+                $e = $jcN68247;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             } else {
-                throw $jxN68221;
+                throw $jxN68247;
             }
         }
         return $this->inputToGameKeyMapping;

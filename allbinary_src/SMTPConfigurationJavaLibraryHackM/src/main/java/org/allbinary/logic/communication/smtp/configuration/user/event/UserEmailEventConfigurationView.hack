@@ -46,10 +46,10 @@ class UserEmailEventConfigurationView extends \java\lang\Object_ implements \org
         $this->userEmailEventConfigurationInterface = $userEmailEventConfigurationInterface;
     }
     public function jinit_UserEmailEventConfigurationView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_UserEmailEventConfigurationView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'UserEmailEventConfigurationInterface')) {
+        if ((\JR::isA($a1, 'UserEmailEventConfigurationInterface') || $a1 === null)) {
             return $this->jinit_UserEmailEventConfigurationView_1_UserEmailEventConfigurationInterface($a1);
         }
         return $this->jinit_UserEmailEventConfigurationView_1_Node($a1);

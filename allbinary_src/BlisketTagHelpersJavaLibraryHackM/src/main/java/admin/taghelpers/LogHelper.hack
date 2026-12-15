@@ -26,34 +26,34 @@ class LogHelper extends \admin\taghelpers\BasicTable {
     public function drop_0(): dynamic {
         try {
             return \org\allbinary\data\tables\log\LogTableEntityFactory::getInstance_0()->getLogTableEntityInstance_0()->dropTable_0();
-        } catch (\Throwable $jxN71800) {
-            $jcN71800 = \JR::caught($jxN71800);
-            if (($jcN71800 is \java\lang\Exception)) {
-                $e = $jcN71800;
+        } catch (\Throwable $jxN71855) {
+            $jcN71855 = \JR::caught($jxN71855);
+            if (($jcN71855 is \java\lang\Exception)) {
+                $e = $jcN71855;
             $error = 'Failed to drop log table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN71800;
+                throw $jxN71855;
             }
         }
     }
     public function create_0(): dynamic {
         try {
             return \org\allbinary\data\tables\log\LogTableEntityFactory::getInstance_0()->getLogTableEntityInstance_0()->createTable_0();
-        } catch (\Throwable $jxN72089) {
-            $jcN72089 = \JR::caught($jxN72089);
-            if (($jcN72089 is \java\lang\Exception)) {
-                $e = $jcN72089;
+        } catch (\Throwable $jxN72144) {
+            $jcN72144 = \JR::caught($jxN72144);
+            if (($jcN72144 is \java\lang\Exception)) {
+                $e = $jcN72144;
             $error = 'Failed to create new log table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN72089;
+                throw $jxN72144;
             }
         }
     }
@@ -66,17 +66,17 @@ class LogHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN72363) {
-            $jcN72363 = \JR::caught($jxN72363);
-            if (($jcN72363 is \java\lang\Exception)) {
-                $e = $jcN72363;
+        } catch (\Throwable $jxN72418) {
+            $jcN72418 = \JR::caught($jxN72418);
+            if (($jcN72418 is \java\lang\Exception)) {
+                $e = $jcN72418;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN72363;
+                throw $jxN72418;
             }
         }
     }
@@ -88,17 +88,17 @@ class LogHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN72892) {
-            $jcN72892 = \JR::caught($jxN72892);
-            if (($jcN72892 is \java\lang\Exception)) {
-                $e = $jcN72892;
+        } catch (\Throwable $jxN72947) {
+            $jcN72947 = \JR::caught($jxN72947);
+            if (($jcN72947 is \java\lang\Exception)) {
+                $e = $jcN72947;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN72892;
+                throw $jxN72947;
             }
         }
     }

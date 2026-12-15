@@ -59,26 +59,26 @@ class ZipFileUtil extends \java\lang\Object_ {
                         $streamUtil->get_3($fileInputStream, $outputStream, $byteArray);
                         $outputStream->closeEntry_0();
                         $streamUtil->close_1($fileInputStream);
-                    } catch (\Throwable $jxN72778) {
-                        $jcN72778 = \JR::caught($jxN72778);
-                        if (($jcN72778 is \java\lang\Exception)) {
-                            $e = $jcN72778;
+                    } catch (\Throwable $jxN72819) {
+                        $jcN72819 = \JR::caught($jxN72819);
+                        if (($jcN72819 is \java\lang\Exception)) {
+                            $e = $jcN72819;
                         $this->logUtil->putF_3(('Skipping File (Probably Local): ' . \JR::s($file->getPath_0())), $this, 'create()');
                         } else {
-                            throw $jxN72778;
+                            throw $jxN72819;
                         }
                     }
                 }
                 $current = \JR::i32($current + 1);
             }
             $streamUtil->close_1($outputStream);
-        } catch (\Throwable $jxN72010) {
-            $jcN72010 = \JR::caught($jxN72010);
-            if (($jcN72010 is \java\lang\Exception)) {
-                $e = $jcN72010;
+        } catch (\Throwable $jxN72051) {
+            $jcN72051 = \JR::caught($jxN72051);
+            if (($jcN72051 is \java\lang\Exception)) {
+                $e = $jcN72051;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create', $e);
             } else {
-                throw $jxN72010;
+                throw $jxN72051;
             }
         }
     }

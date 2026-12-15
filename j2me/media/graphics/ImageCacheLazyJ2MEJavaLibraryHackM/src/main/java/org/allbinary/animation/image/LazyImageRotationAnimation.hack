@@ -35,7 +35,7 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
         $this->scaleProperties = $scaleProperties;
         $this->NULL_INDEX_ANIMATION = \org\allbinary\animation\NullRotationAnimationFactory::getFactoryInstance_0()->getInstance_1(0);
         
-        $this->animation = (new \org\allbinary\animation\image\LazyImageRotationAnimation_ActualRotationAnimation())->jinit_LazyImageRotationAnimation_ActualRotationAnimation_1($this);
+        $this->animation = ((dynamic $jlocal) ==> { $jlocal->animationBehavior = $animationBehavior; return $jlocal; })((new \org\allbinary\animation\image\LazyImageRotationAnimation_ActualRotationAnimation())->jinit_LazyImageRotationAnimation_ActualRotationAnimation_1($this));
         return $this;
     }
     public function setRealAnimation_0(): void {
@@ -44,13 +44,13 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
             $this->animationInterfaceFactoryInterface->setInitialScale_1($this->scaleProperties);
             $this->animation = $this->animationInterfaceFactoryInterface->getInstance_1($this->instanceId);
             $this->animation->setState_1($animation);
-        } catch (\Throwable $jxN77118) {
-            $jcN77118 = \JR::caught($jxN77118);
-            if (($jcN77118 is \java\lang\Exception)) {
-                $e = $jcN77118;
+        } catch (\Throwable $jxN77305) {
+            $jcN77305 = \JR::caught($jxN77305);
+            if (($jcN77305 is \java\lang\Exception)) {
+                $e = $jcN77305;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, self::$SET_REAL_ANIMATION, $e);
             } else {
-                throw $jxN77118;
+                throw $jxN77305;
             }
         }
     }
@@ -159,26 +159,26 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
     public function paintXY_3(dynamic $graphics, int $x, int $y): void {
         try {
             $this->animation->paintXY_3($graphics, $x, $y);
-        } catch (\Throwable $jxN80150) {
-            $jcN80150 = \JR::caught($jxN80150);
-            if (($jcN80150 is \java\lang\Exception)) {
-                $e = $jcN80150;
+        } catch (\Throwable $jxN80337) {
+            $jcN80337 = \JR::caught($jxN80337);
+            if (($jcN80337 is \java\lang\Exception)) {
+                $e = $jcN80337;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN80150;
+                throw $jxN80337;
             }
         }
     }
     public function paintThreedXYZ_4(dynamic $graphics, int $x, int $y, int $z): void {
         try {
             $this->animation->paintThreedXYZ_4($graphics, $x, $y, $z);
-        } catch (\Throwable $jxN80421) {
-            $jcN80421 = \JR::caught($jxN80421);
-            if (($jcN80421 is \java\lang\Exception)) {
-                $e = $jcN80421;
+        } catch (\Throwable $jxN80608) {
+            $jcN80608 = \JR::caught($jxN80608);
+            if (($jcN80608 is \java\lang\Exception)) {
+                $e = $jcN80608;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN80421;
+                throw $jxN80608;
             }
         }
     }
@@ -190,6 +190,7 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
 }
 
 class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\animation\RotationAnimation {
+    public dynamic $animationBehavior = null;
     public dynamic $lazyImageRotationAnimation = null;
     public int $index = 0;
     public static bool $jci_LazyImageRotationAnimation_ActualRotationAnimation = false;
@@ -220,14 +221,14 @@ class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\
                 try {
                     \org\allbinary\image\ImageCacheFactory::getInstance_0()->insertFirst_1($this->jouter);
                     $this->lazyImageRotationAnimation->animation = $this->lazyImageRotationAnimation->NULL_INDEX_ANIMATION;
-                } catch (\Throwable $jxN76167) {
-                    $jcN76167 = \JR::caught($jxN76167);
-                    if (($jcN76167 is \java\lang\Exception)) {
-                        $e = $jcN76167;
+                } catch (\Throwable $jxN76354) {
+                    $jcN76354 = \JR::caught($jxN76354);
+                    if (($jcN76354 is \java\lang\Exception)) {
+                        $e = $jcN76354;
                     $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                     $logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                     } else {
-                        throw $jxN76167;
+                        throw $jxN76354;
                     }
                 }
             }
@@ -235,14 +236,14 @@ class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\
                 try {
                     \org\allbinary\image\ImageCacheFactory::getInstance_0()->insertFirst_1($this->jouter);
                     $this->lazyImageRotationAnimation->animation = $this->lazyImageRotationAnimation->NULL_INDEX_ANIMATION;
-                } catch (\Throwable $jxN76521) {
-                    $jcN76521 = \JR::caught($jxN76521);
-                    if (($jcN76521 is \java\lang\Exception)) {
-                        $e = $jcN76521;
+                } catch (\Throwable $jxN76708) {
+                    $jcN76708 = \JR::caught($jxN76708);
+                    if (($jcN76708 is \java\lang\Exception)) {
+                        $e = $jcN76708;
                     $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                     $logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                     } else {
-                        throw $jxN76521;
+                        throw $jxN76708;
                     }
                 }
             }

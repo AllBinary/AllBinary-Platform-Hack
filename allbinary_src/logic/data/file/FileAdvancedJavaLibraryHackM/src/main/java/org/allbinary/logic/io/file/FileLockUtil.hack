@@ -58,14 +58,14 @@ class FileLockUtil extends \java\lang\Object_ {
     public function getLock_1_AbFile(dynamic $file): dynamic {
         try {
             return $this->getLock_1(\org\allbinary\logic\io\AbFileOutputStream::createFromAbFileAppend_2($file, true));
-        } catch (\Throwable $jxN70366) {
-            $jcN70366 = \JR::caught($jxN70366);
-            if (($jcN70366 is \java\lang\Exception)) {
-                $e = $jcN70366;
+        } catch (\Throwable $jxN70398) {
+            $jcN70398 = \JR::caught($jxN70398);
+            if (($jcN70398 is \java\lang\Exception)) {
+                $e = $jcN70398;
             $this->logUtil->put_4('Exception returns null', $this, 'getLock', $e);
             return null;
             } else {
-                throw $jxN70366;
+                throw $jxN70398;
             }
         } finally {
         }
@@ -74,14 +74,14 @@ class FileLockUtil extends \java\lang\Object_ {
         try {
             $fileLock = $this->getLock_1($fileOutputStream->getChannel_0());
             return $fileLock;
-        } catch (\Throwable $jxN70574) {
-            $jcN70574 = \JR::caught($jxN70574);
-            if (($jcN70574 is \java\lang\Exception)) {
-                $e = $jcN70574;
+        } catch (\Throwable $jxN70606) {
+            $jcN70606 = \JR::caught($jxN70606);
+            if (($jcN70606 is \java\lang\Exception)) {
+                $e = $jcN70606;
             $this->logUtil->put_4('Exception returns null', $this, 'getLock', $e);
             return null;
             } else {
-                throw $jxN70574;
+                throw $jxN70606;
             }
         } finally {
             $this->logUtil->putF_3('Finally - Closing FileOutputStream', $this, 'getLock');
@@ -92,14 +92,14 @@ class FileLockUtil extends \java\lang\Object_ {
         try {
             $fileLock = $fileChannel->tryLock_0();
             return $fileLock;
-        } catch (\Throwable $jxN70882) {
-            $jcN70882 = \JR::caught($jxN70882);
-            if (($jcN70882 is \java\lang\Exception)) {
-                $e = $jcN70882;
+        } catch (\Throwable $jxN70914) {
+            $jcN70914 = \JR::caught($jxN70914);
+            if (($jcN70914 is \java\lang\Exception)) {
+                $e = $jcN70914;
             $this->logUtil->put_4('Exception returns null', $this, 'getLock', $e);
             return null;
             } else {
-                throw $jxN70882;
+                throw $jxN70914;
             }
         } finally {
             $this->logUtil->putF_3('Finally - Closing FileChannel', $this, 'getLock');
@@ -107,13 +107,13 @@ class FileLockUtil extends \java\lang\Object_ {
         }
     }
     public function getLock_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'AbFile')) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null)) {
             return $this->getLock_1_AbFile($a1);
         }
-        if (\JR::isA($a1, 'AbFileOutputStream')) {
+        if ((\JR::isA($a1, 'AbFileOutputStream') || $a1 === null)) {
             return $this->getLock_1_AbFileOutputStream($a1);
         }
-        if (\JR::isA($a1, 'FileChannel')) {
+        if ((\JR::isA($a1, 'FileChannel') || $a1 === null)) {
             return $this->getLock_1_FileChannel($a1);
         }
         return $this->getLock_1_AbFile($a1);

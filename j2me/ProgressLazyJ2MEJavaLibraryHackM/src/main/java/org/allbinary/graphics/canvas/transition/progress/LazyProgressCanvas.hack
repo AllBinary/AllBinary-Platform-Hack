@@ -30,13 +30,13 @@ class LazyProgressCanvas extends \org\allbinary\graphics\canvas\transition\progr
             $this->paintable = $this->GAUGE_PAINTABLE;
             \org\allbinary\image\ImageCacheFactory::getInstance_0()->runTask_0();
             \org\allbinary\image\ImageCacheFactory::getInstance_0()->progressEnded_0();
-        } catch (\Throwable $jxN79028) {
-            $jcN79028 = \JR::caught($jxN79028);
-            if (($jcN79028 is \java\lang\Exception)) {
-                $e = $jcN79028;
+        } catch (\Throwable $jxN79111) {
+            $jcN79111 = \JR::caught($jxN79111);
+            if (($jcN79111 is \java\lang\Exception)) {
+                $e = $jcN79111;
             $this->logUtil->putF_3($this->commonStrings->EXCEPTION, $this, $this->commonStrings->END_METHOD_NAME);
             } else {
-                throw $jxN79028;
+                throw $jxN79111;
             }
         }
     }

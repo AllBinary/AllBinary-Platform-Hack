@@ -33,15 +33,15 @@ class TransactionResultEntity extends \org\allbinary\logic\communication\sql\AbS
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'remove');
             }
-        } catch (\Throwable $jxN74425) {
-            $jcN74425 = \JR::caught($jxN74425);
-            if (($jcN74425 is \java\lang\Exception)) {
-                $e = $jcN74425;
+        } catch (\Throwable $jxN74501) {
+            $jcN74501 = \JR::caught($jxN74501);
+            if (($jcN74501 is \java\lang\Exception)) {
+                $e = $jcN74501;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'remove', $e);
             }
             } else {
-                throw $jxN74425;
+                throw $jxN74501;
             }
         }
     }
@@ -59,15 +59,15 @@ class TransactionResultEntity extends \org\allbinary\logic\communication\sql\AbS
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'add');
             }
-        } catch (\Throwable $jxN74949) {
-            $jcN74949 = \JR::caught($jxN74949);
-            if (($jcN74949 is \java\lang\Exception)) {
-                $e = $jcN74949;
+        } catch (\Throwable $jxN75025) {
+            $jcN75025 = \JR::caught($jxN75025);
+            if (($jcN75025 is \java\lang\Exception)) {
+                $e = $jcN75025;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'add', $e);
             }
             } else {
-                throw $jxN74949;
+                throw $jxN75025;
             }
         }
     }
@@ -86,16 +86,16 @@ class TransactionResultEntity extends \org\allbinary\logic\communication\sql\AbS
             } else {
                 return null;
             }
-        } catch (\Throwable $jxN75644) {
-            $jcN75644 = \JR::caught($jxN75644);
-            if (($jcN75644 is \java\lang\Exception)) {
-                $e = $jcN75644;
+        } catch (\Throwable $jxN75720) {
+            $jcN75720 = \JR::caught($jxN75720);
+            if (($jcN75720 is \java\lang\Exception)) {
+                $e = $jcN75720;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'getTransactionResultInterface', $e);
             }
             return null;
             } else {
-                throw $jxN75644;
+                throw $jxN75720;
             }
         }
     }

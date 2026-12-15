@@ -24,16 +24,16 @@ class ViewHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \taghelpers\ViewHelper())->jinit_ViewHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68956) {
-            $jcN68956 = \JR::caught($jxN68956);
-            if (($jcN68956 is \java\lang\Exception)) {
-                $e = $jcN68956;
+        } catch (\Throwable $jxN69090) {
+            $jcN69090 = \JR::caught($jxN69090);
+            if (($jcN69090 is \java\lang\Exception)) {
+                $e = $jcN69090;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68956;
+                throw $jxN69090;
             }
         }
     }

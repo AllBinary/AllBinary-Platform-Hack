@@ -199,10 +199,10 @@ class OrderHistory extends \org\allbinary\business\user\commerce\inventory\order
         return parent::getPaymentMethod_0();
     }
     public function jinit_OrderHistory_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'BasketInterface') && \JR::isA($a2, 'OrderHistory')) {
+        if ((\JR::isA($a1, 'BasketInterface') || $a1 === null) && (\JR::isA($a2, 'OrderHistory') || $a2 === null)) {
             return $this->jinit_OrderHistory_2_BasketInterface_OrderHistory($a1, $a2);
         }
-        if (\JR::isA($a1, 'BasketInterface') && \JR::isA($a2, 'HashMap')) {
+        if ((\JR::isA($a1, 'BasketInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null)) {
             return $this->jinit_OrderHistory_2_BasketInterface_HashMap($a1, $a2);
         }
         return $this->jinit_OrderHistory_2_BasketInterface_OrderHistory($a1, $a2);

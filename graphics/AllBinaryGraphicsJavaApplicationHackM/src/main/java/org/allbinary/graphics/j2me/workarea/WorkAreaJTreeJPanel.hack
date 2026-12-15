@@ -41,7 +41,7 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
         $this->rootTreeNode->add_1($treeNode);
     }
     public function updateTree_0(): void {
-        $this->workAreaJTree = (new \org\allbinary\graphics\j2me\workarea\JTree())->jinit_JTree_1($this->rootTreeNode);
+        $this->workAreaJTree = (new \javax\swing\JTree())->jinit_JTree_1($this->rootTreeNode);
         $this->workAreaJTree->addMouseListener_1((new \org\allbinary\graphics\j2me\workarea\WorkAreaJTreeJPanel_WorkAreaJTreeJPanel_Anon_updateTree_1())->jinit_WorkAreaJTreeJPanel_WorkAreaJTreeJPanel_Anon_updateTree_1_1($this));
         $this->workAreaPropertiesJPanel->removeAll_0();
         $this->workAreaPropertiesJPanel->add_1($this->workAreaJTree);
@@ -165,13 +165,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
             $this->updateTree_0();
             $this->expand_0();
             $this->repaint_0();
-        } catch (\Throwable $jxN77223) {
-            $jcN77223 = \JR::caught($jxN77223);
-            if (($jcN77223 is \java\lang\Exception)) {
-                $e = $jcN77223;
+        } catch (\Throwable $jxN77266) {
+            $jcN77266 = \JR::caught($jxN77266);
+            if (($jcN77266 is \java\lang\Exception)) {
+                $e = $jcN77266;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'rotateJMenuItemMousePressed', $e);
             } else {
-                throw $jxN77223;
+                throw $jxN77266;
             }
         }
     }
@@ -204,13 +204,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
                     }
                 }
             }
-        } catch (\Throwable $jxN77514) {
-            $jcN77514 = \JR::caught($jxN77514);
-            if (($jcN77514 is \java\lang\Exception)) {
-                $e = $jcN77514;
+        } catch (\Throwable $jxN77557) {
+            $jcN77557 = \JR::caught($jxN77557);
+            if (($jcN77557 is \java\lang\Exception)) {
+                $e = $jcN77557;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'workAreaJTreeMousePressed', $e);
             } else {
-                throw $jxN77514;
+                throw $jxN77557;
             }
         }
     }
@@ -221,13 +221,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
     public function copyJMenuItemMousePressed_1(dynamic $evt): void {
         try {
             $this->copy_0();
-        } catch (\Throwable $jxN78726) {
-            $jcN78726 = \JR::caught($jxN78726);
-            if (($jcN78726 is \java\lang\Exception)) {
-                $e = $jcN78726;
+        } catch (\Throwable $jxN78769) {
+            $jcN78769 = \JR::caught($jxN78769);
+            if (($jcN78769 is \java\lang\Exception)) {
+                $e = $jcN78769;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'copyJMenuItemMousePressed', $e);
             } else {
-                throw $jxN78726;
+                throw $jxN78769;
             }
         }
     }
@@ -242,23 +242,23 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
                 $this->expand_0();
                 $this->repaint_0();
             }
-        } catch (\Throwable $jxN78911) {
-            $jcN78911 = \JR::caught($jxN78911);
-            if (($jcN78911 is \java\lang\Exception)) {
-                $e = $jcN78911;
+        } catch (\Throwable $jxN78954) {
+            $jcN78954 = \JR::caught($jxN78954);
+            if (($jcN78954 is \java\lang\Exception)) {
+                $e = $jcN78954;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'deleteJMenuItemMousePressed', $e);
             } else {
-                throw $jxN78911;
+                throw $jxN78954;
             }
         }
     }
     public function workAreaPropertiesJPanelMousePressed_1(dynamic $evt): void {
     }
     public function getNode_1(dynamic $a1): dynamic {
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             return $this->getNode_1_TreePathA($a1);
         }
-        if (\JR::isA($a1, 'TreePath')) {
+        if ((\JR::isA($a1, 'TreePath') || $a1 === null)) {
             return $this->getNode_1_TreePath($a1);
         }
         return $this->getNode_1_TreePathA($a1);

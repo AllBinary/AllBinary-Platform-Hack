@@ -218,13 +218,13 @@ class UnitLayer extends \org\allbinary\game\layer\AdvancedRTSGameLayer implement
                 $this->getUnitWaypointBehavior_0()->getPossibleTargetList_0()->add_1($layerInterface);
                 $layerInterface->onMovementFound_1($this->getTrackingEvent_0());
             }
-        } catch (\Throwable $jxN107130) {
-            $jcN107130 = \JR::caught($jxN107130);
-            if (($jcN107130 is \java\lang\Exception)) {
-                $e = $jcN107130;
+        } catch (\Throwable $jxN108436) {
+            $jcN108436 = \JR::caught($jxN108436);
+            if (($jcN108436 is \java\lang\Exception)) {
+                $e = $jcN108436;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onMovement', $e);
             } else {
-                throw $jxN107130;
+                throw $jxN108436;
             }
         }
     }
@@ -526,13 +526,13 @@ class UnitLayer extends \org\allbinary\game\layer\AdvancedRTSGameLayer implement
             if (($this->getUnitWaypointBehavior_0()->isMovingFromStopped_0() && $this->isVisible_0())) {
                 \org\allbinary\media\audio\SecondaryPlayerQueueFactory::getInstance_0()->add_1($this->moveSoundInterface);
             }
-        } catch (\Throwable $jxN116792) {
-            $jcN116792 = \JR::caught($jxN116792);
-            if (($jcN116792 is \java\lang\Exception)) {
-                $e = $jcN116792;
+        } catch (\Throwable $jxN118098) {
+            $jcN118098 = \JR::caught($jxN118098);
+            if (($jcN118098 is \java\lang\Exception)) {
+                $e = $jcN118098;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'move', $e);
             } else {
-                throw $jxN116792;
+                throw $jxN118098;
             }
         }
     }

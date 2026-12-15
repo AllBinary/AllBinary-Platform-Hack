@@ -30,16 +30,16 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
         try {
             $data = (new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2(\org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfigData::getInstance_0()->UNCRYPTED_EXTENSION, \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfigData::getInstance_0()->ENCRYPTED_EXTENSION)->get_1($objectConfigFileAbPath);
             return $this->getInstance_3($abeClientInformation, $transformInfoInterface, \org\allbinary\data\tree\dom\document\DomDocumentHelper::create_1($data));
-        } catch (\Throwable $jxN71332) {
-            $jcN71332 = \JR::caught($jxN71332);
-            if (($jcN71332 is \java\lang\Exception)) {
-                $e = $jcN71332;
+        } catch (\Throwable $jxN72514) {
+            $jcN72514 = \JR::caught($jxN72514);
+            if (($jcN72514 is \java\lang\Exception)) {
+                $e = $jcN72514;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Could Not Load Object Config', self::getInstance_0(), $this->commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71332;
+                throw $jxN72514;
             }
         }
     }
@@ -51,10 +51,10 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             } else {
                 return (new \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfig())->jinit_TransformInfoObjectConfig_1($transformInfoInterface);
             }
-        } catch (\Throwable $jxN71800) {
-            $jcN71800 = \JR::caught($jxN71800);
-            if (($jcN71800 is \java\lang\Exception)) {
-                $e = $jcN71800;
+        } catch (\Throwable $jxN72982) {
+            $jcN72982 = \JR::caught($jxN72982);
+            if (($jcN72982 is \java\lang\Exception)) {
+                $e = $jcN72982;
             $error = 'Failed To Get Instance: ';
             if (($transformInfoInterface !== null)) {
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
@@ -64,7 +64,7 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71800;
+                throw $jxN72982;
             }
         }
     }
@@ -76,10 +76,10 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             } else {
                 return (new \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfig())->jinit_TransformInfoObjectConfig_2($transformInfoInterface, $document);
             }
-        } catch (\Throwable $jxN72396) {
-            $jcN72396 = \JR::caught($jxN72396);
-            if (($jcN72396 is \java\lang\Exception)) {
-                $e = $jcN72396;
+        } catch (\Throwable $jxN73578) {
+            $jcN73578 = \JR::caught($jxN73578);
+            if (($jcN73578 is \java\lang\Exception)) {
+                $e = $jcN73578;
             $error = 'Failed To Get Instance: ';
             if (($transformInfoInterface !== null)) {
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
@@ -89,15 +89,15 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72396;
+                throw $jxN73578;
             }
         }
     }
     public function getInstance_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'TransformInfoInterface') && \JR::isA($a3, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'TransformInfoInterface') || $a2 === null) && (\JR::isA($a3, 'AbPath') || $a3 === null)) {
             return $this->getInstance_3_AbeClientInformationInterface_TransformInfoInterface_AbPath($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'TransformInfoInterface') && \JR::isA($a3, 'Document')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'TransformInfoInterface') || $a2 === null) && (\JR::isA($a3, 'Document') || $a3 === null)) {
             return $this->getInstance_3_AbeClientInformationInterface_TransformInfoInterface_Document($a1, $a2, $a3);
         }
         return $this->getInstance_3_AbeClientInformationInterface_TransformInfoInterface_AbPath($a1, $a2, $a3);

@@ -57,10 +57,10 @@ class ClassUtil extends \java\lang\Object_ {
         }
     }
     public static function viewAll_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isA($a1, 'Class') && \JR::isStr($a2)) {
+        if ((\JR::isA($a1, 'Class') || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return self::viewAll_2_Class_String($a1, $a2);
         }
-        if (\JR::isStr($a2)) {
+        if ((\JR::isStr($a2) || $a2 === null)) {
             return self::viewAll_2_Any_String($a1, $a2);
         }
         return self::viewAll_2_Class_String($a1, $a2);

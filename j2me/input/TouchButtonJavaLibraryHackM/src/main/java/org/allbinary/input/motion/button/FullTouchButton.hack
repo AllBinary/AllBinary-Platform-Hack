@@ -32,13 +32,13 @@ class FullTouchButton extends \org\allbinary\input\motion\button\TouchButton {
             $this->animationX = \JR::arith('PLUS', $point->getX_0(), $this->xBorder);
             $this->animationY = \JR::arith('PLUS', $point->getY_0(), $this->yBorder);
             $this->hintAnimationY = \JR::shr(\JR::arith('MINUS', $this->animationY, $this->rectangleP->getHeight_0()), 1);
-        } catch (\Throwable $jxN68785) {
-            $jcN68785 = \JR::caught($jxN68785);
-            if (($jcN68785 is \java\lang\Exception)) {
-                $e = $jcN68785;
+        } catch (\Throwable $jxN68835) {
+            $jcN68835 = \JR::caught($jxN68835);
+            if (($jcN68835 is \java\lang\Exception)) {
+                $e = $jcN68835;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateRectangle', $e);
             } else {
-                throw $jxN68785;
+                throw $jxN68835;
             }
         }
     }

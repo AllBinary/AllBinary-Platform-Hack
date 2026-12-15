@@ -39,16 +39,16 @@ class CategoryAbstractFactory extends \java\lang\Object_ implements \org\allbina
             }
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryName);
             return (new \org\allbinary\business\category\Category_())->jinit_Category_1($categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN70416) {
-            $jcN70416 = \JR::caught($jxN70416);
-            if (($jcN70416 is \java\lang\Exception)) {
-                $e = $jcN70416;
+        } catch (\Throwable $jxN71590) {
+            $jcN71590 = \JR::caught($jxN71590);
+            if (($jcN71590 is \java\lang\Exception)) {
+                $e = $jcN71590;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN70416;
+                throw $jxN71590;
             }
         }
     }
@@ -59,16 +59,16 @@ class CategoryAbstractFactory extends \java\lang\Object_ implements \org\allbina
             }
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryName);
             return (new \org\allbinary\business\category\Category_())->jinit_Category_3($rootCategoryInterface, $parentCategoryInterface, $categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN70857) {
-            $jcN70857 = \JR::caught($jxN70857);
-            if (($jcN70857 is \java\lang\Exception)) {
-                $e = $jcN70857;
+        } catch (\Throwable $jxN72031) {
+            $jcN72031 = \JR::caught($jxN72031);
+            if (($jcN72031 is \java\lang\Exception)) {
+                $e = $jcN72031;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(CategoryInterface, CategoryInterface , String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN70857;
+                throw $jxN72031;
             }
         }
     }
@@ -79,16 +79,16 @@ class CategoryAbstractFactory extends \java\lang\Object_ implements \org\allbina
             }
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($node);
             return (new \org\allbinary\business\category\Category_())->jinit_Category_1($categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN71348) {
-            $jcN71348 = \JR::caught($jxN71348);
-            if (($jcN71348 is \java\lang\Exception)) {
-                $e = $jcN71348;
+        } catch (\Throwable $jxN72522) {
+            $jcN72522 = \JR::caught($jxN72522);
+            if (($jcN72522 is \java\lang\Exception)) {
+                $e = $jcN72522;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(Node, int)', $e);
             }
             return null;
             } else {
-                throw $jxN71348;
+                throw $jxN72522;
             }
         }
     }
@@ -99,16 +99,16 @@ class CategoryAbstractFactory extends \java\lang\Object_ implements \org\allbina
             }
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($node);
             return (new \org\allbinary\business\category\Category_())->jinit_Category_3($rootCategoryInterface, $parentCategoryInterface, $categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN71785) {
-            $jcN71785 = \JR::caught($jxN71785);
-            if (($jcN71785 is \java\lang\Exception)) {
-                $e = $jcN71785;
+        } catch (\Throwable $jxN72959) {
+            $jcN72959 = \JR::caught($jxN72959);
+            if (($jcN72959 is \java\lang\Exception)) {
+                $e = $jcN72959;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(CategoryInterface, CategoryInterface, Node, int)', $e);
             }
             return null;
             } else {
-                throw $jxN71785;
+                throw $jxN72959;
             }
         }
     }
@@ -119,36 +119,36 @@ class CategoryAbstractFactory extends \java\lang\Object_ implements \org\allbina
             }
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\CategoryPropertiesFactory())->jinit_CategoryPropertiesFactory_1($categoryPropertiesHashMap);
             return (new \org\allbinary\business\category\Category_())->jinit_Category_3($rootCategoryInterface, $parentCategoryInterface, $categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN72273) {
-            $jcN72273 = \JR::caught($jxN72273);
-            if (($jcN72273 is \java\lang\Exception)) {
-                $e = $jcN72273;
+        } catch (\Throwable $jxN73447) {
+            $jcN73447 = \JR::caught($jxN73447);
+            if (($jcN73447 is \java\lang\Exception)) {
+                $e = $jcN73447;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->CATEGORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(CategoryInterface, CategoryInterface, HashMap)', $e);
             }
             return null;
             } else {
-                throw $jxN72273;
+                throw $jxN73447;
             }
         }
     }
     public function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->getInstance_1_String($a1);
         }
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->getInstance_1_Node($a1);
         }
         return $this->getInstance_1_String($a1);
     }
     public function getInstance_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isStr($a3)) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return $this->getInstance_3_CategoryInterface_CategoryInterface_String($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isA($a3, 'Node')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isA($a3, 'Node') || $a3 === null)) {
             return $this->getInstance_3_CategoryInterface_CategoryInterface_Node($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'CategoryInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isA($a3, 'HashMap')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isA($a3, 'HashMap') || $a3 === null)) {
             return $this->getInstance_3_CategoryInterface_CategoryInterface_HashMap($a1, $a2, $a3);
         }
         return $this->getInstance_3_CategoryInterface_CategoryInterface_String($a1, $a2, $a3);

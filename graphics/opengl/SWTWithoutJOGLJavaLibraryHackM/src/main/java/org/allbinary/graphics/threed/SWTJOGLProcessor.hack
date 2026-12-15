@@ -97,7 +97,7 @@ class SWTJOGLProcessor_SWTJOGLProcessor_Anon_glHolder_1 extends \org\allbinary\g
         (new \ReflectionMethod(parent::class, 'run_1_AllBinaryRendererBase2'))->invoke($this, $a1);
     }
     public function run_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'AllBinaryRendererBase2')) {
+        if ((\JR::isA($a1, 'AllBinaryRendererBase2') || $a1 === null)) {
             $this->run_1_AllBinaryRendererBase2($a1); return;
         }
         $this->run_1_Any($a1); return;

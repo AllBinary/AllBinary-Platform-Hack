@@ -49,13 +49,13 @@ class LayerManagerEventHandler extends \org\allbinary\logic\util\event\handler\B
             try {
                 $layerManagerEventListener = $this->list->objectArray->a[$index];
                 $layerManagerEventListener->onCreateLayerManagerEvent_1($eventObject);
-            } catch (\Throwable $jxN68394) {
-                $jcN68394 = \JR::caught($jxN68394);
-                if (($jcN68394 is \java\lang\Exception)) {
-                    $e = $jcN68394;
+            } catch (\Throwable $jxN68420) {
+                $jcN68420 = \JR::caught($jxN68420);
+                if (($jcN68420 is \java\lang\Exception)) {
+                    $e = $jcN68420;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68394;
+                    throw $jxN68420;
                 }
             }
         }
@@ -67,13 +67,13 @@ class LayerManagerEventHandler extends \org\allbinary\logic\util\event\handler\B
             try {
                 $layerManagerEventListener = $this->list->objectArray->a[$index];
                 $layerManagerEventListener->onDeleteLayerManagerEvent_1($eventObject);
-            } catch (\Throwable $jxN68887) {
-                $jcN68887 = \JR::caught($jxN68887);
-                if (($jcN68887 is \java\lang\Exception)) {
-                    $e = $jcN68887;
+            } catch (\Throwable $jxN68913) {
+                $jcN68913 = \JR::caught($jxN68913);
+                if (($jcN68913 is \java\lang\Exception)) {
+                    $e = $jcN68913;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68887;
+                    throw $jxN68913;
                 }
             }
         }
@@ -86,13 +86,13 @@ class LayerManagerEventHandler extends \org\allbinary\logic\util\event\handler\B
                 $eventListenerInterface = $eventListenerInterfaceList->objectArray->a[$listenerIndex];
                 $layerManagerEventListenerInterface = ($eventListenerInterface);
                 $layerManagerEventListenerInterface->onDeleteLayerManagerEvent_1($eventObject);
-            } catch (\Throwable $jxN69329) {
-                $jcN69329 = \JR::caught($jxN69329);
-                if (($jcN69329 is \java\lang\Exception)) {
-                    $e = $jcN69329;
+            } catch (\Throwable $jxN69355) {
+                $jcN69355 = \JR::caught($jxN69355);
+                if (($jcN69355 is \java\lang\Exception)) {
+                    $e = $jcN69355;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69329;
+                    throw $jxN69355;
                 }
             }
             $listenerIndex = \JR::i32($listenerIndex + 1);

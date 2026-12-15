@@ -165,13 +165,13 @@ class ProductListing extends \java\lang\Object_ implements \views\admin\inventor
             $stringBuffer->append_1($storeFront->getPackageLocation_0());
             $stringBuffer->append_1($this->INVENTORY);
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN82644) {
-            $jcN82644 = \JR::caught($jxN82644);
-            if (($jcN82644 is \java\lang\Exception)) {
-                $e = $jcN82644;
+        } catch (\Throwable $jxN82861) {
+            $jcN82861 = \JR::caught($jxN82861);
+            if (($jcN82861 is \java\lang\Exception)) {
+                $e = $jcN82861;
             throw \JR::t($e);
             } else {
-                throw $jxN82644;
+                throw $jxN82861;
             }
         }
     }
@@ -199,13 +199,13 @@ class ProductListing extends \java\lang\Object_ implements \views\admin\inventor
             }
             $stringBuffer->append_1('All Static Pages Generated<br/>');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN84204) {
-            $jcN84204 = \JR::caught($jxN84204);
-            if (($jcN84204 is \java\lang\Exception)) {
-                $e = $jcN84204;
+        } catch (\Throwable $jxN84421) {
+            $jcN84421 = \JR::caught($jxN84421);
+            if (($jcN84421 is \java\lang\Exception)) {
+                $e = $jcN84421;
             throw \JR::t($e);
             } else {
-                throw $jxN84204;
+                throw $jxN84421;
             }
         }
     }

@@ -30,14 +30,14 @@ class EndLevelNoBuildingSelectedTouchButtonsBuilder extends \org\allbinary\input
             $list->addAllList_1((new \org\allbinary\input\motion\button\BuildingScrollTouchButtonsBuilder())->jinit_BuildingScrollTouchButtonsBuilder_0()->getList_0());
             $this->addList_1($list);
             return $list;
-        } catch (\Throwable $jxN67955) {
-            $jcN67955 = \JR::caught($jxN67955);
-            if (($jcN67955 is \java\lang\Exception)) {
-                $e = $jcN67955;
+        } catch (\Throwable $jxN67978) {
+            $jcN67978 = \JR::caught($jxN67978);
+            if (($jcN67978 is \java\lang\Exception)) {
+                $e = $jcN67978;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN67955;
+                throw $jxN67978;
             }
         }
     }

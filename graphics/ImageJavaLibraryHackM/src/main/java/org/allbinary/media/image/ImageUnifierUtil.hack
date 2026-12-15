@@ -29,7 +29,7 @@ class ImageUnifierUtil extends \java\lang\Object_ {
         return $this;
     }
     public function getDefaultConfiguration_0(): dynamic {
-        $ge = \org\allbinary\media\image\GraphicsEnvironment::getLocalGraphicsEnvironment_0();
+        $ge = \java\awt\GraphicsEnvironment::getLocalGraphicsEnvironment_0();
         $gd = $ge->getDefaultScreenDevice_0();
         return $gd->getDefaultConfiguration_0();
     }

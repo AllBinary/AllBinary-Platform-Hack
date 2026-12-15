@@ -29,14 +29,14 @@ class NoGameNotificationHudSingleton extends \java\lang\Object_ {
         try {
             $basicHudFactory = \org\allbinary\game\graphics\hud\BasicHudFactory::getInstance_0();
             $this->gameNotificationHud = (new \org\allbinary\game\ag\layer\hud\basic\notification\NoGameGameNotificationHud())->jinit_NoGameGameNotificationHud_0();
-        } catch (\Throwable $jxN69103) {
-            $jcN69103 = \JR::caught($jxN69103);
-            if (($jcN69103 is \java\lang\Exception)) {
-                $e = $jcN69103;
+        } catch (\Throwable $jxN69133) {
+            $jcN69133 = \JR::caught($jxN69133);
+            if (($jcN69133 is \java\lang\Exception)) {
+                $e = $jcN69133;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN69103;
+                throw $jxN69133;
             }
         }
         return $this;

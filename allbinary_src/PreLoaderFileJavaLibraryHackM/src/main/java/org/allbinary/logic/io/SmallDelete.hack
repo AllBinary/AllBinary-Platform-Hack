@@ -41,16 +41,16 @@ class SmallDelete extends \java\lang\Object_ {
                 return true;
             }
             return false;
-        } catch (\Throwable $jxN68990) {
-            $jcN68990 = \JR::caught($jxN68990);
-            if (($jcN68990 is \java\lang\Exception)) {
-                $e = $jcN68990;
+        } catch (\Throwable $jxN69015) {
+            $jcN69015 = \JR::caught($jxN69015);
+            if (($jcN69015 is \java\lang\Exception)) {
+                $e = $jcN69015;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'deleteAtStart', $e);
             }
             return false;
             } else {
-                throw $jxN68990;
+                throw $jxN69015;
             }
         }
     }
@@ -69,16 +69,16 @@ class SmallDelete extends \java\lang\Object_ {
                 return true;
             }
             return false;
-        } catch (\Throwable $jxN69716) {
-            $jcN69716 = \JR::caught($jxN69716);
-            if (($jcN69716 is \java\lang\Exception)) {
-                $e = $jcN69716;
+        } catch (\Throwable $jxN69741) {
+            $jcN69741 = \JR::caught($jxN69741);
+            if (($jcN69741 is \java\lang\Exception)) {
+                $e = $jcN69741;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'deleteAtStart', $e);
             }
             return false;
             } else {
-                throw $jxN69716;
+                throw $jxN69741;
             }
         }
     }

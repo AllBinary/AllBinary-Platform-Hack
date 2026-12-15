@@ -29,16 +29,16 @@ class UserView extends \views\business\context\modules\storefront\HttpStoreCompo
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN70266) {
-            $jcN70266 = \JR::caught($jxN70266);
-            if (($jcN70266 is \java\lang\Exception)) {
-                $e = $jcN70266;
+        } catch (\Throwable $jxN70412) {
+            $jcN70412 = \JR::caught($jxN70412);
+            if (($jcN70412 is \java\lang\Exception)) {
+                $e = $jcN70412;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70266;
+                throw $jxN70412;
             }
         }
     }

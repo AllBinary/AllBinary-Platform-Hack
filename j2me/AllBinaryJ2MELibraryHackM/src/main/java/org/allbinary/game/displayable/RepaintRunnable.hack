@@ -25,15 +25,15 @@ class RepaintRunnable extends \org\allbinary\thread\ARunnable {
         try {
             $this->canvas->repaint_0();
             \org\allbinary\graphics\displayable\DisplayInfoSingleton::getInstance_0()->process_0();
-        } catch (\Throwable $jxN74554) {
-            $jcN74554 = \JR::caught($jxN74554);
-            if (($jcN74554 is \java\lang\Exception)) {
-                $e = $jcN74554;
+        } catch (\Throwable $jxN74678) {
+            $jcN74678 = \JR::caught($jxN74678);
+            if (($jcN74678 is \java\lang\Exception)) {
+                $e = $jcN74678;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN74554;
+                throw $jxN74678;
             }
         }
     }

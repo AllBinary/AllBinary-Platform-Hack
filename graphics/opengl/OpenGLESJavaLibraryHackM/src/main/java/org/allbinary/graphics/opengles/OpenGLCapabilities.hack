@@ -104,14 +104,14 @@ class OpenGLCapabilities extends \java\lang\Object_ {
                     }
                     $this->shaderVersion = \java\lang\Integer::parseInt_1(\JS::replace_2($this->glShaderVersionString, \org\allbinary\string\CommonSeps::getInstance_0()->PERIOD, \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING));
                 }
-            } catch (\Throwable $jxN74506) {
-                $jcN74506 = \JR::caught($jxN74506);
-                if (($jcN74506 is \java\lang\Exception)) {
-                    $e = $jcN74506;
+            } catch (\Throwable $jxN75736) {
+                $jcN75736 = \JR::caught($jxN75736);
+                if (($jcN75736 is \java\lang\Exception)) {
+                    $e = $jcN75736;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $METHOD_NAME, $e);
                 } else {
-                    throw $jxN74506;
+                    throw $jxN75736;
                 }
             }
             $this->glRenderer = $gl->glGetString_1(\javax\microedition\khronos\opengles\GL10_jstatics::$GL_RENDERER);
@@ -190,14 +190,14 @@ class OpenGLCapabilities extends \java\lang\Object_ {
             $gl->glGetIntegerv_3(\javax\microedition\khronos\opengles\GL10_jstatics::$GL_MAX_TEXTURE_SIZE, $maxTextureSizeArray, 0);
             $this->maxTextureSize = $maxTextureSizeArray->a[0];
             $this->initialized = true;
-        } catch (\Throwable $jxN74093) {
-            $jcN74093 = \JR::caught($jxN74093);
-            if (($jcN74093 is \java\lang\Exception)) {
-                $e = $jcN74093;
+        } catch (\Throwable $jxN75323) {
+            $jcN75323 = \JR::caught($jxN75323);
+            if (($jcN75323 is \java\lang\Exception)) {
+                $e = $jcN75323;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $METHOD_NAME, $e);
             } else {
-                throw $jxN74093;
+                throw $jxN75323;
             }
         }
     }
@@ -282,14 +282,14 @@ class OpenGLCapabilities extends \java\lang\Object_ {
                 $stringBuffer->append_1($commonSeps->NEW_LINE);
                 $stringBuffer->append_1($this->stringUtil->toString_1($list->objectArray->a[$index]));
             }
-        } catch (\Throwable $jxN78982) {
-            $jcN78982 = \JR::caught($jxN78982);
-            if (($jcN78982 is \java\lang\Exception)) {
-                $e = $jcN78982;
+        } catch (\Throwable $jxN80212) {
+            $jcN80212 = \JR::caught($jxN80212);
+            if (($jcN80212 is \java\lang\Exception)) {
+                $e = $jcN80212;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, $commonStrings->TOSTRING, $e);
             } else {
-                throw $jxN78982;
+                throw $jxN80212;
             }
         }
         return $stringBuffer->toString_0();

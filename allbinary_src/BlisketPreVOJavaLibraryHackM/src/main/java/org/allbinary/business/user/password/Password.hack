@@ -43,16 +43,16 @@ class Password extends \java\lang\Object_ {
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN70706) {
-            $jcN70706 = \JR::caught($jxN70706);
-            if (($jcN70706 is \java\lang\Exception)) {
-                $e = $jcN70706;
+        } catch (\Throwable $jxN70749) {
+            $jcN70749 = \JR::caught($jxN70749);
+            if (($jcN70749 is \java\lang\Exception)) {
+                $e = $jcN70749;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VALIDATIONERROR)) {
                 $this->logUtil->put_4('Failed to validate form', 'Password', $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70706;
+                throw $jxN70749;
             }
         }
     }

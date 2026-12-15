@@ -123,13 +123,13 @@ class ScrollMapPlayerGameInput extends \org\allbinary\game\input\PlayerGameInput
             } else {
                 $this->update_0();
             }
-        } catch (\Throwable $jxN81877) {
-            $jcN81877 = \JR::caught($jxN81877);
-            if (($jcN81877 is \java\lang\Exception)) {
-                $e = $jcN81877;
+        } catch (\Throwable $jxN82061) {
+            $jcN82061 = \JR::caught($jxN82061);
+            if (($jcN82061 is \java\lang\Exception)) {
+                $e = $jcN82061;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->PROCESS_INPUT, $e);
             } else {
-                throw $jxN81877;
+                throw $jxN82061;
             }
         }
     }

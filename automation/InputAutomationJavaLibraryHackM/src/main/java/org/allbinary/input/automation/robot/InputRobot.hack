@@ -21,7 +21,7 @@ class InputRobot extends \java\lang\Object_ implements \org\allbinary\input\auto
     public function jinit_InputRobot_1(dynamic $graphicsDevice): this {
         $this->jinit_Object_0();
         $this->initFields_InputRobot();
-        $this->robot = (new \org\allbinary\input\automation\robot\Robot())->jinit_Robot_1($graphicsDevice);
+        $this->robot = (new \java\awt\Robot())->jinit_Robot_1($graphicsDevice);
         return $this;
     }
     public function getName_0(): dynamic {
@@ -31,7 +31,7 @@ class InputRobot extends \java\lang\Object_ implements \org\allbinary\input\auto
         return null;
     }
     public function getMousePoint_0(): dynamic {
-        $point = \org\allbinary\input\automation\robot\MouseInfo::getPointerInfo_0()->getLocation_0();
+        $point = \java\awt\MouseInfo::getPointerInfo_0()->getLocation_0();
         return $point;
     }
     public function mouseMoveToTarget_3(dynamic $rectangle, dynamic $x, dynamic $y): void {

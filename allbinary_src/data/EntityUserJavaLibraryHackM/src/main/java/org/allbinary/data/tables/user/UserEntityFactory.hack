@@ -23,17 +23,17 @@ class UserEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\user\UserEntity())->jinit_UserEntity_0();
-        } catch (\Throwable $jxN71484) {
-            $jcN71484 = \JR::caught($jxN71484);
-            if (($jcN71484 is \java\lang\Exception)) {
-                $e = $jcN71484;
+        } catch (\Throwable $jxN71536) {
+            $jcN71536 = \JR::caught($jxN71536);
+            if (($jcN71536 is \java\lang\Exception)) {
+                $e = $jcN71536;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'UserEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71484;
+                throw $jxN71536;
             }
         }
     }

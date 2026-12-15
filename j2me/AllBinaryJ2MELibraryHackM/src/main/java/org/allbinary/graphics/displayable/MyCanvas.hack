@@ -140,7 +140,7 @@ class MyCanvas extends \javax\microedition\lcdui\Canvas implements \org\allbinar
         (new \ReflectionMethod(parent::class, 'draw_1'))->invoke($this, $a1);
     }
     public function draw_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'Graphics')) {
+        if ((\JR::isA($a1, 'Graphics') || $a1 === null)) {
             $this->draw_1_Graphics($a1); return;
         }
         $this->draw_1_GL($a1); return;

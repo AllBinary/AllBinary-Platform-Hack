@@ -31,10 +31,10 @@ class VisitorFileFilter extends \java\lang\Object_ implements \java\io\FileFilte
         return ($isFileAcceptable || $file->isDirectory_0());
     }
     public function accept_1(dynamic $a1): bool {
-        if (\JR::isA($a1, 'File')) {
+        if ((\JR::isA($a1, 'File') || $a1 === null)) {
             return $this->accept_1_File($a1);
         }
-        if (\JR::isA($a1, 'AbFile')) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null)) {
             return $this->accept_1_AbFile($a1);
         }
         return $this->accept_1_File($a1);

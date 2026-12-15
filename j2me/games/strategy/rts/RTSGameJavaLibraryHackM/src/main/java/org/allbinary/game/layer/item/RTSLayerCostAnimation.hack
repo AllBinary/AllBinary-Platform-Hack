@@ -50,14 +50,14 @@ class RTSLayerCostAnimation extends \org\allbinary\animation\Animation implement
     public function onTechEvent_1(dynamic $event): void {
         try {
             $this->update_0();
-        } catch (\Throwable $jxN75021) {
-            $jcN75021 = \JR::caught($jxN75021);
-            if (($jcN75021 is \java\lang\Exception)) {
-                $e = $jcN75021;
+        } catch (\Throwable $jxN75113) {
+            $jcN75113 = \JR::caught($jxN75113);
+            if (($jcN75113 is \java\lang\Exception)) {
+                $e = $jcN75113;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'onTechEvent', $e);
             } else {
-                throw $jxN75021;
+                throw $jxN75113;
             }
         }
     }

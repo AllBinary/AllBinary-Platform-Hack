@@ -25,31 +25,31 @@ class NewWorkAreaJDialog extends \javax\swing\JDialog {
         try {
             $this->initComponents_0();
             $this->parent = $parent;
-            $this->xSizeJTextField = (new \org\allbinary\graphics\j2me\dialog\JTextField())->jinit_JTextField_1('12');
-            $this->ySizeJTextField = (new \org\allbinary\graphics\j2me\dialog\JTextField())->jinit_JTextField_1('12');
-            $this->nameJTextField = (new \org\allbinary\graphics\j2me\dialog\JTextField())->jinit_JTextField_1($newName);
+            $this->xSizeJTextField = (new \javax\swing\JTextField())->jinit_JTextField_1('12');
+            $this->ySizeJTextField = (new \javax\swing\JTextField())->jinit_JTextField_1('12');
+            $this->nameJTextField = (new \javax\swing\JTextField())->jinit_JTextField_1($newName);
             $this->dimension = $dimension;
-            $submitButton = (new \org\allbinary\graphics\j2me\dialog\JButton())->jinit_JButton_1('Ok');
+            $submitButton = (new \javax\swing\JButton())->jinit_JButton_1('Ok');
             $submitButton->addActionListener_1((new \org\allbinary\graphics\j2me\dialog\NewWorkAreaJDialog_NewWorkAreaJDialog_Anon_init_1())->jinit_NewWorkAreaJDialog_NewWorkAreaJDialog_Anon_init_1_1($this));
             $this->setSize_2(150, 100);
-            $this->getContentPane_0()->setLayout_1((new \org\allbinary\graphics\j2me\dialog\GridLayout())->jinit_GridLayout_2(5, 2));
-            $this->getContentPane_0()->add_1((new \org\allbinary\graphics\j2me\dialog\JLabel())->jinit_JLabel_1('Please enter'));
-            $this->getContentPane_0()->add_1((new \org\allbinary\graphics\j2me\dialog\JLabel())->jinit_JLabel_1(' the size.'));
-            $this->getContentPane_0()->add_1((new \org\allbinary\graphics\j2me\dialog\JLabel())->jinit_JLabel_1('Name:'));
+            $this->getContentPane_0()->setLayout_1((new \java\awt\GridLayout())->jinit_GridLayout_2(5, 2));
+            $this->getContentPane_0()->add_1((new \javax\swing\JLabel())->jinit_JLabel_1('Please enter'));
+            $this->getContentPane_0()->add_1((new \javax\swing\JLabel())->jinit_JLabel_1(' the size.'));
+            $this->getContentPane_0()->add_1((new \javax\swing\JLabel())->jinit_JLabel_1('Name:'));
             $this->getContentPane_0()->add_1($this->nameJTextField);
-            $this->getContentPane_0()->add_1((new \org\allbinary\graphics\j2me\dialog\JLabel())->jinit_JLabel_1('X: '));
+            $this->getContentPane_0()->add_1((new \javax\swing\JLabel())->jinit_JLabel_1('X: '));
             $this->getContentPane_0()->add_1($this->xSizeJTextField);
-            $this->getContentPane_0()->add_1((new \org\allbinary\graphics\j2me\dialog\JLabel())->jinit_JLabel_1('Y: '));
+            $this->getContentPane_0()->add_1((new \javax\swing\JLabel())->jinit_JLabel_1('Y: '));
             $this->getContentPane_0()->add_1($this->ySizeJTextField);
             $this->getContentPane_0()->add_1($submitButton);
             $this->show_0();
-        } catch (\Throwable $jxN77221) {
-            $jcN77221 = \JR::caught($jxN77221);
-            if (($jcN77221 is \java\lang\Exception)) {
-                $e = $jcN77221;
+        } catch (\Throwable $jxN77596) {
+            $jcN77596 = \JR::caught($jxN77596);
+            if (($jcN77596 is \java\lang\Exception)) {
+                $e = $jcN77596;
             throw \JR::t($e);
             } else {
-                throw $jxN77221;
+                throw $jxN77596;
             }
         }
         return $this;
@@ -63,16 +63,16 @@ class NewWorkAreaJDialog extends \javax\swing\JDialog {
                 throw \JR::t((new \org\allbinary\graphics\j2me\GraphicsException())->jinit_GraphicsException_3('No Name', $this, 'disposeNewDialog'));
             }
             $workAreaJPanel = (new \org\allbinary\graphics\j2me\workarea\WorkAreaJPanel())->jinit_WorkAreaJPanel_4($newName, $this->dimension, \JN::intValue_0($canvasWidth), \JN::intValue_0($canvasHeight));
-            $workAreaJPanel->setLayout_1((new \org\allbinary\graphics\j2me\dialog\GridLayout())->jinit_GridLayout_2(1, 1));
+            $workAreaJPanel->setLayout_1((new \java\awt\GridLayout())->jinit_GridLayout_2(1, 1));
             $this->parent->add_1($workAreaJPanel);
             $this->dispose_0();
-        } catch (\Throwable $jxN78112) {
-            $jcN78112 = \JR::caught($jxN78112);
-            if (($jcN78112 is \java\lang\Exception)) {
-                $e = $jcN78112;
+        } catch (\Throwable $jxN78487) {
+            $jcN78487 = \JR::caught($jxN78487);
+            if (($jcN78487 is \java\lang\Exception)) {
+                $e = $jcN78487;
             throw \JR::t($e);
             } else {
-                throw $jxN78112;
+                throw $jxN78487;
             }
         }
     }
@@ -86,13 +86,13 @@ class NewWorkAreaJDialog extends \javax\swing\JDialog {
     }
     public static function main_1(dynamic $args): void {
         try {
-            (new \org\allbinary\graphics\j2me\dialog\NewWorkAreaJDialog())->jinit_NewWorkAreaJDialog_4((new \org\allbinary\graphics\j2me\MyFrame())->jinit_MyFrame_0(), true, (new \org\allbinary\graphics\j2me\dialog\Dimension())->jinit_Dimension_2(100, 100), 'testing')->show_0();
-        } catch (\Throwable $jxN78784) {
-            $jcN78784 = \JR::caught($jxN78784);
-            if (($jcN78784 is \java\lang\Exception)) {
-                $e = $jcN78784;
+            (new \org\allbinary\graphics\j2me\dialog\NewWorkAreaJDialog())->jinit_NewWorkAreaJDialog_4((new \org\allbinary\graphics\j2me\MyFrame())->jinit_MyFrame_0(), true, (new \java\awt\Dimension())->jinit_Dimension_2(100, 100), 'testing')->show_0();
+        } catch (\Throwable $jxN79159) {
+            $jcN79159 = \JR::caught($jxN79159);
+            if (($jcN79159 is \java\lang\Exception)) {
+                $e = $jcN79159;
             } else {
-                throw $jxN78784;
+                throw $jxN79159;
             }
         }
     }
@@ -121,12 +121,12 @@ class NewWorkAreaJDialog_NewWorkAreaJDialog_Anon_init_1 extends \java\lang\Objec
         public function actionPerformed_1(dynamic $evt): void {
             try {
                 $this->jouter->disposeNewDialog_0();
-            } catch (\Throwable $jxN79044) {
-                $jcN79044 = \JR::caught($jxN79044);
-                if (($jcN79044 is \java\lang\Exception)) {
-                    $e = $jcN79044;
+            } catch (\Throwable $jxN79419) {
+                $jcN79419 = \JR::caught($jxN79419);
+                if (($jcN79419 is \java\lang\Exception)) {
+                    $e = $jcN79419;
                 } else {
-                    throw $jxN79044;
+                    throw $jxN79419;
                 }
             }
         }

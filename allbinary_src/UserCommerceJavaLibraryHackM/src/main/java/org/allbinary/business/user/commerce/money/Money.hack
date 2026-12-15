@@ -106,10 +106,10 @@ class Money extends \java\lang\Object_ {
         return \JR::newString($this->convertUnitsTo_1($this->DEFAULT_CURRENCY));
     }
     public function add_1(dynamic $a1): void {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             $this->add_1_String($a1); return;
         }
-        if (\JR::isA($a1, 'Money')) {
+        if ((\JR::isA($a1, 'Money') || $a1 === null)) {
             $this->add_1_Money($a1); return;
         }
         $this->add_1_String($a1); return;
@@ -127,10 +127,10 @@ class Money extends \java\lang\Object_ {
         if (\JR::isInt($a1)) {
             return $this->jinit_Money_1_long(\JR::asInt($a1));
         }
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_Money_1_String(\JR::dyn($a1));
         }
-        if (\JR::isA($a1, 'Money')) {
+        if ((\JR::isA($a1, 'Money') || $a1 === null)) {
             return $this->jinit_Money_1_Money(\JR::dyn($a1));
         }
         return $this->jinit_Money_1_long(\JR::asInt($a1));

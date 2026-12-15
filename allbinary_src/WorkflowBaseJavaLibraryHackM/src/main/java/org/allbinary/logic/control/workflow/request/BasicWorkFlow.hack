@@ -92,32 +92,32 @@ class BasicWorkFlow extends \java\lang\Object_ {
                 $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, $name, $value));
             }
             return $node;
-        } catch (\Throwable $jxN74546) {
-            $jcN74546 = \JR::caught($jxN74546);
-            if (($jcN74546 is \java\lang\Exception)) {
-                $e = $jcN74546;
+        } catch (\Throwable $jxN75910) {
+            $jcN75910 = \JR::caught($jxN75910);
+            if (($jcN75910 is \java\lang\Exception)) {
+                $e = $jcN75910;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode()', $e);
             }
             return null;
             } else {
-                throw $jxN74546;
+                throw $jxN75910;
             }
         }
     }
     public function toXmlDoc_0(): dynamic {
         try {
             return $this->workFlowDoc;
-        } catch (\Throwable $jxN75314) {
-            $jcN75314 = \JR::caught($jxN75314);
-            if (($jcN75314 is \java\lang\Exception)) {
-                $e = $jcN75314;
+        } catch (\Throwable $jxN76678) {
+            $jcN76678 = \JR::caught($jxN76678);
+            if (($jcN76678 is \java\lang\Exception)) {
+                $e = $jcN76678;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlDoc()', $e);
             }
             return null;
             } else {
-                throw $jxN75314;
+                throw $jxN76678;
             }
         }
     }
@@ -128,16 +128,16 @@ class BasicWorkFlow extends \java\lang\Object_ {
                 $returnBoolean = false;
             }
             return $returnBoolean;
-        } catch (\Throwable $jxN75531) {
-            $jcN75531 = \JR::caught($jxN75531);
-            if (($jcN75531 is \java\lang\Exception)) {
-                $e = $jcN75531;
+        } catch (\Throwable $jxN76895) {
+            $jcN76895 = \JR::caught($jxN76895);
+            if (($jcN76895 is \java\lang\Exception)) {
+                $e = $jcN76895;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN75531;
+                throw $jxN76895;
             }
         }
     }
@@ -148,16 +148,16 @@ class BasicWorkFlow extends \java\lang\Object_ {
                 $stringBuffer->append_1('No WorkFlow name specified.');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN75868) {
-            $jcN75868 = \JR::caught($jxN75868);
-            if (($jcN75868 is \java\lang\Exception)) {
-                $e = $jcN75868;
+        } catch (\Throwable $jxN77232) {
+            $jcN77232 = \JR::caught($jxN77232);
+            if (($jcN77232 is \java\lang\Exception)) {
+                $e = $jcN77232;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN75868;
+                throw $jxN77232;
             }
         }
     }

@@ -42,16 +42,16 @@ class OrderView extends \views\business\context\modules\storefront\HttpStoreComp
             $orderHistoryNode->appendChild_1($this->basketReview->toXmlNode_1($document));
             $node->appendChild_1($orderHistoryNode);
             return $node;
-        } catch (\Throwable $jxN72673) {
-            $jcN72673 = \JR::caught($jxN72673);
-            if (($jcN72673 is \java\lang\Exception)) {
-                $e = $jcN72673;
+        } catch (\Throwable $jxN73858) {
+            $jcN73858 = \JR::caught($jxN73858);
+            if (($jcN73858 is \java\lang\Exception)) {
+                $e = $jcN73858;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN72673;
+                throw $jxN73858;
             }
         }
     }
@@ -62,16 +62,16 @@ class OrderView extends \views\business\context\modules\storefront\HttpStoreComp
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN73172) {
-            $jcN73172 = \JR::caught($jxN73172);
-            if (($jcN73172 is \java\lang\Exception)) {
-                $e = $jcN73172;
+        } catch (\Throwable $jxN74357) {
+            $jcN74357 = \JR::caught($jxN74357);
+            if (($jcN74357 is \java\lang\Exception)) {
+                $e = $jcN74357;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73172;
+                throw $jxN74357;
             }
         }
     }

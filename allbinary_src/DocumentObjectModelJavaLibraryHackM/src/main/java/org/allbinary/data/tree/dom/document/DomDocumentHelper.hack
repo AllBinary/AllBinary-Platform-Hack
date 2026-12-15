@@ -34,13 +34,13 @@ class DomDocumentHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->newDocument_0();
             return $document;
-        } catch (\Throwable $jxN68839) {
-            $jcN68839 = \JR::caught($jxN68839);
-            if (($jcN68839 is \java\lang\Exception)) {
-                $e = $jcN68839;
+        } catch (\Throwable $jxN69990) {
+            $jcN69990 = \JR::caught($jxN69990);
+            if (($jcN69990 is \java\lang\Exception)) {
+                $e = $jcN69990;
             return null;
             } else {
-                throw $jxN68839;
+                throw $jxN69990;
             }
         }
     }
@@ -50,13 +50,13 @@ class DomDocumentHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->parse_1($inputStream);
             return $document;
-        } catch (\Throwable $jxN69064) {
-            $jcN69064 = \JR::caught($jxN69064);
-            if (($jcN69064 is \java\lang\Exception)) {
-                $e = $jcN69064;
+        } catch (\Throwable $jxN70215) {
+            $jcN70215 = \JR::caught($jxN70215);
+            if (($jcN70215 is \java\lang\Exception)) {
+                $e = $jcN70215;
             throw \JR::t($e);
             } else {
-                throw $jxN69064;
+                throw $jxN70215;
             }
         }
     }
@@ -66,21 +66,21 @@ class DomDocumentHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->parse_1((new \java\io\StringBufferInputStream())->jinit_StringBufferInputStream_1($xmlString));
             return $document;
-        } catch (\Throwable $jxN69340) {
-            $jcN69340 = \JR::caught($jxN69340);
-            if (($jcN69340 is \java\lang\Exception)) {
-                $e = $jcN69340;
+        } catch (\Throwable $jxN70491) {
+            $jcN70491 = \JR::caught($jxN70491);
+            if (($jcN70491 is \java\lang\Exception)) {
+                $e = $jcN70491;
             throw \JR::t($e);
             } else {
-                throw $jxN69340;
+                throw $jxN70491;
             }
         }
     }
     public static function create_1(dynamic $a1): dynamic {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return self::create_1_String($a1);
         }
-        if (\JR::isA($a1, 'InputStream')) {
+        if ((\JR::isA($a1, 'InputStream') || $a1 === null)) {
             return self::create_1_InputStream($a1);
         }
         return self::create_1_String($a1);

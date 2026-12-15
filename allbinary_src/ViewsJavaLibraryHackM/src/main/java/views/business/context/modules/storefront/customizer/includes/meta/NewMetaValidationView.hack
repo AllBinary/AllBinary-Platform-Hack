@@ -30,16 +30,16 @@ class NewMetaValidationView extends \views\business\context\modules\storefront\c
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this);
             }
             return true;
-        } catch (\Throwable $jxN70515) {
-            $jcN70515 = \JR::caught($jxN70515);
-            if (($jcN70515 is \java\lang\Exception)) {
-                $e = $jcN70515;
+        } catch (\Throwable $jxN71693) {
+            $jcN71693 = \JR::caught($jxN71693);
+            if (($jcN71693 is \java\lang\Exception)) {
+                $e = $jcN71693;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70515;
+                throw $jxN71693;
             }
         }
     }
@@ -47,16 +47,16 @@ class NewMetaValidationView extends \views\business\context\modules\storefront\c
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70826) {
-            $jcN70826 = \JR::caught($jxN70826);
-            if (($jcN70826 is \java\lang\Exception)) {
-                $e = $jcN70826;
+        } catch (\Throwable $jxN72004) {
+            $jcN72004 = \JR::caught($jxN72004);
+            if (($jcN72004 is \java\lang\Exception)) {
+                $e = $jcN72004;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70826;
+                throw $jxN72004;
             }
         }
     }

@@ -36,16 +36,16 @@ class InsertTitleBodyValidationView extends \views\business\context\modules\stor
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this->titleBody);
             }
             return $isValid;
-        } catch (\Throwable $jxN71049) {
-            $jcN71049 = \JR::caught($jxN71049);
-            if (($jcN71049 is \java\lang\Exception)) {
-                $e = $jcN71049;
+        } catch (\Throwable $jxN72231) {
+            $jcN72231 = \JR::caught($jxN72231);
+            if (($jcN72231 is \java\lang\Exception)) {
+                $e = $jcN72231;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71049;
+                throw $jxN72231;
             }
         }
     }
@@ -54,16 +54,16 @@ class InsertTitleBodyValidationView extends \views\business\context\modules\stor
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->titleBody->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71545) {
-            $jcN71545 = \JR::caught($jxN71545);
-            if (($jcN71545 is \java\lang\Exception)) {
-                $e = $jcN71545;
+        } catch (\Throwable $jxN72727) {
+            $jcN72727 = \JR::caught($jxN72727);
+            if (($jcN72727 is \java\lang\Exception)) {
+                $e = $jcN72727;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN71545;
+                throw $jxN72727;
             }
         }
     }
@@ -76,16 +76,16 @@ class InsertTitleBodyValidationView extends \views\business\context\modules\stor
     public function view_0(): dynamic {
         try {
             return \views\business\context\modules\storefront\customizer\StoreCustomizerComponentUtil::getInstance_0()->generate_2($this->abeClientInformation, $this->getTransformInfoInterface_0());
-        } catch (\Throwable $jxN71930) {
-            $jcN71930 = \JR::caught($jxN71930);
-            if (($jcN71930 is \java\lang\Exception)) {
-                $e = $jcN71930;
+        } catch (\Throwable $jxN73112) {
+            $jcN73112 = \JR::caught($jxN73112);
+            if (($jcN73112 is \java\lang\Exception)) {
+                $e = $jcN73112;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71930;
+                throw $jxN73112;
             }
         }
     }

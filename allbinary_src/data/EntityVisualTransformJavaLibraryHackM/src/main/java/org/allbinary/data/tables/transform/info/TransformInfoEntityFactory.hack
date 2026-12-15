@@ -23,17 +23,17 @@ class TransformInfoEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\transform\info\TransformInfoEntity())->jinit_TransformInfoEntity_3($transformInfoObjectConfigGeneratorFactoryInterface, $transformInfoObjectConfigAndManipulatorFactoryInterface, $transformInfoFactoryInterface);
-        } catch (\Throwable $jxN71583) {
-            $jcN71583 = \JR::caught($jxN71583);
-            if (($jcN71583 is \java\lang\Exception)) {
-                $e = $jcN71583;
+        } catch (\Throwable $jxN71642) {
+            $jcN71642 = \JR::caught($jxN71642);
+            if (($jcN71642 is \java\lang\Exception)) {
+                $e = $jcN71642;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'TransformInfoEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71583;
+                throw $jxN71642;
             }
         }
     }

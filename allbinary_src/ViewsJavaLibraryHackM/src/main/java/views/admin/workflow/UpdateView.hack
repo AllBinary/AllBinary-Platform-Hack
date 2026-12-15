@@ -24,16 +24,16 @@ class UpdateView extends \views\admin\workflow\WorkFlowView implements \org\allb
     public function isValid_0(): dynamic {
         try {
             return true;
-        } catch (\Throwable $jxN70161) {
-            $jcN70161 = \JR::caught($jxN70161);
-            if (($jcN70161 is \java\lang\Exception)) {
-                $e = $jcN70161;
+        } catch (\Throwable $jxN71336) {
+            $jcN71336 = \JR::caught($jxN71336);
+            if (($jcN71336 is \java\lang\Exception)) {
+                $e = $jcN71336;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70161;
+                throw $jxN71336;
             }
         }
     }
@@ -41,16 +41,16 @@ class UpdateView extends \views\admin\workflow\WorkFlowView implements \org\allb
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70400) {
-            $jcN70400 = \JR::caught($jxN70400);
-            if (($jcN70400 is \java\lang\Exception)) {
-                $e = $jcN70400;
+        } catch (\Throwable $jxN71575) {
+            $jcN71575 = \JR::caught($jxN71575);
+            if (($jcN71575 is \java\lang\Exception)) {
+                $e = $jcN71575;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70400;
+                throw $jxN71575;
             }
         }
     }

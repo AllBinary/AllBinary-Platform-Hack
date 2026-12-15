@@ -39,16 +39,16 @@ class AddValidationStoreFrontView extends \views\business\context\HttpContextVie
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN73177) {
-            $jcN73177 = \JR::caught($jxN73177);
-            if (($jcN73177 is \java\lang\Exception)) {
-                $e = $jcN73177;
+        } catch (\Throwable $jxN74539) {
+            $jcN74539 = \JR::caught($jxN74539);
+            if (($jcN74539 is \java\lang\Exception)) {
+                $e = $jcN74539;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73177;
+                throw $jxN74539;
             }
         }
     }
@@ -72,16 +72,16 @@ class AddValidationStoreFrontView extends \views\business\context\HttpContextVie
                 $stringBuffer->append_1('Store name clashes with template name<br/>');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73971) {
-            $jcN73971 = \JR::caught($jxN73971);
-            if (($jcN73971 is \java\lang\Exception)) {
-                $e = $jcN73971;
+        } catch (\Throwable $jxN75333) {
+            $jcN75333 = \JR::caught($jxN75333);
+            if (($jcN75333 is \java\lang\Exception)) {
+                $e = $jcN75333;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN73971;
+                throw $jxN75333;
             }
         }
     }

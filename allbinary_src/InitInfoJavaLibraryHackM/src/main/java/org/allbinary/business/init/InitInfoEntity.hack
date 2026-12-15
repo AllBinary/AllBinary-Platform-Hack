@@ -69,16 +69,16 @@ class InitInfoEntity extends \org\allbinary\business\init\InitSql {
                 }
                 return false;
             }
-        } catch (\Throwable $jxN72940) {
-            $jcN72940 = \JR::caught($jxN72940);
-            if (($jcN72940 is \java\lang\Exception)) {
-                $e = $jcN72940;
+        } catch (\Throwable $jxN72998) {
+            $jcN72998 = \JR::caught($jxN72998);
+            if (($jcN72998 is \java\lang\Exception)) {
+                $e = $jcN72998;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->NAME, $this->METHOD_GET, $e);
             }
             return false;
             } else {
-                throw $jxN72940;
+                throw $jxN72998;
             }
         }
     }
@@ -95,16 +95,16 @@ class InitInfoEntity extends \org\allbinary\business\init\InitSql {
                 }
                 return false;
             }
-        } catch (\Throwable $jxN73497) {
-            $jcN73497 = \JR::caught($jxN73497);
-            if (($jcN73497 is \java\lang\Exception)) {
-                $e = $jcN73497;
+        } catch (\Throwable $jxN73555) {
+            $jcN73555 = \JR::caught($jxN73555);
+            if (($jcN73555 is \java\lang\Exception)) {
+                $e = $jcN73555;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->NAME, $this->METHOD_IS, $e);
             }
             return false;
             } else {
-                throw $jxN73497;
+                throw $jxN73555;
             }
         }
     }
@@ -119,15 +119,15 @@ class InitInfoEntity extends \org\allbinary\business\init\InitSql {
             $values->add_1(\org\allbinary\business\init\InitInfo::getInstance_0()->getTestHtmlPath_0());
             $values->add_1(\org\allbinary\business\init\InitInfo::getInstance_0()->getMainPath_0());
             $this->insert_1($values);
-        } catch (\Throwable $jxN74099) {
-            $jcN74099 = \JR::caught($jxN74099);
-            if (($jcN74099 is \java\lang\Exception)) {
-                $e = $jcN74099;
+        } catch (\Throwable $jxN74157) {
+            $jcN74157 = \JR::caught($jxN74157);
+            if (($jcN74157 is \java\lang\Exception)) {
+                $e = $jcN74157;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->NAME, $this->METHOD_ADD, $e);
             }
             } else {
-                throw $jxN74099;
+                throw $jxN74157;
             }
         }
     }

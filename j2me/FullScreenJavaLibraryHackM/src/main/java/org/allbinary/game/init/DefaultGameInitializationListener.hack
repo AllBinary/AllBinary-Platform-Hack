@@ -46,13 +46,13 @@ class DefaultGameInitializationListener extends \java\lang\Object_ implements \o
             } else {
                 $this->swtJOGLProcessor->onSurfaceChanged_0();
             }
-        } catch (\Throwable $jxN77363) {
-            $jcN77363 = \JR::caught($jxN77363);
-            if (($jcN77363 is \java\lang\Exception)) {
-                $e = $jcN77363;
+        } catch (\Throwable $jxN77416) {
+            $jcN77416 = \JR::caught($jxN77416);
+            if (($jcN77416 is \java\lang\Exception)) {
+                $e = $jcN77416;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $ON_GAME_INITIALIZED, $e);
             } else {
-                throw $jxN77363;
+                throw $jxN77416;
             }
         }
     }

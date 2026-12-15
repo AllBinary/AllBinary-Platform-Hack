@@ -44,16 +44,16 @@ class InventorySearchProductUtil extends \java\lang\Object_ {
             } else {
                 return $this->ITEM_NOT_FOUND;
             }
-        } catch (\Throwable $jxN75711) {
-            $jcN75711 = \JR::caught($jxN75711);
-            if (($jcN75711 is \java\lang\Exception)) {
-                $e = $jcN75711;
+        } catch (\Throwable $jxN75907) {
+            $jcN75907 = \JR::caught($jxN75907);
+            if (($jcN75907 is \java\lang\Exception)) {
+                $e = $jcN75907;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRODUCTSEARCHLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'getProduct', $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Failed to getProduct'));
             } else {
-                throw $jxN75711;
+                throw $jxN75907;
             }
         }
     }

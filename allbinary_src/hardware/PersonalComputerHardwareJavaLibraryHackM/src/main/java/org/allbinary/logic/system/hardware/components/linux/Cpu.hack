@@ -37,16 +37,16 @@ class Cpu extends \java\lang\Object_ implements \org\allbinary\logic\system\hard
         $lineNumberReader = \JR::nul();
         try {
             $this->init_2($lineNumberReader, $filePath);
-        } catch (\Throwable $jxN89125) {
-            $jcN89125 = \JR::caught($jxN89125);
-            if (($jcN89125 is \java\lang\Exception)) {
-                $e = $jcN89125;
+        } catch (\Throwable $jxN89175) {
+            $jcN89175 = \JR::caught($jxN89175);
+            if (($jcN89175 is \java\lang\Exception)) {
+                $e = $jcN89175;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OS)) {
                 $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Cpu Data: ')->append_1($this->toString_0())->toString_0(), $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN89125;
+                throw $jxN89175;
             }
         }
     }
@@ -159,10 +159,10 @@ class Cpu extends \java\lang\Object_ implements \org\allbinary\logic\system\hard
         return $stringMaker->toString_0();
     }
     public function compareTo_1(dynamic $a1): bool {
-        if (\JR::isA($a1, 'CpuInterface')) {
+        if ((\JR::isA($a1, 'CpuInterface') || $a1 === null)) {
             return $this->compareTo_1_CpuInterface($a1);
         }
-        if (\JR::isA($a1, 'HardwareComponentInterface')) {
+        if ((\JR::isA($a1, 'HardwareComponentInterface') || $a1 === null)) {
             return $this->compareTo_1_HardwareComponentInterface($a1);
         }
         return $this->compareTo_1_CpuInterface($a1);

@@ -34,17 +34,17 @@ class WorkFlowWrapper extends \java\lang\Object_ implements \org\allbinary\logic
             $method = $helperClass->getMethod_2('getName', null);
             $result = $method->invoke_2($this->anyType, null);
             return $result;
-        } catch (\Throwable $jxN69479) {
-            $jcN69479 = \JR::caught($jxN69479);
-            if (($jcN69479 is \java\lang\Exception)) {
-                $e = $jcN69479;
+        } catch (\Throwable $jxN69525) {
+            $jcN69525 = \JR::caught($jxN69525);
+            if (($jcN69525 is \java\lang\Exception)) {
+                $e = $jcN69525;
             $error = 'Reflection Exception';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getName()', $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($error));
             } else {
-                throw $jxN69479;
+                throw $jxN69525;
             }
         }
     }
@@ -54,17 +54,17 @@ class WorkFlowWrapper extends \java\lang\Object_ implements \org\allbinary\logic
             $method = $helperClass->getMethod_2('getStoreName', null);
             $result = $method->invoke_2($this->anyType, null);
             return $result;
-        } catch (\Throwable $jxN69926) {
-            $jcN69926 = \JR::caught($jxN69926);
-            if (($jcN69926 is \java\lang\Exception)) {
-                $e = $jcN69926;
+        } catch (\Throwable $jxN69972) {
+            $jcN69972 = \JR::caught($jxN69972);
+            if (($jcN69972 is \java\lang\Exception)) {
+                $e = $jcN69972;
             $error = 'Reflection Exception';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getStoreName()', $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($error));
             } else {
-                throw $jxN69926;
+                throw $jxN69972;
             }
         }
     }
@@ -74,17 +74,17 @@ class WorkFlowWrapper extends \java\lang\Object_ implements \org\allbinary\logic
             $method = $helperClass->getMethod_2($this->commonStrings->PROCESS, null);
             $result = $method->invoke_2($this->anyType, null);
             return $result;
-        } catch (\Throwable $jxN70373) {
-            $jcN70373 = \JR::caught($jxN70373);
-            if (($jcN70373 is \java\lang\Exception)) {
-                $e = $jcN70373;
+        } catch (\Throwable $jxN70419) {
+            $jcN70419 = \JR::caught($jxN70419);
+            if (($jcN70419 is \java\lang\Exception)) {
+                $e = $jcN70419;
             $error = 'Reflection Exception';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($error));
             } else {
-                throw $jxN70373;
+                throw $jxN70419;
             }
         }
     }

@@ -79,16 +79,16 @@ class QuoteRequest extends \java\lang\Object_ {
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN73670) {
-            $jcN73670 = \JR::caught($jxN73670);
-            if (($jcN73670 is \java\lang\Exception)) {
-                $e = $jcN73670;
+        } catch (\Throwable $jxN73727) {
+            $jcN73727 = \JR::caught($jxN73727);
+            if (($jcN73727 is \java\lang\Exception)) {
+                $e = $jcN73727;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73670;
+                throw $jxN73727;
             }
         }
     }
@@ -114,16 +114,16 @@ class QuoteRequest extends \java\lang\Object_ {
                 $stringBuffer->append_1((('Please enter comments with less than ' . (\org\allbinary\logic\communication\sql\AbSqlData::$MAXBLOB)) . ' characters.<br>'));
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN74774) {
-            $jcN74774 = \JR::caught($jxN74774);
-            if (($jcN74774 is \java\lang\Exception)) {
-                $e = $jcN74774;
+        } catch (\Throwable $jxN74831) {
+            $jcN74831 = \JR::caught($jxN74831);
+            if (($jcN74831 is \java\lang\Exception)) {
+                $e = $jcN74831;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN74774;
+                throw $jxN74831;
             }
         }
     }

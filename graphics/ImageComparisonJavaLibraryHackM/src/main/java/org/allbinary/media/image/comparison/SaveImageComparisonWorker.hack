@@ -52,13 +52,13 @@ class SaveImageComparisonWorker extends \java\lang\Object_ implements \org\allbi
             $this->imageComparisonInfoVector->remove_1($imageComparisonInfo);
             $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->ELAPSED) . ($timeHelper->getElapsedTNT_0())), $this, $this->commonStrings->RUN);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN69711) {
-            $jcN69711 = \JR::caught($jxN69711);
-            if (($jcN69711 is \java\lang\Exception)) {
-                $e = $jcN69711;
+        } catch (\Throwable $jxN69749) {
+            $jcN69749 = \JR::caught($jxN69749);
+            if (($jcN69749 is \java\lang\Exception)) {
+                $e = $jcN69749;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN69711;
+                throw $jxN69749;
             }
         }
     }

@@ -32,13 +32,13 @@ class DomHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->newDocument_0();
             return $document;
-        } catch (\Throwable $jxN68924) {
-            $jcN68924 = \JR::caught($jxN68924);
-            if (($jcN68924 is \java\lang\Exception)) {
-                $e = $jcN68924;
+        } catch (\Throwable $jxN70254) {
+            $jcN70254 = \JR::caught($jxN70254);
+            if (($jcN70254 is \java\lang\Exception)) {
+                $e = $jcN70254;
             return null;
             } else {
-                throw $jxN68924;
+                throw $jxN70254;
             }
         }
     }
@@ -48,13 +48,13 @@ class DomHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->parse_1($xmlFile);
             return $document;
-        } catch (\Throwable $jxN69145) {
-            $jcN69145 = \JR::caught($jxN69145);
-            if (($jcN69145 is \java\lang\Exception)) {
-                $e = $jcN69145;
+        } catch (\Throwable $jxN70475) {
+            $jcN70475 = \JR::caught($jxN70475);
+            if (($jcN70475 is \java\lang\Exception)) {
+                $e = $jcN70475;
             throw \JR::t($e);
             } else {
-                throw $jxN69145;
+                throw $jxN70475;
             }
         }
     }
@@ -67,13 +67,13 @@ class DomHelper extends \java\lang\Object_ {
             $copyTransformer = $copyTransformerFactory->newTransformer_0();
             $copyTransformer->transform_2($domSource, $streamResult);
             return $byteArrayOutputStream->toString_0();
-        } catch (\Throwable $jxN69413) {
-            $jcN69413 = \JR::caught($jxN69413);
-            if (($jcN69413 is \java\lang\Exception)) {
-                $e = $jcN69413;
+        } catch (\Throwable $jxN70743) {
+            $jcN70743 = \JR::caught($jxN70743);
+            if (($jcN70743 is \java\lang\Exception)) {
+                $e = $jcN70743;
             throw \JR::t($e);
             } else {
-                throw $jxN69413;
+                throw $jxN70743;
             }
         }
     }
@@ -85,13 +85,13 @@ class DomHelper extends \java\lang\Object_ {
             $file->createNewFile_0();
             $streamResult = (new \javax\xml\transform\stream\StreamResult())->jinit_StreamResult_1($file);
             $copyTransformer->transform_2($domSource, $streamResult);
-        } catch (\Throwable $jxN69813) {
-            $jcN69813 = \JR::caught($jxN69813);
-            if (($jcN69813 is \java\lang\Exception)) {
-                $e = $jcN69813;
+        } catch (\Throwable $jxN71143) {
+            $jcN71143 = \JR::caught($jxN71143);
+            if (($jcN71143 is \java\lang\Exception)) {
+                $e = $jcN71143;
             throw \JR::t($e);
             } else {
-                throw $jxN69813;
+                throw $jxN71143;
             }
         }
     }
@@ -156,10 +156,10 @@ class DomHelper extends \java\lang\Object_ {
         throw \JR::t((new \java\lang\Exception())->jinit_Exception_1((\JR::s($nodeName) . ' Node Not Found in search')));
     }
     public function searchNodeList_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isStr($a1) && \JR::isA($a2, 'NodeList')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isA($a2, 'NodeList') || $a2 === null)) {
             return $this->searchNodeList_2_String_NodeList($a1, $a2);
         }
-        if (\JR::isStr($a1) && \JR::isA($a2, 'BasicArrayList')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isA($a2, 'BasicArrayList') || $a2 === null)) {
             return $this->searchNodeList_2_String_BasicArrayList($a1, $a2);
         }
         return $this->searchNodeList_2_String_NodeList($a1, $a2);

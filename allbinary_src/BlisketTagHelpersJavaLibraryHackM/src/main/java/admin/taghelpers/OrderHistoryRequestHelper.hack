@@ -49,17 +49,17 @@ class OrderHistoryRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Success', $this, 'setOrderStatus()');
             }
             return $success;
-        } catch (\Throwable $jxN73751) {
-            $jcN73751 = \JR::caught($jxN73751);
-            if (($jcN73751 is \java\lang\Exception)) {
-                $e = $jcN73751;
+        } catch (\Throwable $jxN73918) {
+            $jcN73918 = \JR::caught($jxN73918);
+            if (($jcN73918 is \java\lang\Exception)) {
+                $e = $jcN73918;
             $error = 'Failed to set order status';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setOrderStatus()', $e);
             }
             return $error;
             } else {
-                throw $jxN73751;
+                throw $jxN73918;
             }
         }
     }
@@ -76,17 +76,17 @@ class OrderHistoryRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Success', $this, 'setOrderStatus()');
             }
             return $success;
-        } catch (\Throwable $jxN74398) {
-            $jcN74398 = \JR::caught($jxN74398);
-            if (($jcN74398 is \java\lang\Exception)) {
-                $e = $jcN74398;
+        } catch (\Throwable $jxN74565) {
+            $jcN74565 = \JR::caught($jxN74565);
+            if (($jcN74565 is \java\lang\Exception)) {
+                $e = $jcN74565;
             $error = 'Failed to view order table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setOrderStatus(newStatus)', $e);
             }
             return $error;
             } else {
-                throw $jxN74398;
+                throw $jxN74565;
             }
         }
     }

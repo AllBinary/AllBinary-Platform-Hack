@@ -23,17 +23,17 @@ class PaymentFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\business\user\commerce\money\payment\Payment())->jinit_Payment_1($request);
-        } catch (\Throwable $jxN68880) {
-            $jcN68880 = \JR::caught($jxN68880);
-            if (($jcN68880 is \java\lang\Exception)) {
-                $e = $jcN68880;
+        } catch (\Throwable $jxN69007) {
+            $jcN69007 = \JR::caught($jxN69007);
+            if (($jcN69007 is \java\lang\Exception)) {
+                $e = $jcN69007;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'PaymentFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68880;
+                throw $jxN69007;
             }
         }
     }

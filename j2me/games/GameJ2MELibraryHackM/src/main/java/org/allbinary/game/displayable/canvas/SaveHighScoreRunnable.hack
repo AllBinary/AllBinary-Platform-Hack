@@ -33,15 +33,15 @@ class SaveHighScoreRunnable extends \java\lang\Object_ implements \java\lang\Run
             } else {
                 $this->textBox->saveHighScore_0();
             }
-        } catch (\Throwable $jxN82653) {
-            $jcN82653 = \JR::caught($jxN82653);
-            if (($jcN82653 is \java\lang\Exception)) {
-                $e = $jcN82653;
+        } catch (\Throwable $jxN82891) {
+            $jcN82891 = \JR::caught($jxN82891);
+            if (($jcN82891 is \java\lang\Exception)) {
+                $e = $jcN82891;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, 'run', $e);
             $this->progressCanvas->end_0();
             } else {
-                throw $jxN82653;
+                throw $jxN82891;
             }
         }
     }

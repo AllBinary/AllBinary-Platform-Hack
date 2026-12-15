@@ -68,16 +68,16 @@ class BasicEmailQueue extends \org\allbinary\logic\util\queue\BasicQueue impleme
                 $this->logUtil->putF_3(('Email Send Debug: ' . \JR::s($emailInterface->getDebugInfo_0())), $this, 'send');
             }
             return true;
-        } catch (\Throwable $jxN69373) {
-            $jcN69373 = \JR::caught($jxN69373);
-            if (($jcN69373 is \java\lang\Exception)) {
-                $e = $jcN69373;
+        } catch (\Throwable $jxN69501) {
+            $jcN69501 = \JR::caught($jxN69501);
+            if (($jcN69501 is \java\lang\Exception)) {
+                $e = $jcN69501;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGING)) {
                 $this->logUtil->put_4(('Failed Email Send Debug: ' . \JR::s($emailInterface->getDebugInfo_0())), $this, 'send', $e);
             }
             return false;
             } else {
-                throw $jxN69373;
+                throw $jxN69501;
             }
         }
     }
@@ -85,7 +85,7 @@ class BasicEmailQueue extends \org\allbinary\logic\util\queue\BasicQueue impleme
         return \JR::dyn((new \ReflectionMethod(parent::class, 'offer_1'))->invoke($this, $a1));
     }
     public function offer_1(dynamic $a1): bool {
-        if (\JR::isA($a1, 'EmailInterface')) {
+        if ((\JR::isA($a1, 'EmailInterface') || $a1 === null)) {
             return $this->offer_1_EmailInterface($a1);
         }
         return $this->offer_1_Any($a1);
@@ -94,7 +94,7 @@ class BasicEmailQueue extends \org\allbinary\logic\util\queue\BasicQueue impleme
         (new \ReflectionMethod(parent::class, 'remove_1'))->invoke($this, $a1);
     }
     public function remove_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'EmailInterface')) {
+        if ((\JR::isA($a1, 'EmailInterface') || $a1 === null)) {
             $this->remove_1_EmailInterface($a1); return;
         }
         $this->remove_1_Any($a1); return;

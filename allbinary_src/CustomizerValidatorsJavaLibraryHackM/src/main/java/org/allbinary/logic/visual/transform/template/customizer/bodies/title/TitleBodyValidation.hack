@@ -80,16 +80,16 @@ class TitleBodyValidation extends \org\allbinary\logic\control\validate\Validati
                 $this->logUtil->putF_3(('TitleBodyValidation: ' . \JR::str($isValid)), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN71749) {
-            $jcN71749 = \JR::caught($jxN71749);
-            if (($jcN71749 is \java\lang\Exception)) {
-                $e = $jcN71749;
+        } catch (\Throwable $jxN72920) {
+            $jcN72920 = \JR::caught($jxN72920);
+            if (($jcN72920 is \java\lang\Exception)) {
+                $e = $jcN72920;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71749;
+                throw $jxN72920;
             }
         }
     }
@@ -103,16 +103,16 @@ class TitleBodyValidation extends \org\allbinary\logic\control\validate\Validati
                 $stringBuffer->appendint_1(\org\allbinary\logic\communication\sql\AbSqlData::$MAXBLOB);
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72463) {
-            $jcN72463 = \JR::caught($jxN72463);
-            if (($jcN72463 is \java\lang\Exception)) {
-                $e = $jcN72463;
+        } catch (\Throwable $jxN73634) {
+            $jcN73634 = \JR::caught($jxN73634);
+            if (($jcN73634 is \java\lang\Exception)) {
+                $e = $jcN73634;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN72463;
+                throw $jxN73634;
             }
         }
     }
@@ -131,10 +131,10 @@ class TitleBodyValidation extends \org\allbinary\logic\control\validate\Validati
         return $node;
     }
     public function jinit_TitleBodyValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_TitleBodyValidation_1_Document($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_TitleBodyValidation_1_HashMap($a1);
         }
         return $this->jinit_TitleBodyValidation_1_Document($a1);

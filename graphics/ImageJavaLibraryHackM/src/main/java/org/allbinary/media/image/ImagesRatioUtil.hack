@@ -56,7 +56,7 @@ class ImagesRatioUtil extends \java\lang\Object_ {
     }
     public function fudge_2(dynamic $bufferedImage, num $ratio): dynamic {
         $imageRatio = (\JR::ddiv(((float) ($bufferedImage->getWidth_0())), ((float) ($bufferedImage->getHeight_0()))));
-        $point = (new \org\allbinary\media\image\Point())->jinit_Point_0();
+        $point = (new \java\awt\Point())->jinit_Point_0();
         $newHeight = $bufferedImage->getHeight_0();
         $newWidth = $bufferedImage->getWidth_0();
         if (($ratio > $imageRatio)) {

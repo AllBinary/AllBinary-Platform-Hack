@@ -40,13 +40,13 @@ class InputRobotFactory extends \java\lang\Object_ {
                 $this->get_0()->put_2($inputRobotInterface->getName_0(), $inputRobotInterface);
             }
             $this->logUtil->putF_3(('Number Of Robots: ' . ($this->hashtable->size_0())), $this, 'getRobots');
-        } catch (\Throwable $jxN70268) {
-            $jcN70268 = \JR::caught($jxN70268);
-            if (($jcN70268 is \java\lang\Exception)) {
-                $e = $jcN70268;
+        } catch (\Throwable $jxN70379) {
+            $jcN70379 = \JR::caught($jxN70379);
+            if (($jcN70379 is \java\lang\Exception)) {
+                $e = $jcN70379;
             $this->logUtil->putF_3($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR);
             } else {
-                throw $jxN70268;
+                throw $jxN70379;
             }
         }
         return $this;

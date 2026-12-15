@@ -24,16 +24,16 @@ class BasicGroupItemsRequestHelperFactory extends \admin\taghelpers\TagHelperFac
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\BasicGroupItemsRequestHelper())->jinit_BasicGroupItemsRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68775) {
-            $jcN68775 = \JR::caught($jxN68775);
-            if (($jcN68775 is \java\lang\Exception)) {
-                $e = $jcN68775;
+        } catch (\Throwable $jxN68802) {
+            $jcN68802 = \JR::caught($jxN68802);
+            if (($jcN68802 is \java\lang\Exception)) {
+                $e = $jcN68802;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68775;
+                throw $jxN68802;
             }
         }
     }

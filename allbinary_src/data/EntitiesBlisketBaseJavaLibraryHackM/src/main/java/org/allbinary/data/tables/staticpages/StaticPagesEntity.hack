@@ -32,15 +32,15 @@ class StaticPagesEntity extends \org\allbinary\logic\communication\sql\AbSqlBean
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN73282) {
-            $jcN73282 = \JR::caught($jxN73282);
-            if (($jcN73282 is \java\lang\Exception)) {
-                $e = $jcN73282;
+        } catch (\Throwable $jxN73350) {
+            $jcN73350 = \JR::caught($jxN73350);
+            if (($jcN73350 is \java\lang\Exception)) {
+                $e = $jcN73350;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN73282;
+                throw $jxN73350;
             }
         }
     }

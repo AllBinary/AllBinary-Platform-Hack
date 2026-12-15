@@ -48,16 +48,16 @@ class AcceptableResponseGenerator extends \java\lang\Object_ {
                 $this->logUtil->putF_3(('Response Type: ' . \JR::s($result)), $this, $commonStrings->GET);
             }
             return $result;
-        } catch (\Throwable $jxN68409) {
-            $jcN68409 = \JR::caught($jxN68409);
-            if (($jcN68409 is \java\lang\Exception)) {
-                $e = $jcN68409;
+        } catch (\Throwable $jxN68428) {
+            $jcN68428 = \JR::caught($jxN68428);
+            if (($jcN68428 is \java\lang\Exception)) {
+                $e = $jcN68428;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->HTTPERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN68409;
+                throw $jxN68428;
             }
         }
     }

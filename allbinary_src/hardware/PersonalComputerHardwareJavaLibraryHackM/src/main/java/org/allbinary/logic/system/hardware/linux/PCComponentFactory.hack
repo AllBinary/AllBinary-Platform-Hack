@@ -50,17 +50,17 @@ class PCComponentFactory extends \java\lang\Object_ {
                 }
             }
             return (new \org\allbinary\logic\system\hardware\components\linux\Unknown())->jinit_Unknown_1($componentData);
-        } catch (\Throwable $jxN71387) {
-            $jcN71387 = \JR::caught($jxN71387);
-            if (($jcN71387 is \java\lang\Exception)) {
-                $e = $jcN71387;
+        } catch (\Throwable $jxN71437) {
+            $jcN71437 = \JR::caught($jxN71437);
+            if (($jcN71437 is \java\lang\Exception)) {
+                $e = $jcN71437;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return (new \org\allbinary\logic\system\hardware\components\linux\Unknown())->jinit_Unknown_1($commonStrings->EXCEPTION);
             } else {
-                throw $jxN71387;
+                throw $jxN71437;
             }
         }
     }

@@ -35,7 +35,7 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
         $this->gameInputStrings = \org\allbinary\game\input\GameInputStrings::getInstance_0();
         $this->active = false;
         $this->theta = 0.0;
-        $this->color = (new \org\allbinary\graphics\j2me\workarea\tools\Color())->jinit_Color_1(\JV::intValue_0(\org\allbinary\graphics\color\BasicColorFactory::getInstance_0()->WHITE));
+        $this->color = (new \java\awt\Color())->jinit_Color_1(\JV::intValue_0(\org\allbinary\graphics\color\BasicColorFactory::getInstance_0()->WHITE));
         return $this;
     }
     public function jinit_LinesGraphicItem_0(): this {
@@ -45,13 +45,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
         try {
             $this->init_0();
             $this->active = true;
-        } catch (\Throwable $jxN77276) {
-            $jcN77276 = \JR::caught($jxN77276);
-            if (($jcN77276 is \java\lang\Exception)) {
-                $e = $jcN77276;
+        } catch (\Throwable $jxN78738) {
+            $jcN78738 = \JR::caught($jxN78738);
+            if (($jcN78738 is \java\lang\Exception)) {
+                $e = $jcN78738;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN77276;
+                throw $jxN78738;
             }
         }
         return $this;
@@ -188,7 +188,7 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
         try {
             $graphics = $g;
             $graphics->setColor_1($this->getColor_0());
-            $graphics->setStroke_1((new \org\allbinary\graphics\j2me\workarea\tools\BasicStroke())->jinit_BasicStroke_1($x));
+            $graphics->setStroke_1((new \java\awt\BasicStroke())->jinit_BasicStroke_1($x));
             if (($this->isActive_0() && ($this->currentMousePoint !== null))) {
                 $this->points->getPoints_0()->add_1($this->currentMousePoint);
             }
@@ -207,13 +207,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
                 $graphics->drawLine_4(\JR::i32((\JR::i32($firstPoint->getX_0() * $x)) - (\JR::idiv($x, 4))), \JR::i32((\JR::i32($firstPoint->getY_0() * $y)) - (\JR::idiv($y, 4))), \JR::i32((\JR::i32($secondPoint->getX_0() * $x)) - (\JR::idiv($x, 4))), \JR::i32((\JR::i32($secondPoint->getY_0() * $y)) - (\JR::idiv($y, 4))));
                 $firstPoint = $secondPoint;
             }
-        } catch (\Throwable $jxN81741) {
-            $jcN81741 = \JR::caught($jxN81741);
-            if (($jcN81741 is \java\lang\Exception)) {
-                $e = $jcN81741;
+        } catch (\Throwable $jxN83203) {
+            $jcN83203 = \JR::caught($jxN83203);
+            if (($jcN83203 is \java\lang\Exception)) {
+                $e = $jcN83203;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'mouseMoved', $e);
             } else {
-                throw $jxN81741;
+                throw $jxN83203;
             }
         }
     }
@@ -247,13 +247,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
                 $this->removePoint_0();
             }
             $this->currentMousePoint = $mousePoint;
-        } catch (\Throwable $jxN83423) {
-            $jcN83423 = \JR::caught($jxN83423);
-            if (($jcN83423 is \java\lang\Exception)) {
-                $e = $jcN83423;
+        } catch (\Throwable $jxN84885) {
+            $jcN84885 = \JR::caught($jxN84885);
+            if (($jcN84885 is \java\lang\Exception)) {
+                $e = $jcN84885;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'mouseMoved', $e);
             } else {
-                throw $jxN83423;
+                throw $jxN84885;
             }
         }
     }
@@ -272,13 +272,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
             $mousePoint = \org\allbinary\graphics\PointFactory::getInstance_0()->createXY_2($mouseEvent->getPoint_0()->x, $mouseEvent->getPoint_0()->y);
             $point = \org\allbinary\graphics\PointFactory::getInstance_0()->createXY_2(\JR::idiv($mousePoint->getX_0(), $x), \JR::idiv($mousePoint->getY_0(), $y));
             $this->currentMousePoint = $point;
-        } catch (\Throwable $jxN84409) {
-            $jcN84409 = \JR::caught($jxN84409);
-            if (($jcN84409 is \java\lang\Exception)) {
-                $e = $jcN84409;
+        } catch (\Throwable $jxN85871) {
+            $jcN85871 = \JR::caught($jxN85871);
+            if (($jcN85871 is \java\lang\Exception)) {
+                $e = $jcN85871;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'mouseMoved', $e);
             } else {
-                throw $jxN84409;
+                throw $jxN85871;
             }
         }
     }
@@ -297,13 +297,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
             } else if (($keyCode == $keyEvent->VK_RIGHT)) {
                 $this->translate_2(1, 0);
             }
-        } catch (\Throwable $jxN84825) {
-            $jcN84825 = \JR::caught($jxN84825);
-            if (($jcN84825 is \java\lang\Exception)) {
-                $e = $jcN84825;
+        } catch (\Throwable $jxN86287) {
+            $jcN86287 = \JR::caught($jxN86287);
+            if (($jcN86287 is \java\lang\Exception)) {
+                $e = $jcN86287;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->KEY_PRESSED, $e);
             } else {
-                throw $jxN84825;
+                throw $jxN86287;
             }
         }
     }
@@ -312,10 +312,10 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
     public function keyTyped_1(dynamic $keyEvent): void {
     }
     public function addPoint_1(dynamic $a1): void {
-        if (\JR::isA($a1, 'NodeList')) {
+        if ((\JR::isA($a1, 'NodeList') || $a1 === null)) {
             $this->addPoint_1_NodeList($a1); return;
         }
-        if (\JR::isA($a1, 'GPoint')) {
+        if ((\JR::isA($a1, 'GPoint') || $a1 === null)) {
             $this->addPoint_1_GPoint($a1); return;
         }
         $this->addPoint_1_NodeList($a1); return;

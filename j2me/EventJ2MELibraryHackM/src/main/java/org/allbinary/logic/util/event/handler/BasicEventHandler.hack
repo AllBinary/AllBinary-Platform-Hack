@@ -71,13 +71,13 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
             try {
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $this->process_2($eventObject, $eventListenerInterface);
-            } catch (\Throwable $jxN69627) {
-                $jcN69627 = \JR::caught($jxN69627);
-                if (($jcN69627 is \java\lang\Exception)) {
-                    $e = $jcN69627;
+            } catch (\Throwable $jxN69649) {
+                $jcN69649 = \JR::caught($jxN69649);
+                if (($jcN69649 is \java\lang\Exception)) {
+                    $e = $jcN69649;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->eventStrings->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69627;
+                    throw $jxN69649;
                 }
             }
             $index = \JR::i32($index + 1);
@@ -100,13 +100,13 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $stringBuffer->append_1($this->eventStrings->LISTENER_LABEL);
                 $stringBuffer->append_1($eventListenerInterface->toString_0());
-            } catch (\Throwable $jxN70355) {
-                $jcN70355 = \JR::caught($jxN70355);
-                if (($jcN70355 is \java\lang\Exception)) {
-                    $e = $jcN70355;
+            } catch (\Throwable $jxN70377) {
+                $jcN70377 = \JR::caught($jxN70377);
+                if (($jcN70377 is \java\lang\Exception)) {
+                    $e = $jcN70377;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN70355;
+                    throw $jxN70377;
                 }
             }
             $index = \JR::i32($index + 1);

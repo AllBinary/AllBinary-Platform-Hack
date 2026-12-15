@@ -40,13 +40,13 @@ class CreateGameRunnable extends \java\lang\Object_ implements \java\lang\Runnab
             $this->demoGameMidlet->startGameCanvasRunnableInterface_0();
             \org\allbinary\game\midlet\DemoGameMidletEventHandler::getInstance_0()->fireEvent_1($this->startGameMidletEvent);
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN84071) {
-            $jcN84071 = \JR::caught($jxN84071);
-            if (($jcN84071 is \java\lang\Exception)) {
-                $e = $jcN84071;
+        } catch (\Throwable $jxN84364) {
+            $jcN84364 = \JR::caught($jxN84364);
+            if (($jcN84364 is \java\lang\Exception)) {
+                $e = $jcN84364;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN84071;
+                throw $jxN84364;
             }
         }
     }

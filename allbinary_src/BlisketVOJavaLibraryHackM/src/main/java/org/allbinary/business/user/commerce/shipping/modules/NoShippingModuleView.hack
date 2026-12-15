@@ -39,16 +39,16 @@ class NoShippingModuleView extends \org\allbinary\business\user\commerce\shippin
             $shippingMethodNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\shipping\ShippingMethodData::$NAME, $this->getName_0()));
             $shippingMethodNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\shipping\ShippingMethodData::$DESCRIPTION, $this->getDescription_0()));
             return $shippingMethodNode;
-        } catch (\Throwable $jxN69526) {
-            $jcN69526 = \JR::caught($jxN69526);
-            if (($jcN69526 is \java\lang\Exception)) {
-                $e = $jcN69526;
+        } catch (\Throwable $jxN70687) {
+            $jcN70687 = \JR::caught($jxN70687);
+            if (($jcN70687 is \java\lang\Exception)) {
+                $e = $jcN70687;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN69526;
+                throw $jxN70687;
             }
         }
     }

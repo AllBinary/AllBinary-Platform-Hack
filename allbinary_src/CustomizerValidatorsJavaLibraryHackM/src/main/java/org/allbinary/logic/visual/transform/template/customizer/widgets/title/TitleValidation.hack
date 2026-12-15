@@ -44,16 +44,16 @@ class TitleValidation extends \org\allbinary\logic\visual\transform\template\cus
                 $this->logUtil->putF_3(('TitleValidation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN69627) {
-            $jcN69627 = \JR::caught($jxN69627);
-            if (($jcN69627 is \java\lang\Exception)) {
-                $e = $jcN69627;
+        } catch (\Throwable $jxN70790) {
+            $jcN70790 = \JR::caught($jxN70790);
+            if (($jcN70790 is \java\lang\Exception)) {
+                $e = $jcN70790;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69627;
+                throw $jxN70790;
             }
         }
     }
@@ -62,16 +62,16 @@ class TitleValidation extends \org\allbinary\logic\visual\transform\template\cus
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Title is not valid.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70253) {
-            $jcN70253 = \JR::caught($jxN70253);
-            if (($jcN70253 is \java\lang\Exception)) {
-                $e = $jcN70253;
+        } catch (\Throwable $jxN71416) {
+            $jcN71416 = \JR::caught($jxN71416);
+            if (($jcN71416 is \java\lang\Exception)) {
+                $e = $jcN71416;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70253;
+                throw $jxN71416;
             }
         }
     }
@@ -82,10 +82,10 @@ class TitleValidation extends \org\allbinary\logic\visual\transform\template\cus
         return null;
     }
     public function jinit_TitleValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_TitleValidation_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_TitleValidation_1_HashMap($a1);
         }
         return $this->jinit_TitleValidation_1_Node($a1);

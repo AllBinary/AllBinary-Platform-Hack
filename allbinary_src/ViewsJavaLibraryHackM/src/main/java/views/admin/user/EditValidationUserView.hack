@@ -36,16 +36,16 @@ class EditValidationUserView extends \views\admin\user\UserView implements \org\
                 return false;
             }
             return $this->user->isValid_0();
-        } catch (\Throwable $jxN71746) {
-            $jcN71746 = \JR::caught($jxN71746);
-            if (($jcN71746 is \java\lang\Exception)) {
-                $e = $jcN71746;
+        } catch (\Throwable $jxN72932) {
+            $jcN72932 = \JR::caught($jxN72932);
+            if (($jcN72932 is \java\lang\Exception)) {
+                $e = $jcN72932;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71746;
+                throw $jxN72932;
             }
         }
     }
@@ -73,16 +73,16 @@ class EditValidationUserView extends \views\admin\user\UserView implements \org\
                 $stringBuffer->append_1($this->user->validationInfo_0());
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72189) {
-            $jcN72189 = \JR::caught($jxN72189);
-            if (($jcN72189 is \java\lang\Exception)) {
-                $e = $jcN72189;
+        } catch (\Throwable $jxN73375) {
+            $jcN73375 = \JR::caught($jxN73375);
+            if (($jcN73375 is \java\lang\Exception)) {
+                $e = $jcN73375;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN72189;
+                throw $jxN73375;
             }
         }
     }

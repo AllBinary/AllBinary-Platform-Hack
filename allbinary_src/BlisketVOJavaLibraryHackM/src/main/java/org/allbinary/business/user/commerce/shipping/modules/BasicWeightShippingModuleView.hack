@@ -39,16 +39,16 @@ class BasicWeightShippingModuleView extends \org\allbinary\business\user\commerc
             $shippingMethodNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\shipping\ShippingMethodData::$NAME, $this->getName_0()));
             $shippingMethodNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\shipping\ShippingMethodData::$DESCRIPTION, $this->getDescription_0()));
             return $shippingMethodNode;
-        } catch (\Throwable $jxN69601) {
-            $jcN69601 = \JR::caught($jxN69601);
-            if (($jcN69601 is \java\lang\Exception)) {
-                $e = $jcN69601;
+        } catch (\Throwable $jxN70763) {
+            $jcN70763 = \JR::caught($jxN70763);
+            if (($jcN70763 is \java\lang\Exception)) {
+                $e = $jcN70763;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN69601;
+                throw $jxN70763;
             }
         }
     }
@@ -56,32 +56,32 @@ class BasicWeightShippingModuleView extends \org\allbinary\business\user\commerc
         try {
             $document = \org\allbinary\data\tree\dom\document\DomDocumentHelper::create_0();
             return $document;
-        } catch (\Throwable $jxN70055) {
-            $jcN70055 = \JR::caught($jxN70055);
-            if (($jcN70055 is \java\lang\Exception)) {
-                $e = $jcN70055;
+        } catch (\Throwable $jxN71217) {
+            $jcN71217 = \JR::caught($jxN71217);
+            if (($jcN71217 is \java\lang\Exception)) {
+                $e = $jcN71217;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlDoc', $e);
             }
             return null;
             } else {
-                throw $jxN70055;
+                throw $jxN71217;
             }
         }
     }
     public function view_0(): dynamic {
         try {
             return $this->commonStrings->NOT_IMPLEMENTED;
-        } catch (\Throwable $jxN70320) {
-            $jcN70320 = \JR::caught($jxN70320);
-            if (($jcN70320 is \java\lang\Exception)) {
-                $e = $jcN70320;
+        } catch (\Throwable $jxN71482) {
+            $jcN71482 = \JR::caught($jxN71482);
+            if (($jcN71482 is \java\lang\Exception)) {
+                $e = $jcN71482;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view', $e);
             }
             return null;
             } else {
-                throw $jxN70320;
+                throw $jxN71482;
             }
         }
     }

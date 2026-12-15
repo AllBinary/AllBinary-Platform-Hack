@@ -36,16 +36,16 @@ class TransformTag extends \tags\transform\info\TransformInfoTag {
         try {
             $result = \JR::getClass($this->getHelper_0())->getMethod_2('view', null)->invoke_2($this->getHelper_0(), null);
             return $result;
-        } catch (\Throwable $jxN69232) {
-            $jcN69232 = \JR::caught($jxN69232);
-            if (($jcN69232 is \java\lang\Exception)) {
-                $e = $jcN69232;
+        } catch (\Throwable $jxN69263) {
+            $jcN69263 = \JR::caught($jxN69263);
+            if (($jcN69263 is \java\lang\Exception)) {
+                $e = $jcN69263;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69232;
+                throw $jxN69263;
             }
         }
     }
@@ -68,18 +68,18 @@ class TransformTag extends \tags\transform\info\TransformInfoTag {
                 $this->logUtil->putF_3('Tag End', $this, $this->tagStrings->DO_START_TAG);
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN69563) {
-            $jcN69563 = \JR::caught($jxN69563);
-            if (($jcN69563 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69563;
+        } catch (\Throwable $jxN69594) {
+            $jcN69594 = \JR::caught($jxN69594);
+            if (($jcN69594 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69594;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN69563 is \java\lang\Exception)) {
-                $e = $jcN69563;
+            } else if (($jcN69594 is \java\lang\Exception)) {
+                $e = $jcN69594;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN69563;
+                throw $jxN69594;
             }
         }
     }

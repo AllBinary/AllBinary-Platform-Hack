@@ -33,24 +33,24 @@ class HelperFactory extends \java\lang\Object_ {
             $params->a[1] = $httpServletRequest;
             $anyType = $abeFactory->getInstance_4($abeClientInformation, $className, $classes, $params);
             return $anyType;
-        } catch (\Throwable $jxN69421) {
-            $jcN69421 = \JR::caught($jxN69421);
-            if (($jcN69421 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69421;
+        } catch (\Throwable $jxN69452) {
+            $jcN69452 = \JR::caught($jxN69452);
+            if (($jcN69452 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69452;
             $error = ((('Failed To Get Instance Args: HashMap=' . \JR::s($hashMap->toString_0())) . ' HttpServletRequest=') . \JR::str($httpServletRequest));
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $logUtil->put_4($error, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69421 is \java\lang\Exception)) {
-                $e = $jcN69421;
+            } else if (($jcN69452 is \java\lang\Exception)) {
+                $e = $jcN69452;
             $error = 'Failed To Get Instance';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $logUtil->put_4($error, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             return null;
             } else {
-                throw $jxN69421;
+                throw $jxN69452;
             }
         }
     }
@@ -66,24 +66,24 @@ class HelperFactory extends \java\lang\Object_ {
             $params->a[1] = $pageContext;
             $anyType = $abeFactory->getInstance_4($abeClientInformation, $className, $classes, $params);
             return $anyType;
-        } catch (\Throwable $jxN70523) {
-            $jcN70523 = \JR::caught($jxN70523);
-            if (($jcN70523 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70523;
+        } catch (\Throwable $jxN70554) {
+            $jcN70554 = \JR::caught($jxN70554);
+            if (($jcN70554 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70554;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $error = ((('Failed To Get Instance Args: HashMap=' . \JR::s($hashMap->toString_0())) . ' PageContext=') . \JR::str($pageContext));
                 $logUtil->put_4($error, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN70523 is \java\lang\Exception)) {
-                $e = $jcN70523;
+            } else if (($jcN70554 is \java\lang\Exception)) {
+                $e = $jcN70554;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             return null;
             } else {
-                throw $jxN70523;
+                throw $jxN70554;
             }
         }
     }
@@ -101,24 +101,24 @@ class HelperFactory extends \java\lang\Object_ {
             $params->a[2] = $pageContext;
             $anyType = $abeFactory->getInstance_4($abeClientInformation, $className, $classes, $params);
             return $anyType;
-        } catch (\Throwable $jxN71652) {
-            $jcN71652 = \JR::caught($jxN71652);
-            if (($jcN71652 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71652;
+        } catch (\Throwable $jxN71683) {
+            $jcN71683 = \JR::caught($jxN71683);
+            if (($jcN71683 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71683;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $error = ((('Failed To Get Instance Args: HashMap=' . \JR::s($hashMap->toString_0())) . ' PageContext=') . \JR::str($pageContext));
                 $logUtil->put_4($error, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN71652 is \java\lang\Exception)) {
-                $e = $jcN71652;
+            } else if (($jcN71683 is \java\lang\Exception)) {
+                $e = $jcN71683;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             return null;
             } else {
-                throw $jxN71652;
+                throw $jxN71683;
             }
         }
     }
@@ -127,32 +127,32 @@ class HelperFactory extends \java\lang\Object_ {
         try {
             $anyType = \org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_2($abeClientInformation, $className);
             return $anyType;
-        } catch (\Throwable $jxN72891) {
-            $jcN72891 = \JR::caught($jxN72891);
-            if (($jcN72891 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN72891;
+        } catch (\Throwable $jxN72922) {
+            $jcN72922 = \JR::caught($jxN72922);
+            if (($jcN72922 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN72922;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN72891 is \java\lang\Exception)) {
-                $e = $jcN72891;
+            } else if (($jcN72922 is \java\lang\Exception)) {
+                $e = $jcN72922;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, (\JR::s($factoryName) . '->HelperFactory'), 'getInstance(String, String, HashMap, PageContext)', $e);
             }
             return null;
             } else {
-                throw $jxN72891;
+                throw $jxN72922;
             }
         }
     }
     public static function getInstance_5(dynamic $a1, dynamic $a2, dynamic $a3, dynamic $a4, dynamic $a5): dynamic {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isA($a4, 'HashMap') && \JR::isA($a5, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'HashMap') || $a4 === null) && (\JR::isA($a5, 'HttpServletRequest') || $a5 === null)) {
             return self::getInstance_5_AbeClientInformationInterface_String_String_HashMap_HttpServletRequest($a1, $a2, $a3, $a4, $a5);
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isA($a4, 'HashMap') && \JR::isA($a5, 'PageContext')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'HashMap') || $a4 === null) && (\JR::isA($a5, 'PageContext') || $a5 === null)) {
             return self::getInstance_5_AbeClientInformationInterface_String_String_HashMap_PageContext($a1, $a2, $a3, $a4, $a5);
         }
         return self::getInstance_5_AbeClientInformationInterface_String_String_HashMap_HttpServletRequest($a1, $a2, $a3, $a4, $a5);

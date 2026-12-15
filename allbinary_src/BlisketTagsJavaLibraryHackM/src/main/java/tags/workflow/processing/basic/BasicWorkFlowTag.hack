@@ -31,14 +31,14 @@ class BasicWorkFlowTag extends \tags\StoreWorkFlowTag {
             }
             $this->getPropertiesHashMap_0()->put_2(\org\allbinary\business\DynamicObjectData::$NAME, 'workflows.template.data.BasicStoreWorkFlow');
             return parent::doStartTag_0();
-        } catch (\Throwable $jxN68710) {
-            $jcN68710 = \JR::caught($jxN68710);
-            if (($jcN68710 is \java\lang\Exception)) {
-                $e = $jcN68710;
+        } catch (\Throwable $jxN68737) {
+            $jcN68737 = \JR::caught($jxN68737);
+            if (($jcN68737 is \java\lang\Exception)) {
+                $e = $jcN68737;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN68710;
+                throw $jxN68737;
             }
         }
     }

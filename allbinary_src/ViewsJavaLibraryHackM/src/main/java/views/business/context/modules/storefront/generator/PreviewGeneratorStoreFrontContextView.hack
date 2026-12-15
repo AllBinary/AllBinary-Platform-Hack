@@ -26,16 +26,16 @@ class PreviewGeneratorStoreFrontContextView extends \views\business\context\modu
             $httpTransformInfoInterface = $this->getTransformInfoInterface_0();
             $httpTransformInfoInterface->getPropertiesHashMap_0()->put_2(\org\allbinary\logic\visual\transform\info\TransformInfoData::getInstance_0()->PARTIAL, (\JR::s(\org\allbinary\string\CommonSeps::getInstance_0()->SPACE) . \JR::s(\org\allbinary\logic\visual\transform\info\TransformInfosData::getInstance_0()->PREVIEW)));
             return $this->view_1(\org\allbinary\logic\visual\transform\info\TransformInfosData::getInstance_0()->PREVIEW);
-        } catch (\Throwable $jxN69805) {
-            $jcN69805 = \JR::caught($jxN69805);
-            if (($jcN69805 is \java\lang\Exception)) {
-                $e = $jcN69805;
+        } catch (\Throwable $jxN69946) {
+            $jcN69946 = \JR::caught($jxN69946);
+            if (($jcN69946 is \java\lang\Exception)) {
+                $e = $jcN69946;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69805;
+                throw $jxN69946;
             }
         }
     }

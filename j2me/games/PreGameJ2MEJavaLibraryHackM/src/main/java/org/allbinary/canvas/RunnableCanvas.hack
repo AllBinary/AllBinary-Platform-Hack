@@ -127,13 +127,13 @@ class RunnableCanvas extends \org\allbinary\graphics\displayable\MyCanvas implem
     public function showNotify_0(): void {
         try {
             $this->stopWaiting_0();
-        } catch (\Throwable $jxN80315) {
-            $jcN80315 = \JR::caught($jxN80315);
-            if (($jcN80315 is \java\lang\Exception)) {
-                $e = $jcN80315;
+        } catch (\Throwable $jxN80389) {
+            $jcN80389 = \JR::caught($jxN80389);
+            if (($jcN80389 is \java\lang\Exception)) {
+                $e = $jcN80389;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'showNotify', $e);
             } else {
-                throw $jxN80315;
+                throw $jxN80389;
             }
         }
     }

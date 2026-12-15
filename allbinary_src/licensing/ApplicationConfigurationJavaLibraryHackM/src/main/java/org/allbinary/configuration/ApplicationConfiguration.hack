@@ -41,14 +41,14 @@ class ApplicationConfiguration extends \java\lang\Object_ {
             } else {
                 $this->write_0();
             }
-        } catch (\Throwable $jxN71959) {
-            $jcN71959 = \JR::caught($jxN71959);
-            if (($jcN71959 is \java\lang\Exception)) {
-                $e = $jcN71959;
+        } catch (\Throwable $jxN72127) {
+            $jcN72127 = \JR::caught($jxN72127);
+            if (($jcN72127 is \java\lang\Exception)) {
+                $e = $jcN72127;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN71959;
+                throw $jxN72127;
             }
         }
         return $this;
@@ -107,13 +107,13 @@ class ApplicationConfiguration extends \java\lang\Object_ {
                 $dataOutputStream->writeInt_1(0);
             }
             $dataOutputStream->flush_0();
-        } catch (\Throwable $jxN73082) {
-            $jcN73082 = \JR::caught($jxN73082);
-            if (($jcN73082 is \java\lang\Exception)) {
-                $e = $jcN73082;
+        } catch (\Throwable $jxN73250) {
+            $jcN73250 = \JR::caught($jxN73250);
+            if (($jcN73250 is \java\lang\Exception)) {
+                $e = $jcN73250;
             throw \JR::t($e);
             } else {
-                throw $jxN73082;
+                throw $jxN73250;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($closeable);

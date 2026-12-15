@@ -62,7 +62,7 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             $imageProcessorInput = $this->getImageProcessorInput_0();
             $bufferedImageArray = $imageProcessorInput->getBufferedImageArray_0();
             $this->icon = \JR::newArray(\JR::alen($bufferedImageArray), null);
-            $defaultListModel = (new \org\allbinary\image\gui\DefaultListModel())->jinit_DefaultListModel_0();
+            $defaultListModel = (new \javax\swing\DefaultListModel())->jinit_DefaultListModel_0();
             $index = 0;
             for (; ($index < \JR::alen($bufferedImageArray)); $index = \JR::i32($index + 1)) {
                 $width = $bufferedImageArray->a[$index]->getWidth_0();
@@ -76,13 +76,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             }
             $this->imageJList->setModel_1($defaultListModel);
             $this->updateOnPropertiesChange_0();
-        } catch (\Throwable $jxN76267) {
-            $jcN76267 = \JR::caught($jxN76267);
-            if (($jcN76267 is \java\lang\Exception)) {
-                $e = $jcN76267;
+        } catch (\Throwable $jxN76352) {
+            $jcN76352 = \JR::caught($jxN76352);
+            if (($jcN76352 is \java\lang\Exception)) {
+                $e = $jcN76352;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN76267;
+                throw $jxN76352;
             }
         }
     }
@@ -110,13 +110,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
                 }
             }
             $this->updateImage_1($tempBufferedImageArray);
-        } catch (\Throwable $jxN77216) {
-            $jcN77216 = \JR::caught($jxN77216);
-            if (($jcN77216 is \java\lang\Exception)) {
-                $e = $jcN77216;
+        } catch (\Throwable $jxN77301) {
+            $jcN77301 = \JR::caught($jxN77301);
+            if (($jcN77301 is \java\lang\Exception)) {
+                $e = $jcN77301;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateImage', $e);
             } else {
-                throw $jxN77216;
+                throw $jxN77301;
             }
         }
     }
@@ -134,19 +134,19 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             $averageRatio = $this->imagesRatioUtil->getAverage_2($tempBufferedImageArray, $totalImages);
             $fudgedBufferedImageArray = $this->imagesRatioUtil->fudge_3($tempBufferedImageArray, $totalImages, $averageRatio);
             $this->updateImage_1($fudgedBufferedImageArray);
-        } catch (\Throwable $jxN78295) {
-            $jcN78295 = \JR::caught($jxN78295);
-            if (($jcN78295 is \java\lang\Exception)) {
-                $e = $jcN78295;
+        } catch (\Throwable $jxN78380) {
+            $jcN78380 = \JR::caught($jxN78380);
+            if (($jcN78380 is \java\lang\Exception)) {
+                $e = $jcN78380;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateImageWithFudgedImages', $e);
             } else {
-                throw $jxN78295;
+                throw $jxN78380;
             }
         }
     }
     public function updateImage_1(dynamic $tempBufferedImageArray): void {
         $this->result = \org\allbinary\media\image\ImageUnifierUtil::getInstance_0()->getImage_2($tempBufferedImageArray, $this->imageUnifierProperties);
-        $image = (new \org\allbinary\image\gui\ImageIcon())->jinit_ImageIcon_1($this->result);
+        $image = (new \javax\swing\ImageIcon())->jinit_ImageIcon_1($this->result);
         $label = (new \javax\swing\JLabel())->jinit_JLabel_1($image);
         $this->jScrollPane2->getViewport_0()->add_1($label);
         $this->updateUI_0();
@@ -268,13 +268,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             $this->logUtil->putF_3(('New File Path: ' . \JR::s($filePath)), $this, \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
             $outputFile = (new \java\io\File())->jinit_File_1($filePath);
             \org\allbinary\media\image\ImagePersistanceUtil::getInstance_0()->saveWithBatik_2(\org\allbinary\logic\io\file\FileWrapperUtil::wrapFile_1($outputFile), $this->result);
-        } catch (\Throwable $jxN87003) {
-            $jcN87003 = \JR::caught($jxN87003);
-            if (($jcN87003 is \java\lang\Exception)) {
-                $e = $jcN87003;
+        } catch (\Throwable $jxN87088) {
+            $jcN87088 = \JR::caught($jxN87088);
+            if (($jcN87088 is \java\lang\Exception)) {
+                $e = $jcN87088;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'jButton1ActionPerformed', $e);
             } else {
-                throw $jxN87003;
+                throw $jxN87088;
             }
         }
     }

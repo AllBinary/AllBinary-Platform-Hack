@@ -38,17 +38,17 @@ class BasicTextEmailTag extends \tags\CustomTagSupport {
             $method = \JR::getClass($anyType)->getMethod_2('send', null);
             $method->invoke_2($anyType, null);
             return 'Email Sent';
-        } catch (\Throwable $jxN70231) {
-            $jcN70231 = \JR::caught($jxN70231);
-            if (($jcN70231 is \java\lang\Exception)) {
-                $e = $jcN70231;
+        } catch (\Throwable $jxN70287) {
+            $jcN70287 = \JR::caught($jxN70287);
+            if (($jcN70287 is \java\lang\Exception)) {
+                $e = $jcN70287;
             $error = 'Failed to Send Email.';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'send()', $e);
             }
             return $error;
             } else {
-                throw $jxN70231;
+                throw $jxN70287;
             }
         }
     }
@@ -56,14 +56,14 @@ class BasicTextEmailTag extends \tags\CustomTagSupport {
         try {
             $this->pageContext->getOut_0()->print_1($this->send_0());
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN70768) {
-            $jcN70768 = \JR::caught($jxN70768);
-            if (($jcN70768 is \java\lang\Exception)) {
-                $e = $jcN70768;
+        } catch (\Throwable $jxN70824) {
+            $jcN70824 = \JR::caught($jxN70824);
+            if (($jcN70824 is \java\lang\Exception)) {
+                $e = $jcN70824;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN70768;
+                throw $jxN70824;
             }
         }
     }

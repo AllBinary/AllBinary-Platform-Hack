@@ -38,15 +38,15 @@ class PooledThread extends \java\lang\Thread {
                 $task2 = $this->threadPool->getTask_0();
                 $this->threadPool->runningTask = true;
                 $this->threadPool->startTask_1($task2);
-            } catch (\Throwable $jxN70018) {
-                $jcN70018 = \JR::caught($jxN70018);
-                if (($jcN70018 is \java\lang\InterruptedException)) {
-                    $ex = $jcN70018;
+            } catch (\Throwable $jxN70051) {
+                $jcN70051 = \JR::caught($jxN70051);
+                if (($jcN70051 is \java\lang\InterruptedException)) {
+                    $ex = $jcN70051;
                 $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                 $logUtil->putF_3($this->INTERRUPT_EXCEPTION, $this, $this->commonStrings->RUN);
                 break;
                 } else {
-                    throw $jxN70018;
+                    throw $jxN70051;
                 }
             }
             if ((\JR::same($task2, $this->threadObjectUtil->NULL_PRIORITY_RUNNABLE))) {
@@ -56,14 +56,14 @@ class PooledThread extends \java\lang\Thread {
                 $task2->run_0();
                 $this->threadPool->completedTask_1($task2);
                 $this->threadPool->runningTask = false;
-            } catch (\Throwable $jxN70321) {
-                $jcN70321 = \JR::caught($jxN70321);
-                if (($jcN70321 is \java\lang\Exception)) {
-                    $e = $jcN70321;
+            } catch (\Throwable $jxN70354) {
+                $jcN70354 = \JR::caught($jxN70354);
+                if (($jcN70354 is \java\lang\Exception)) {
+                    $e = $jcN70354;
                 $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                 $logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->EXCEPTION_LABEL)->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($task2))->toString_0(), $this, $this->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN70321;
+                    throw $jxN70354;
                 }
             }
         }

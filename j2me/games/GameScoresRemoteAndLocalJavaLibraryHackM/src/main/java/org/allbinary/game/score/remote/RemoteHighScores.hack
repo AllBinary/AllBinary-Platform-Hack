@@ -48,15 +48,15 @@ class RemoteHighScores extends \org\allbinary\game\score\HighScores {
                 self::$hashTable->put_2($gameInfo, $highScores);
             }
             return $highScores;
-        } catch (\Throwable $jxN71483) {
-            $jcN71483 = \JR::caught($jxN71483);
-            if (($jcN71483 is \java\lang\Exception)) {
-                $e = $jcN71483;
+        } catch (\Throwable $jxN71579) {
+            $jcN71579 = \JR::caught($jxN71579);
+            if (($jcN71579 is \java\lang\Exception)) {
+                $e = $jcN71579;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, \org\allbinary\game\score\RemoteErrorHighScoresSingletonFactory::getInstance_0(), $commonStrings->GET_INSTANCE, $e);
             return \org\allbinary\game\score\RemoteErrorHighScoresSingletonFactory::getInstance_0();
             } else {
-                throw $jxN71483;
+                throw $jxN71579;
             }
         }
     }

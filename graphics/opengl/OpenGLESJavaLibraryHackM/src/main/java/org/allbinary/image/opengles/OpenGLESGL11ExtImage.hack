@@ -29,13 +29,13 @@ class OpenGLESGL11ExtImage extends \org\allbinary\image\opengles\OpenGLESImage {
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'onResize');
             $this->a = \JR::i32(\org\allbinary\graphics\displayable\DisplayInfoSingleton::getInstance_0()->getLastHeight_0() - $this->getHeight_0());
-        } catch (\Throwable $jxN76032) {
-            $jcN76032 = \JR::caught($jxN76032);
-            if (($jcN76032 is \java\lang\Exception)) {
-                $e = $jcN76032;
+        } catch (\Throwable $jxN76112) {
+            $jcN76112 = \JR::caught($jxN76112);
+            if (($jcN76112 is \java\lang\Exception)) {
+                $e = $jcN76112;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onResize', $e);
             } else {
-                throw $jxN76032;
+                throw $jxN76112;
             }
         }
     }

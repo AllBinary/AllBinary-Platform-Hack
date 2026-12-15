@@ -41,14 +41,14 @@ class TrueTypeFontUtil extends \org\allbinary\emulator\device\TrueTypeFontUtilBa
             $fos = (new \java\io\FileOutputStream())->jinit_FileOutputStream_1($path);
             $bitmap = ($this->fontImage->openGLBitmap->getImage_0())->getBitmap_0();
             $bitmap->compress_3(\android\graphics\Bitmap::$CompressFormat->PNG, 100, $fos);
-        } catch (\Throwable $jxN82871) {
-            $jcN82871 = \JR::caught($jxN82871);
-            if (($jcN82871 is \java\lang\Exception)) {
-                $e = $jcN82871;
+        } catch (\Throwable $jxN83186) {
+            $jcN83186 = \JR::caught($jxN83186);
+            if (($jcN83186 is \java\lang\Exception)) {
+                $e = $jcN83186;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, $commonStrings->EXCEPTION, $e);
             } else {
-                throw $jxN82871;
+                throw $jxN83186;
             }
         }
     }

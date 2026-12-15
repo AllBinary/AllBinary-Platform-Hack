@@ -37,8 +37,17 @@ class XmlDocumentHelper extends \java\lang\Object_ {
     }
     public function createTransformer_2(int $indent, bool $ignoreDeclaration): dynamic {
         $booleanFactory = \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0();
-        $transformerFactory = \javax\xml\transform\TransformerFactory::newInstance_0();
-        $transformerFactory->setAttribute_2($this->INDENT_NUMBER, $indent);
+        $transformerFactory = \org\allbinary\data\tree\dom\XslHelper::getInstance_0()->newTransformerFactory_0();
+        try {
+            $transformerFactory->setAttribute_2($this->INDENT_NUMBER, $indent);
+        } catch (\Throwable $jxN70650) {
+            $jcN70650 = \JR::caught($jxN70650);
+            if (($jcN70650 is \java\lang\IllegalArgumentException)) {
+                $e = $jcN70650;
+            } else {
+                throw $jxN70650;
+            }
+        }
         $transformer = $transformerFactory->newTransformer_0();
         $transformer->setOutputProperty_2(\javax\xml\transform\OutputKeys::$ENCODING, \org\allbinary\logic\java\characters\CharacterSetData::getInstance_0()->UTF_8);
         $transformer->setOutputProperty_2(\javax\xml\transform\OutputKeys::$OMIT_XML_DECLARATION, ($ignoreDeclaration ? $booleanFactory->YES : $booleanFactory->NO));
@@ -69,17 +78,17 @@ class XmlDocumentHelper extends \java\lang\Object_ {
             $domSource = (new \javax\xml\transform\dom\DOMSource())->jinit_DOMSource_1($document);
             $byteArrayOutputStream = (new \java\io\ByteArrayOutputStream())->jinit_ByteArrayOutputStream_0();
             $streamResult = (new \javax\xml\transform\stream\StreamResult())->jinit_StreamResult_1($byteArrayOutputStream);
-            $copyTransformerFactory = \javax\xml\transform\TransformerFactory::newInstance_0();
+            $copyTransformerFactory = \org\allbinary\data\tree\dom\XslHelper::getInstance_0()->newTransformerFactory_0();
             $copyTransformer = $copyTransformerFactory->newTransformer_0();
             $copyTransformer->transform_2($domSource, $streamResult);
             return $byteArrayOutputStream->toString_0();
-        } catch (\Throwable $jxN70085) {
-            $jcN70085 = \JR::caught($jxN70085);
-            if (($jcN70085 is \java\lang\Exception)) {
-                $e = $jcN70085;
+        } catch (\Throwable $jxN71767) {
+            $jcN71767 = \JR::caught($jxN71767);
+            if (($jcN71767 is \java\lang\Exception)) {
+                $e = $jcN71767;
             throw \JR::t($e);
             } else {
-                throw $jxN70085;
+                throw $jxN71767;
             }
         }
     }

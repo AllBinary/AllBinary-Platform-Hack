@@ -64,13 +64,13 @@ class MotionRectanglesWorker extends \org\allbinary\logic\util\event\handler\Bas
             $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->ELAPSED) . ($timeHelper->getElapsedTNT_0())), $this, $this->commonStrings->RUN);
             $this->setRunning_1(false);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN70578) {
-            $jcN70578 = \JR::caught($jxN70578);
-            if (($jcN70578 is \java\lang\Exception)) {
-                $e = $jcN70578;
+        } catch (\Throwable $jxN70629) {
+            $jcN70629 = \JR::caught($jxN70629);
+            if (($jcN70629 is \java\lang\Exception)) {
+                $e = $jcN70629;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN70578;
+                throw $jxN70629;
             }
         }
     }

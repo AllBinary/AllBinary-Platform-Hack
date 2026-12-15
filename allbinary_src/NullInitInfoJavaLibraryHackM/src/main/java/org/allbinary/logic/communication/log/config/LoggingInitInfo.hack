@@ -24,25 +24,25 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public static function write_0(): void {
         try {
             self::$hasRead = false;
-        } catch (\Throwable $jxN66836) {
-            $jcN66836 = \JR::caught($jxN66836);
-            if (($jcN66836 is \java\lang\Exception)) {
-                $e = $jcN66836;
+        } catch (\Throwable $jxN66951) {
+            $jcN66951 = \JR::caught($jxN66951);
+            if (($jcN66951 is \java\lang\Exception)) {
+                $e = $jcN66951;
             throw \JR::t($e);
             } else {
-                throw $jxN66836;
+                throw $jxN66951;
             }
         }
     }
     public static function read_0(): void {
         try {
-        } catch (\Throwable $jxN66972) {
-            $jcN66972 = \JR::caught($jxN66972);
-            if (($jcN66972 is \java\lang\Exception)) {
-                $e = $jcN66972;
+        } catch (\Throwable $jxN67087) {
+            $jcN67087 = \JR::caught($jxN67087);
+            if (($jcN67087 is \java\lang\Exception)) {
+                $e = $jcN67087;
             throw \JR::t($e);
             } else {
-                throw $jxN66972;
+                throw $jxN67087;
             }
         }
     }
@@ -61,13 +61,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public function isValid_0(): bool {
         try {
             return true;
-        } catch (\Throwable $jxN67334) {
-            $jcN67334 = \JR::caught($jxN67334);
-            if (($jcN67334 is \java\lang\Exception)) {
-                $e = $jcN67334;
+        } catch (\Throwable $jxN67449) {
+            $jcN67449 = \JR::caught($jxN67449);
+            if (($jcN67449 is \java\lang\Exception)) {
+                $e = $jcN67449;
             return false;
             } else {
-                throw $jxN67334;
+                throw $jxN67449;
             }
         }
     }
@@ -98,13 +98,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public function toString_0(): dynamic {
         try {
             return null;
-        } catch (\Throwable $jxN68104) {
-            $jcN68104 = \JR::caught($jxN68104);
-            if (($jcN68104 is \java\lang\Exception)) {
-                $e = $jcN68104;
+        } catch (\Throwable $jxN68219) {
+            $jcN68219 = \JR::caught($jxN68219);
+            if (($jcN68219 is \java\lang\Exception)) {
+                $e = $jcN68219;
             return 'Error';
             } else {
-                throw $jxN68104;
+                throw $jxN68219;
             }
         }
     }

@@ -68,16 +68,16 @@ class HeadingValidation extends \org\allbinary\logic\control\validate\Validation
                 $this->logUtil->putF_3(('HeadingValidation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN70680) {
-            $jcN70680 = \JR::caught($jxN70680);
-            if (($jcN70680 is \java\lang\Exception)) {
-                $e = $jcN70680;
+        } catch (\Throwable $jxN71847) {
+            $jcN71847 = \JR::caught($jxN71847);
+            if (($jcN71847 is \java\lang\Exception)) {
+                $e = $jcN71847;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70680;
+                throw $jxN71847;
             }
         }
     }
@@ -100,16 +100,16 @@ class HeadingValidation extends \org\allbinary\logic\control\validate\Validation
                 $stringBuffer->append_1('Include a title and/or logo for the header.');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71565) {
-            $jcN71565 = \JR::caught($jxN71565);
-            if (($jcN71565 is \java\lang\Exception)) {
-                $e = $jcN71565;
+        } catch (\Throwable $jxN72732) {
+            $jcN72732 = \JR::caught($jxN72732);
+            if (($jcN72732 is \java\lang\Exception)) {
+                $e = $jcN72732;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71565;
+                throw $jxN72732;
             }
         }
     }
@@ -126,10 +126,10 @@ class HeadingValidation extends \org\allbinary\logic\control\validate\Validation
         return $node;
     }
     public function jinit_HeadingValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_HeadingValidation_1_Document($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_HeadingValidation_1_HashMap($a1);
         }
         return $this->jinit_HeadingValidation_1_Document($a1);

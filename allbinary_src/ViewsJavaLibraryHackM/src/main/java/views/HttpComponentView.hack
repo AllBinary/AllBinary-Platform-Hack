@@ -53,16 +53,16 @@ class HttpComponentView extends \org\allbinary\logic\visual\transform\info\Trans
                 $this->transformDocumentInterface->getBaseNode_0()->appendChild_1($domNodeInterface->toXmlNode_1($this->transformDocumentInterface->getDoc_0()));
             }
             return $this->getTransformDocumentInterface_0()->getDoc_0();
-        } catch (\Throwable $jxN72392) {
-            $jcN72392 = \JR::caught($jxN72392);
-            if (($jcN72392 is \java\lang\Exception)) {
-                $e = $jcN72392;
+        } catch (\Throwable $jxN73582) {
+            $jcN73582 = \JR::caught($jxN73582);
+            if (($jcN73582 is \java\lang\Exception)) {
+                $e = $jcN73582;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlDoc()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72392;
+                throw $jxN73582;
             }
         }
     }
@@ -83,16 +83,16 @@ class HttpComponentView extends \org\allbinary\logic\visual\transform\info\Trans
             $success = \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($this->getDoc_0());
             $result = (new \org\allbinary\logic\visual\transform\BasicTransformer())->jinit_BasicTransformer_2($this->abeClientInformation, $this->getTransformInfoInterface_0())->translate_1($success);
             return $result;
-        } catch (\Throwable $jxN73227) {
-            $jcN73227 = \JR::caught($jxN73227);
-            if (($jcN73227 is \java\lang\Exception)) {
-                $e = $jcN73227;
+        } catch (\Throwable $jxN74417) {
+            $jcN74417 = \JR::caught($jxN74417);
+            if (($jcN74417 is \java\lang\Exception)) {
+                $e = $jcN74417;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73227;
+                throw $jxN74417;
             }
         }
     }

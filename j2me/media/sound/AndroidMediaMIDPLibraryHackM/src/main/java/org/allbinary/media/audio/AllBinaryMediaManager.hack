@@ -77,14 +77,14 @@ class AllBinaryMediaManager extends \java\lang\Object_ {
         if (\org\allbinary\game\configuration\feature\Features::getInstance_0()->isFeature_1(\org\allbinary\game\configuration\feature\GameFeatureFactory::getInstance_0()->SOUND)) {
             try {
                 return (new \org\allbinary\media\audio\AndroidMediaPlayerWrapper())->jinit_AndroidMediaPlayerWrapper_1($resource);
-            } catch (\Throwable $jxN77141) {
-                $jcN77141 = \JR::caught($jxN77141);
-                if (($jcN77141 is \java\lang\Exception)) {
-                    $e = $jcN77141;
+            } catch (\Throwable $jxN77202) {
+                $jcN77202 = \JR::caught($jxN77202);
+                if (($jcN77202 is \java\lang\Exception)) {
+                    $e = $jcN77202;
                 $logUtil->put_4((('Could not create AndroidMediaPlayerWrapper using NoPlayer at ' . \JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->TOTAL_LABEL)) . (self::$mostUsedTotal)), self::$THIS, 'createPlayer', $e);
                 return \org\allbinary\media\audio\NoPlayer::$NO_PLAYER;
                 } else {
-                    throw $jxN77141;
+                    throw $jxN77202;
                 }
             }
         } else {

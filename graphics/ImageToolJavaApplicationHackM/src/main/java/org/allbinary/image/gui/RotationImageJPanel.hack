@@ -51,7 +51,7 @@ class RotationImageJPanel extends \javax\swing\JPanel implements \org\allbinary\
         $this->writeOverOriginalJCheckBox = (new \javax\swing\JCheckBox())->jinit_JCheckBox_0();
         $this->jPanel3 = (new \javax\swing\JPanel())->jinit_JPanel_0();
         $this->jLabel2 = (new \javax\swing\JLabel())->jinit_JLabel_0();
-        $jPanel1Layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->jPanel1);
+        $jPanel1Layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->jPanel1);
         $this->jPanel1->setLayout_1($jPanel1Layout);
         $jPanel1Layout->setHorizontalGroup_1($jPanel1Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_3(0, 436, \java\lang\Short::$MAX_VALUE));
         $jPanel1Layout->setVerticalGroup_1($jPanel1Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_3(0, 227, \java\lang\Short::$MAX_VALUE));
@@ -61,16 +61,16 @@ class RotationImageJPanel extends \javax\swing\JPanel implements \org\allbinary\
         $this->totalAngleJComboBox->addActionListener_1((new \org\allbinary\image\gui\RotationImageJPanel_RotationImageJPanel_Anon_initComponents_3())->jinit_RotationImageJPanel_RotationImageJPanel_Anon_initComponents_3_1($this));
         $this->jLabel3->setText_1('Total Angle:');
         $this->writeOverOriginalJCheckBox->setText_1('Write Over Original');
-        $jPanel2Layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->jPanel2);
+        $jPanel2Layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->jPanel2);
         $this->jPanel2->setLayout_1($jPanel2Layout);
         $jPanel2Layout->setHorizontalGroup_1($jPanel2Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($jPanel2Layout->createSequentialGroup_0()->add_3(8, 8, 8)->add_1($this->jLabel1)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($this->jLabel3)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_4($this->totalAngleJComboBox, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($this->writeOverOriginalJCheckBox)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($this->generateJButton)->addContainerGap_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
         $jPanel2Layout->setVerticalGroup_1($jPanel2Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($jPanel2Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->BASELINE)->add_1($this->jLabel1)->add_1($this->generateJButton)->add_4($this->totalAngleJComboBox, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->add_1($this->jLabel3)->add_1($this->writeOverOriginalJCheckBox)));
         $this->jLabel2->setText_1('Results:');
-        $jPanel3Layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->jPanel3);
+        $jPanel3Layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->jPanel3);
         $this->jPanel3->setLayout_1($jPanel3Layout);
         $jPanel3Layout->setHorizontalGroup_1($jPanel3Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($jPanel3Layout->createSequentialGroup_0()->add_1($this->jLabel2)->addContainerGap_2(377, \java\lang\Short::$MAX_VALUE)));
         $jPanel3Layout->setVerticalGroup_1($jPanel3Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($this->jLabel2));
-        $layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this);
+        $layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this);
         $this->setLayout_1($layout);
         $layout->setHorizontalGroup_1($layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_5(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING, $this->jPanel2, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($layout->createSequentialGroup_0()->addContainerGap_0()->add_4($this->jPanel3, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->addContainerGap_0())->add_4($this->jPanel1, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE));
         $layout->setVerticalGroup_1($layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($layout->createSequentialGroup_0()->add_4($this->jPanel2, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->UNRELATED)->add_4($this->jPanel3, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_4($this->jPanel1, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
@@ -126,13 +126,13 @@ class RotationImageJPanel_RotationImageJPanel_Anon_process_1 extends \java\lang\
             try {
                 $angleAsString = $this->jouter->totalAngleJComboBox->getSelectedItem_0();
                 \org\allbinary\media\image\ImageArrayRotationUtil::getInstance_0()->process_3($this->jouter->getImageProcessorInput_0(), $angleAsString, $this->jouter);
-            } catch (\Throwable $jxN76481) {
-                $jcN76481 = \JR::caught($jxN76481);
-                if (($jcN76481 is \java\lang\Exception)) {
-                    $e = $jcN76481;
+            } catch (\Throwable $jxN76521) {
+                $jcN76521 = \JR::caught($jxN76521);
+                if (($jcN76521 is \java\lang\Exception)) {
+                    $e = $jcN76521;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN76481;
+                    throw $jxN76521;
                 }
             }
         }

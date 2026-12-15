@@ -35,10 +35,10 @@ class OpenGLGLUUtils extends \java\lang\Object_ {
         throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
     }
     public function texImage2D_8(dynamic $a1, dynamic $a2, int $a3, int $a4, bool $a5, dynamic $a6, int $a7, bool $a8): void {
-        if (\JR::isA($a1, 'GL10') && \JR::isStr($a2) && \JR::isInt($a3) && \JR::isInt($a4) && \JR::isBool($a5) && \JR::isA($a6, 'OpenGLESImage') && \JR::isInt($a7) && \JR::isBool($a8)) {
+        if ((\JR::isA($a1, 'GL10') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && \JR::isInt($a3) && \JR::isInt($a4) && \JR::isBool($a5) && (\JR::isA($a6, 'OpenGLESImage') || $a6 === null) && \JR::isInt($a7) && \JR::isBool($a8)) {
             $this->texImage2D_8_GL10_String_int_int_boolean_OpenGLESImage_int_boolean($a1, $a2, $a3, $a4, $a5, $a6, $a7, $a8); return;
         }
-        if (\JR::isA($a1, 'GL10') && \JR::isStr($a2) && \JR::isInt($a3) && \JR::isInt($a4) && \JR::isBool($a5) && \JR::isA($a6, 'OpenGLBitmap') && \JR::isInt($a7) && \JR::isBool($a8)) {
+        if ((\JR::isA($a1, 'GL10') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && \JR::isInt($a3) && \JR::isInt($a4) && \JR::isBool($a5) && (\JR::isA($a6, 'OpenGLBitmap') || $a6 === null) && \JR::isInt($a7) && \JR::isBool($a8)) {
             $this->texImage2D_8_GL10_String_int_int_boolean_OpenGLBitmap_int_boolean($a1, $a2, $a3, $a4, $a5, $a6, $a7, $a8); return;
         }
         $this->texImage2D_8_GL10_String_int_int_boolean_OpenGLESImage_int_boolean($a1, $a2, $a3, $a4, $a5, $a6, $a7, $a8); return;

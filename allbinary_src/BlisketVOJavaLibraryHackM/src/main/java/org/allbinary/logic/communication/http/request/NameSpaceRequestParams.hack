@@ -267,10 +267,10 @@ class NameSpaceRequestParams extends \org\allbinary\logic\communication\http\req
         return $hashMap;
     }
     public function jinit_NameSpaceRequestParams_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_NameSpaceRequestParams_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'PageContext')) {
+        if ((\JR::isA($a1, 'PageContext') || $a1 === null)) {
             return $this->jinit_NameSpaceRequestParams_1_PageContext($a1);
         }
         return $this->jinit_NameSpaceRequestParams_1_HttpServletRequest($a1);

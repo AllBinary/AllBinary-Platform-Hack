@@ -34,20 +34,20 @@ class CategoryTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('viewCategory', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70199) {
-            $jcN70199 = \JR::caught($jxN70199);
-            if (($jcN70199 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70199;
+        } catch (\Throwable $jxN70256) {
+            $jcN70256 = \JR::caught($jxN70256);
+            if (($jcN70256 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70256;
             throw \JR::t($e);
-            } else if (($jcN70199 is \java\lang\Exception)) {
-                $e = $jcN70199;
+            } else if (($jcN70256 is \java\lang\Exception)) {
+                $e = $jcN70256;
             $error = 'Failed to view a Category';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewCategory()', $e);
             }
             return $error;
             } else {
-                throw $jxN70199;
+                throw $jxN70256;
             }
         }
     }
@@ -58,20 +58,20 @@ class CategoryTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('viewCategories', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70737) {
-            $jcN70737 = \JR::caught($jxN70737);
-            if (($jcN70737 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70737;
+        } catch (\Throwable $jxN70794) {
+            $jcN70794 = \JR::caught($jxN70794);
+            if (($jcN70794 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70794;
             throw \JR::t($e);
-            } else if (($jcN70737 is \java\lang\Exception)) {
-                $e = $jcN70737;
+            } else if (($jcN70794 is \java\lang\Exception)) {
+                $e = $jcN70794;
             $error = 'Failed to view a Categories';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewCategories()', $e);
             }
             return $error;
             } else {
-                throw $jxN70737;
+                throw $jxN70794;
             }
         }
     }
@@ -96,18 +96,18 @@ class CategoryTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71275) {
-            $jcN71275 = \JR::caught($jxN71275);
-            if (($jcN71275 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71275;
+        } catch (\Throwable $jxN71332) {
+            $jcN71332 = \JR::caught($jxN71332);
+            if (($jcN71332 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71332;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71275 is \java\lang\Exception)) {
-                $e = $jcN71275;
+            } else if (($jcN71332 is \java\lang\Exception)) {
+                $e = $jcN71332;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71275;
+                throw $jxN71332;
             }
         }
     }

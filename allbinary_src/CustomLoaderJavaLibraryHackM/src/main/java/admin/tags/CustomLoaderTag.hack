@@ -38,18 +38,18 @@ class CustomLoaderTag extends \tags\CustomTagSupport {
             $methodArgs = \JR::arr(vec[$this->webappPath]);
             $setMethod = $helperClass->getMethod_2('setWebappPath', $methodParams);
             $setMethod->invoke_2($anyType, $methodArgs);
-        } catch (\Throwable $jxN70963) {
-            $jcN70963 = \JR::caught($jxN70963);
-            if (($jcN70963 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70963;
+        } catch (\Throwable $jxN71023) {
+            $jcN71023 = \JR::caught($jxN71023);
+            if (($jcN71023 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71023;
             throw \JR::t($e);
-            } else if (($jcN70963 is \java\lang\Exception)) {
-                $e = $jcN70963;
+            } else if (($jcN71023 is \java\lang\Exception)) {
+                $e = $jcN71023;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setCustomLoaderWebappPath()', $e);
             }
             } else {
-                throw $jxN70963;
+                throw $jxN71023;
             }
         }
     }
@@ -65,18 +65,18 @@ class CustomLoaderTag extends \tags\CustomTagSupport {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71521) {
-            $jcN71521 = \JR::caught($jxN71521);
-            if (($jcN71521 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71521;
+        } catch (\Throwable $jxN71581) {
+            $jcN71581 = \JR::caught($jxN71581);
+            if (($jcN71581 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71581;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71521 is \java\lang\Exception)) {
-                $e = $jcN71521;
+            } else if (($jcN71581 is \java\lang\Exception)) {
+                $e = $jcN71581;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71521;
+                throw $jxN71581;
             }
         }
     }

@@ -54,15 +54,15 @@ class AnimationDamageFloaters extends \org\allbinary\game\combat\damage\DamageFl
                     $animationInterface->nextFrame_0();
                 }
             }
-        } catch (\Throwable $jxN72000) {
-            $jcN72000 = \JR::caught($jxN72000);
-            if (($jcN72000 is \java\lang\Exception)) {
-                $e = $jcN72000;
+        } catch (\Throwable $jxN72067) {
+            $jcN72067 = \JR::caught($jxN72067);
+            if (($jcN72067 is \java\lang\Exception)) {
+                $e = $jcN72067;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $canvasStrings = \org\allbinary\graphics\displayable\CanvasStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $canvasStrings->PAINT, $e);
             } else {
-                throw $jxN72000;
+                throw $jxN72067;
             }
         }
     }

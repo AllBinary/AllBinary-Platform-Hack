@@ -47,16 +47,16 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
         try {
             $this->weblisketSession->clear_0();
             return \JR::box('Integer', \javax\servlet\jsp\tagext\TagSupport::$EVAL_BODY_INCLUDE);
-        } catch (\Throwable $jxN73282) {
-            $jcN73282 = \JR::caught($jxN73282);
-            if (($jcN73282 is \java\lang\Exception)) {
-                $e = $jcN73282;
+        } catch (\Throwable $jxN73444) {
+            $jcN73444 = \JR::caught($jxN73444);
+            if (($jcN73444 is \java\lang\Exception)) {
+                $e = $jcN73444;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->AUTHENTICATIONERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'invalidateSession()', $e);
             }
             return null;
             } else {
-                throw $jxN73282;
+                throw $jxN73444;
             }
         }
     }
@@ -115,17 +115,17 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Trying New login<p/>');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN75030) {
-            $jcN75030 = \JR::caught($jxN75030);
-            if (($jcN75030 is \java\lang\Exception)) {
-                $e = $jcN75030;
+        } catch (\Throwable $jxN75192) {
+            $jcN75192 = \JR::caught($jxN75192);
+            if (($jcN75192 is \java\lang\Exception)) {
+                $e = $jcN75192;
             $error = 'Failed to set valid role';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->AUTHENTICATIONERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'validRole()', $e);
             }
             return $error;
             } else {
-                throw $jxN75030;
+                throw $jxN75192;
             }
         }
     }
@@ -136,17 +136,17 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
             $stringBuffer->append_1('Sorry your username and password is invalid on this page. ');
             $stringBuffer->append_1('Trying New login<p/>');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN75358) {
-            $jcN75358 = \JR::caught($jxN75358);
-            if (($jcN75358 is \java\lang\Exception)) {
-                $e = $jcN75358;
+        } catch (\Throwable $jxN75520) {
+            $jcN75520 = \JR::caught($jxN75520);
+            if (($jcN75520 is \java\lang\Exception)) {
+                $e = $jcN75520;
             $error = 'Failed to set role invalid';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->AUTHENTICATIONERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'invalidRole()', $e);
             }
             return $error;
             } else {
-                throw $jxN75358;
+                throw $jxN75520;
             }
         }
     }
@@ -188,16 +188,16 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
                 }
             }
             return false;
-        } catch (\Throwable $jxN75849) {
-            $jcN75849 = \JR::caught($jxN75849);
-            if (($jcN75849 is \java\lang\Exception)) {
-                $e = $jcN75849;
+        } catch (\Throwable $jxN76011) {
+            $jcN76011 = \JR::caught($jxN76011);
+            if (($jcN76011 is \java\lang\Exception)) {
+                $e = $jcN76011;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->AUTHENTICATIONERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isAuthenticatedSessionValid()', $e);
             }
             return false;
             } else {
-                throw $jxN75849;
+                throw $jxN76011;
             }
         }
     }
@@ -229,16 +229,16 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
             }
             $this->nextAttempt_0();
             return false;
-        } catch (\Throwable $jxN77078) {
-            $jcN77078 = \JR::caught($jxN77078);
-            if (($jcN77078 is \java\lang\Exception)) {
-                $e = $jcN77078;
+        } catch (\Throwable $jxN77240) {
+            $jcN77240 = \JR::caught($jxN77240);
+            if (($jcN77240 is \java\lang\Exception)) {
+                $e = $jcN77240;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->AUTHENTICATIONERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processIfNewLogin()', $e);
             }
             return false;
             } else {
-                throw $jxN77078;
+                throw $jxN77240;
             }
         }
     }
@@ -252,16 +252,16 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
                 $this->weblisketSession->setTimeout_1(\org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->TRUE_STRING);
                 return false;
             }
-        } catch (\Throwable $jxN78013) {
-            $jcN78013 = \JR::caught($jxN78013);
-            if (($jcN78013 is \java\lang\Exception)) {
-                $e = $jcN78013;
+        } catch (\Throwable $jxN78175) {
+            $jcN78175 = \JR::caught($jxN78175);
+            if (($jcN78175 is \java\lang\Exception)) {
+                $e = $jcN78175;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->AUTHENTICATIONERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processInvalidation()', $e);
             }
             return false;
             } else {
-                throw $jxN78013;
+                throw $jxN78175;
             }
         }
     }
@@ -293,13 +293,13 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
                 $stringBuffer->append_1("Role Is Not Set<br/>\n");
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN78389) {
-            $jcN78389 = \JR::caught($jxN78389);
-            if (($jcN78389 is \java\lang\Exception)) {
-                $e = $jcN78389;
+        } catch (\Throwable $jxN78551) {
+            $jcN78551 = \JR::caught($jxN78551);
+            if (($jcN78551 is \java\lang\Exception)) {
+                $e = $jcN78551;
             return 'Error';
             } else {
-                throw $jxN78389;
+                throw $jxN78551;
             }
         }
     }
@@ -307,10 +307,10 @@ class AuthenticationHelper extends \admin\taghelpers\TagHelper {
         return $this->role;
     }
     public function jinit_AuthenticationHelper_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'PageContext')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'PageContext') || $a2 === null)) {
             return $this->jinit_AuthenticationHelper_2_HashMap_PageContext($a1, $a2);
         }
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'HttpServletRequest') || $a2 === null)) {
             return $this->jinit_AuthenticationHelper_2_HashMap_HttpServletRequest($a1, $a2);
         }
         return $this->jinit_AuthenticationHelper_2_HashMap_PageContext($a1, $a2);

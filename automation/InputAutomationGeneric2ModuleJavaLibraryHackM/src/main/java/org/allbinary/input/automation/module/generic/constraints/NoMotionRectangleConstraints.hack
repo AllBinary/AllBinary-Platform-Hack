@@ -17,9 +17,9 @@ class NoMotionRectangleConstraints extends \org\allbinary\input\automation\modul
     public function jinit_NoMotionRectangleConstraints_0(): this {
         $this->jinit_MotionRectangleConstraints_0();
         $this->initFields_NoMotionRectangleConstraints();
-        $this->setMinDimension_1((new \org\allbinary\input\automation\module\generic\constraints\Dimension())->jinit_Dimension_2(0, 0));
+        $this->setMinDimension_1((new \java\awt\Dimension())->jinit_Dimension_2(0, 0));
         $this->setMinArea_1(0);
-        $this->setMaxDimension_1((new \org\allbinary\input\automation\module\generic\constraints\Dimension())->jinit_Dimension_2(\java\lang\Integer::$MAX_VALUE, \java\lang\Integer::$MAX_VALUE));
+        $this->setMaxDimension_1((new \java\awt\Dimension())->jinit_Dimension_2(\java\lang\Integer::$MAX_VALUE, \java\lang\Integer::$MAX_VALUE));
         $this->setMaxMotionRectangles_1(\java\lang\Integer::$MAX_VALUE);
         return $this;
     }

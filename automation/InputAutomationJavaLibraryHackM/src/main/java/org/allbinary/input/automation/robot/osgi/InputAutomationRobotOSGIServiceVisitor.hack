@@ -37,19 +37,19 @@ class InputAutomationRobotOSGIServiceVisitor extends \java\lang\Object_ implemen
                 \org\allbinary\input\automation\robot\InputRobotFactory::getInstance_0()->add_1($inputRobotInterfaceArray->a[$index]);
             }
             return true;
-        } catch (\Throwable $jxN68791) {
-            $jcN68791 = \JR::caught($jxN68791);
-            if (($jcN68791 is \java\lang\Exception)) {
-                $e = $jcN68791;
+        } catch (\Throwable $jxN68822) {
+            $jcN68822 = \JR::caught($jxN68822);
+            if (($jcN68822 is \java\lang\Exception)) {
+                $e = $jcN68822;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'visit', $e);
             return false;
             } else {
-                throw $jxN68791;
+                throw $jxN68822;
             }
         }
     }
     public function visit_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'OSGIServiceInterface')) {
+        if ((\JR::isA($a1, 'OSGIServiceInterface') || $a1 === null)) {
             return $this->visit_1_OSGIServiceInterface($a1);
         }
         return $this->visit_1_Any($a1);

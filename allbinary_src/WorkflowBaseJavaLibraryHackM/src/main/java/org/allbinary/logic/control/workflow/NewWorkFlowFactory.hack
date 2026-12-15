@@ -37,24 +37,24 @@ class NewWorkFlowFactory extends \java\lang\Object_ {
             $params->a[1] = $pageContext;
             $anyType = \org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_4($abeClientInformation, $className, $classes, $params);
             return (new \org\allbinary\logic\control\workflow\WorkFlowWrapper())->jinit_WorkFlowWrapper_1($anyType);
-        } catch (\Throwable $jxN69811) {
-            $jcN69811 = \JR::caught($jxN69811);
-            if (($jcN69811 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69811;
+        } catch (\Throwable $jxN69847) {
+            $jcN69847 = \JR::caught($jxN69847);
+            if (($jcN69847 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69847;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69811 is \java\lang\Exception)) {
-                $e = $jcN69811;
+            } else if (($jcN69847 is \java\lang\Exception)) {
+                $e = $jcN69847;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69811;
+                throw $jxN69847;
             }
         }
     }
@@ -67,24 +67,24 @@ class NewWorkFlowFactory extends \java\lang\Object_ {
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('No WorkFlow ClassName'));
             }
-        } catch (\Throwable $jxN70920) {
-            $jcN70920 = \JR::caught($jxN70920);
-            if (($jcN70920 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70920;
+        } catch (\Throwable $jxN70956) {
+            $jcN70956 = \JR::caught($jxN70956);
+            if (($jcN70956 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70956;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
-            } else if (($jcN70920 is \java\lang\Exception)) {
-                $e = $jcN70920;
+            } else if (($jcN70956 is \java\lang\Exception)) {
+                $e = $jcN70956;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70920;
+                throw $jxN70956;
             }
         }
     }

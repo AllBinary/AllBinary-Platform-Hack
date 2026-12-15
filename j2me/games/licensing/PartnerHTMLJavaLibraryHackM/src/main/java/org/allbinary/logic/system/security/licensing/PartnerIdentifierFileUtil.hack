@@ -34,15 +34,15 @@ class PartnerIdentifierFileUtil extends \java\lang\Object_ {
             $resourceUtil = \org\allbinary\data\resource\ResourceUtil::getInstance_0();
             $partnerString = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             return $partnerString;
-        } catch (\Throwable $jxN68548) {
-            $jcN68548 = \JR::caught($jxN68548);
-            if (($jcN68548 is \java\lang\Exception)) {
-                $e = $jcN68548;
+        } catch (\Throwable $jxN68693) {
+            $jcN68693 = \JR::caught($jxN68693);
+            if (($jcN68693 is \java\lang\Exception)) {
+                $e = $jcN68693;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET, $e);
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->NULL_STRING;
             } else {
-                throw $jxN68548;
+                throw $jxN68693;
             }
         }
     }

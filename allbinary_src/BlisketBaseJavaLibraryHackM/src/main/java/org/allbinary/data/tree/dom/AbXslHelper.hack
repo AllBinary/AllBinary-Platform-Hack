@@ -35,24 +35,24 @@ class AbXslHelper extends \java\lang\Object_ {
         try {
             $outputStream = (new \java\io\ByteArrayOutputStream())->jinit_ByteArrayOutputStream_0();
             return \JV::toString_0(\org\allbinary\data\tree\dom\XslHelper::getInstance_0()->translate_3((new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1($xsltFilePath), (new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1($xmlFilePath), (new \javax\xml\transform\stream\StreamResult())->jinit_StreamResult_1($outputStream)));
-        } catch (\Throwable $jxN68367) {
-            $jcN68367 = \JR::caught($jxN68367);
-            if (($jcN68367 is \java\lang\Exception)) {
-                $e = $jcN68367;
+        } catch (\Throwable $jxN68498) {
+            $jcN68498 = \JR::caught($jxN68498);
+            if (($jcN68498 is \java\lang\Exception)) {
+                $e = $jcN68498;
             throw \JR::t($e);
             } else {
-                throw $jxN68367;
+                throw $jxN68498;
             }
         }
     }
     public function translate_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return $this->translate_2_String_String($a1, $a2);
         }
-        if (\JR::isA($a1, 'AbFile') && \JR::isA($a2, 'AbFile')) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null) && (\JR::isA($a2, 'AbFile') || $a2 === null)) {
             return $this->translate_2_AbFile_AbFile($a1, $a2);
         }
-        if (\JR::isA($a1, 'AbPath') && \JR::isA($a2, 'AbPath')) {
+        if ((\JR::isA($a1, 'AbPath') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null)) {
             return $this->translate_2_AbPath_AbPath($a1, $a2);
         }
         return $this->translate_2_String_String($a1, $a2);

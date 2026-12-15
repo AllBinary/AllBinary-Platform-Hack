@@ -24,17 +24,17 @@ class OrderHistoryHelperFactory extends \java\lang\Object_ {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \taghelpers\OrderHistoryHelper())->jinit_OrderHistoryHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69547) {
-            $jcN69547 = \JR::caught($jxN69547);
-            if (($jcN69547 is \java\lang\Exception)) {
-                $e = $jcN69547;
+        } catch (\Throwable $jxN69579) {
+            $jcN69579 = \JR::caught($jxN69579);
+            if (($jcN69579 is \java\lang\Exception)) {
+                $e = $jcN69579;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69547;
+                throw $jxN69579;
             }
         }
     }

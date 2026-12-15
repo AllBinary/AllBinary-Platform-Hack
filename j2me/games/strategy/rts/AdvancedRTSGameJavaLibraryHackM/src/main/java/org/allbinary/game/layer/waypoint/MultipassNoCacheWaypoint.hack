@@ -69,15 +69,15 @@ class MultipassNoCacheWaypoint extends \org\allbinary\game\layer\waypoint\Waypoi
                 return $list;
             }
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
-        } catch (\Throwable $jxN81066) {
-            $jcN81066 = \JR::caught($jxN81066);
-            if (($jcN81066 is \java\lang\Exception)) {
-                $e = $jcN81066;
+        } catch (\Throwable $jxN81241) {
+            $jcN81241 = \JR::caught($jxN81241);
+            if (($jcN81241 is \java\lang\Exception)) {
+                $e = $jcN81241;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getPathsList', $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN81066;
+                throw $jxN81241;
             }
         }
     }

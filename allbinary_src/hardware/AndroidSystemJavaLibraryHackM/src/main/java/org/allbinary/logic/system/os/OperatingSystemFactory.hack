@@ -49,14 +49,14 @@ class OperatingSystemFactory extends \java\lang\Object_ {
                     throw \JR::t((new \java\lang\Exception())->jinit_Exception_1((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('OS Not Supported: ')->append_1($osName)->toString_0()));
                 }
             }
-        } catch (\Throwable $jxN68409) {
-            $jcN68409 = \JR::caught($jxN68409);
-            if (($jcN68409 is \java\lang\Exception)) {
-                $e = $jcN68409;
+        } catch (\Throwable $jxN68433) {
+            $jcN68433 = \JR::caught($jxN68433);
+            if (($jcN68433 is \java\lang\Exception)) {
+                $e = $jcN68433;
             $this->genericOperatingSystem = \org\allbinary\logic\system\os\NoOperatingSystem::$NO_OPERATING_SYSTEM;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             } else {
-                throw $jxN68409;
+                throw $jxN68433;
             }
         }
         return $this->genericOperatingSystem;

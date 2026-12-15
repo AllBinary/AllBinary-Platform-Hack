@@ -37,16 +37,16 @@ class ValidationTransformTag extends \tags\TransformTag {
             $method = $helperClass->getMethod_2($this->commonStrings->IS_VALID, null);
             $result = $method->invoke_2($this->getHelper_0(), null);
             return \JN::booleanValue_0($result);
-        } catch (\Throwable $jxN70127) {
-            $jcN70127 = \JR::caught($jxN70127);
-            if (($jcN70127 is \java\lang\Exception)) {
-                $e = $jcN70127;
+        } catch (\Throwable $jxN70185) {
+            $jcN70185 = \JR::caught($jxN70185);
+            if (($jcN70185 is \java\lang\Exception)) {
+                $e = $jcN70185;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->IS_VALID, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70127;
+                throw $jxN70185;
             }
         }
     }
@@ -56,16 +56,16 @@ class ValidationTransformTag extends \tags\TransformTag {
             $method = $addressHelperClass->getMethod_2('validationInfo', null);
             $result = $method->invoke_2($this->getHelper_0(), null);
             return $result;
-        } catch (\Throwable $jxN70559) {
-            $jcN70559 = \JR::caught($jxN70559);
-            if (($jcN70559 is \java\lang\Exception)) {
-                $e = $jcN70559;
+        } catch (\Throwable $jxN70617) {
+            $jcN70617 = \JR::caught($jxN70617);
+            if (($jcN70617 is \java\lang\Exception)) {
+                $e = $jcN70617;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'validationInfo()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70559;
+                throw $jxN70617;
             }
         }
     }
@@ -115,18 +115,18 @@ class ValidationTransformTag extends \tags\TransformTag {
                     return static::$EVAL_BODY_INCLUDE;
                 }
             }
-        } catch (\Throwable $jxN70960) {
-            $jcN70960 = \JR::caught($jxN70960);
-            if (($jcN70960 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70960;
+        } catch (\Throwable $jxN71018) {
+            $jcN71018 = \JR::caught($jxN71018);
+            if (($jcN71018 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71018;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN70960 is \java\lang\Exception)) {
-                $e = $jcN70960;
+            } else if (($jcN71018 is \java\lang\Exception)) {
+                $e = $jcN71018;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN70960;
+                throw $jxN71018;
             }
         }
     }

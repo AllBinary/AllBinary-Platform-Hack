@@ -36,17 +36,17 @@ class PaymentProcessorInterfaceFactory extends \java\lang\Object_ {
                 return $paymentProcessorInterfaceFactoryInterface->getInstance_2($transformInfoInterface, $paymentTransactionInterface);
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Error Getting PaymentProcessorInterface'));
-        } catch (\Throwable $jxN70681) {
-            $jcN70681 = \JR::caught($jxN70681);
-            if (($jcN70681 is \java\lang\Exception)) {
-                $e = $jcN70681;
+        } catch (\Throwable $jxN70827) {
+            $jcN70827 = \JR::caught($jxN70827);
+            if (($jcN70827 is \java\lang\Exception)) {
+                $e = $jcN70827;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70681;
+                throw $jxN70827;
             }
         }
     }

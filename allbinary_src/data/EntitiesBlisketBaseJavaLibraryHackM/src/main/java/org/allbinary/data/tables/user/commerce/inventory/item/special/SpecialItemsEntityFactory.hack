@@ -29,17 +29,17 @@ class SpecialItemsEntityFactory extends \java\lang\Object_ {
     public function getSpecialItemsEntityInstance_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\user\commerce\inventory\item\special\SpecialItemsEntity())->jinit_SpecialItemsEntity_0();
-        } catch (\Throwable $jxN71307) {
-            $jcN71307 = \JR::caught($jxN71307);
-            if (($jcN71307 is \java\lang\Exception)) {
-                $e = $jcN71307;
+        } catch (\Throwable $jxN71357) {
+            $jcN71357 = \JR::caught($jxN71357);
+            if (($jcN71357 is \java\lang\Exception)) {
+                $e = $jcN71357;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71307;
+                throw $jxN71357;
             }
         }
     }

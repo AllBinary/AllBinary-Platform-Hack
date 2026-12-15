@@ -44,27 +44,27 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Null Category'));
             }
-        } catch (\Throwable $jxN71822) {
-            $jcN71822 = \JR::caught($jxN71822);
-            if (($jcN71822 is \java\lang\Exception)) {
-                $e = $jcN71822;
+        } catch (\Throwable $jxN73177) {
+            $jcN73177 = \JR::caught($jxN73177);
+            if (($jcN73177 is \java\lang\Exception)) {
+                $e = $jcN73177;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 try {
                     $categoryInterface->log_0();
-                } catch (\Throwable $jxN72454) {
-                    $jcN72454 = \JR::caught($jxN72454);
-                    if (($jcN72454 is \java\lang\Exception)) {
-                        $e2 = $jcN72454;
+                } catch (\Throwable $jxN73809) {
+                    $jcN73809 = \JR::caught($jxN73809);
+                    if (($jcN73809 is \java\lang\Exception)) {
+                        $e2 = $jcN73809;
                     $this->logUtil->put_4('Could Not Log Category', $this, 'getDoc', $e);
                     } else {
-                        throw $jxN72454;
+                        throw $jxN73809;
                     }
                 }
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'getDoc', $e);
             }
             return null;
             } else {
-                throw $jxN71822;
+                throw $jxN73177;
             }
         }
     }
@@ -73,16 +73,16 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
             $document = $this->getDoc_1($categoryInterface);
             $categoryNode = \org\allbinary\data\tree\dom\DomSearchHelper::getNode_2(\org\allbinary\business\category\CategoryData::getInstance_0()->NAME, $document->getChildNodes_0());
             return $this->addProperties_2($categoryInterface, $categoryNode->getChildNodes_0());
-        } catch (\Throwable $jxN72712) {
-            $jcN72712 = \JR::caught($jxN72712);
-            if (($jcN72712 is \java\lang\Exception)) {
-                $e = $jcN72712;
+        } catch (\Throwable $jxN74067) {
+            $jcN74067 = \JR::caught($jxN74067);
+            if (($jcN74067 is \java\lang\Exception)) {
+                $e = $jcN74067;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN72712;
+                throw $jxN74067;
             }
         }
     }
@@ -91,16 +91,16 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
             $categoryNode = \org\allbinary\data\tree\dom\DomSearchHelper::getNode_2(\org\allbinary\business\category\CategoryData::getInstance_0()->NAME, $document->getChildNodes_0());
             $loadedCategoryInterface = $this->categoryFactoryInterface->getRootInstanceFromNode_1($categoryNode);
             return $this->addProperties_2($loadedCategoryInterface, $categoryNode->getChildNodes_0());
-        } catch (\Throwable $jxN73134) {
-            $jcN73134 = \JR::caught($jxN73134);
-            if (($jcN73134 is \java\lang\Exception)) {
-                $e = $jcN73134;
+        } catch (\Throwable $jxN74489) {
+            $jcN74489 = \JR::caught($jxN74489);
+            if (($jcN74489 is \java\lang\Exception)) {
+                $e = $jcN74489;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN73134;
+                throw $jxN74489;
             }
         }
     }
@@ -108,16 +108,16 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
         try {
             $document = $this->getDoc_1($categoryInterface);
             return $this->getAll_1($document);
-        } catch (\Throwable $jxN73564) {
-            $jcN73564 = \JR::caught($jxN73564);
-            if (($jcN73564 is \java\lang\Exception)) {
-                $e = $jcN73564;
+        } catch (\Throwable $jxN74919) {
+            $jcN74919 = \JR::caught($jxN74919);
+            if (($jcN74919 is \java\lang\Exception)) {
+                $e = $jcN74919;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN73564;
+                throw $jxN74919;
             }
         }
     }
@@ -126,16 +126,16 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
             $categoryNode = \org\allbinary\data\tree\dom\DomSearchHelper::getNode_2(\org\allbinary\business\category\CategoryData::getInstance_0()->NAME, $document->getChildNodes_0());
             $loadedCategoryInterface = $this->categoryFactoryInterface->getRootInstanceFromNode_1($categoryNode);
             return $this->addProperties_2($loadedCategoryInterface, $categoryNode->getChildNodes_0());
-        } catch (\Throwable $jxN73884) {
-            $jcN73884 = \JR::caught($jxN73884);
-            if (($jcN73884 is \java\lang\Exception)) {
-                $e = $jcN73884;
+        } catch (\Throwable $jxN75239) {
+            $jcN75239 = \JR::caught($jxN75239);
+            if (($jcN75239 is \java\lang\Exception)) {
+                $e = $jcN75239;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN73884;
+                throw $jxN75239;
             }
         }
     }
@@ -152,16 +152,16 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
                 }
             }
             return $parentCategoryInterface;
-        } catch (\Throwable $jxN74314) {
-            $jcN74314 = \JR::caught($jxN74314);
-            if (($jcN74314 is \java\lang\Exception)) {
-                $e = $jcN74314;
+        } catch (\Throwable $jxN75669) {
+            $jcN75669 = \JR::caught($jxN75669);
+            if (($jcN75669 is \java\lang\Exception)) {
+                $e = $jcN75669;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN74314;
+                throw $jxN75669;
             }
         }
     }
@@ -178,33 +178,33 @@ class CategoryLoader extends \org\allbinary\data\tree\category\CategoryModifierT
                 }
             }
             return $loadedCategoryInterface;
-        } catch (\Throwable $jxN74971) {
-            $jcN74971 = \JR::caught($jxN74971);
-            if (($jcN74971 is \java\lang\Exception)) {
-                $e = $jcN74971;
+        } catch (\Throwable $jxN76326) {
+            $jcN76326 = \JR::caught($jxN76326);
+            if (($jcN76326 is \java\lang\Exception)) {
+                $e = $jcN76326;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN74971;
+                throw $jxN76326;
             }
         }
     }
     public function get_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'CategoryInterface')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null)) {
             return $this->get_1_CategoryInterface($a1);
         }
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->get_1_Document($a1);
         }
         return $this->get_1_CategoryInterface($a1);
     }
     public function getAll_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'CategoryInterface')) {
+        if ((\JR::isA($a1, 'CategoryInterface') || $a1 === null)) {
             return $this->getAll_1_CategoryInterface($a1);
         }
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->getAll_1_Document($a1);
         }
         return $this->getAll_1_CategoryInterface($a1);

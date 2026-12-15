@@ -35,24 +35,24 @@ class DbWorkFlowFactory extends \java\lang\Object_ {
             $params->a[0] = $hashMap;
             $anyType = \org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_4($abeClientInformation, $className, $classes, $params);
             return (new \org\allbinary\logic\control\workflow\WorkFlowWrapper())->jinit_WorkFlowWrapper_1($anyType);
-        } catch (\Throwable $jxN69674) {
-            $jcN69674 = \JR::caught($jxN69674);
-            if (($jcN69674 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69674;
+        } catch (\Throwable $jxN69709) {
+            $jcN69709 = \JR::caught($jxN69709);
+            if (($jcN69709 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69709;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69674 is \java\lang\Exception)) {
-                $e = $jcN69674;
+            } else if (($jcN69709 is \java\lang\Exception)) {
+                $e = $jcN69709;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69674;
+                throw $jxN69709;
             }
         }
     }

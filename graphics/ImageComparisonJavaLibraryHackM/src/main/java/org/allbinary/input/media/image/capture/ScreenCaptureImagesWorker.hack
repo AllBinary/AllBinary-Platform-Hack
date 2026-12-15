@@ -53,13 +53,13 @@ class ScreenCaptureImagesWorker extends \org\allbinary\logic\util\event\handler\
                 $this->setRunning_1(false);
             }
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN70438) {
-            $jcN70438 = \JR::caught($jxN70438);
-            if (($jcN70438 is \java\lang\Exception)) {
-                $e = $jcN70438;
+        } catch (\Throwable $jxN70480) {
+            $jcN70480 = \JR::caught($jxN70480);
+            if (($jcN70480 is \java\lang\Exception)) {
+                $e = $jcN70480;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN70438;
+                throw $jxN70480;
             }
         }
     }

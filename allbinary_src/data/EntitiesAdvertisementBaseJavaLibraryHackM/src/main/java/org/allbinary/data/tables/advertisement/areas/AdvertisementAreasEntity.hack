@@ -30,15 +30,15 @@ class AdvertisementAreasEntity extends \org\allbinary\logic\communication\sql\Ab
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN73344) {
-            $jcN73344 = \JR::caught($jxN73344);
-            if (($jcN73344 is \java\lang\Exception)) {
-                $e = $jcN73344;
+        } catch (\Throwable $jxN73416) {
+            $jcN73416 = \JR::caught($jxN73416);
+            if (($jcN73416 is \java\lang\Exception)) {
+                $e = $jcN73416;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN73344;
+                throw $jxN73416;
             }
         }
     }

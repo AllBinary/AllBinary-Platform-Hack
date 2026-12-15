@@ -69,14 +69,14 @@ class RequestParams extends \java\lang\Object_ {
                 $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_4($document, \org\allbinary\logic\communication\http\request\RequestData::$PARAMETER, \JR::newString($key), \JR::newString($values->a[0])));
             }
             return $node;
-        } catch (\Throwable $jxN70105) {
-            $jcN70105 = \JR::caught($jxN70105);
-            if (($jcN70105 is \java\lang\Exception)) {
-                $e = $jcN70105;
+        } catch (\Throwable $jxN71441) {
+            $jcN71441 = \JR::caught($jxN71441);
+            if (($jcN71441 is \java\lang\Exception)) {
+                $e = $jcN71441;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode(document)', $e);
             return null;
             } else {
-                throw $jxN70105;
+                throw $jxN71441;
             }
         }
     }
@@ -101,10 +101,10 @@ class RequestParams extends \java\lang\Object_ {
         return $hashMap;
     }
     public function jinit_RequestParams_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_RequestParams_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'PageContext')) {
+        if ((\JR::isA($a1, 'PageContext') || $a1 === null)) {
             return $this->jinit_RequestParams_1_PageContext($a1);
         }
         return $this->jinit_RequestParams_1_HttpServletRequest($a1);

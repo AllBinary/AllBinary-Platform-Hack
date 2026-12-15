@@ -24,16 +24,16 @@ class BasicTextEmailHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\BasicTextEmailHelper())->jinit_BasicTextEmailHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68457) {
-            $jcN68457 = \JR::caught($jxN68457);
-            if (($jcN68457 is \java\lang\Exception)) {
-                $e = $jcN68457;
+        } catch (\Throwable $jxN68482) {
+            $jcN68482 = \JR::caught($jxN68482);
+            if (($jcN68482 is \java\lang\Exception)) {
+                $e = $jcN68482;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68457;
+                throw $jxN68482;
             }
         }
     }

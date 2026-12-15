@@ -35,13 +35,13 @@ class CommandForm extends \javax\microedition\lcdui\Form implements \org\allbina
         $this->commandStack = \org\allbinary\logic\StdUtil::getInstance_0()->createStack_0();
         try {
             $this->repaintProcessor->process_0();
-        } catch (\Throwable $jxN77155) {
-            $jcN77155 = \JR::caught($jxN77155);
-            if (($jcN77155 is \java\lang\Exception)) {
-                $e = $jcN77155;
+        } catch (\Throwable $jxN77994) {
+            $jcN77994 = \JR::caught($jxN77994);
+            if (($jcN77994 is \java\lang\Exception)) {
+                $e = $jcN77994;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN77155;
+                throw $jxN77994;
             }
         }
         return $this;

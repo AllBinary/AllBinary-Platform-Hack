@@ -170,7 +170,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
             $this->glColorPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
         }
-        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isA($a4, 'Buffer')) {
+        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && (\JR::isA($a4, 'Buffer') || $a4 === null)) {
             $this->glColorPointer_4_int_int_int_Buffer($a1, $a2, $a3, \JR::dyn($a4)); return;
         }
         $this->glColorPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
@@ -182,7 +182,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
             $this->glDrawElements_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
         }
-        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isA($a4, 'Buffer')) {
+        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && (\JR::isA($a4, 'Buffer') || $a4 === null)) {
             $this->glDrawElements_4_int_int_int_Buffer($a1, $a2, $a3, \JR::dyn($a4)); return;
         }
         $this->glDrawElements_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
@@ -194,7 +194,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3)) {
             $this->glNormalPointer_3_int_int_int($a1, $a2, \JR::asInt($a3)); return;
         }
-        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isA($a3, 'Buffer')) {
+        if (\JR::isInt($a1) && \JR::isInt($a2) && (\JR::isA($a3, 'Buffer') || $a3 === null)) {
             $this->glNormalPointer_3_int_int_Buffer($a1, $a2, \JR::dyn($a3)); return;
         }
         $this->glNormalPointer_3_int_int_int($a1, $a2, \JR::asInt($a3)); return;
@@ -206,7 +206,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
             $this->glTexCoordPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
         }
-        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isA($a4, 'Buffer')) {
+        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && (\JR::isA($a4, 'Buffer') || $a4 === null)) {
             $this->glTexCoordPointer_4_int_int_int_Buffer($a1, $a2, $a3, \JR::dyn($a4)); return;
         }
         $this->glTexCoordPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
@@ -218,7 +218,7 @@ class JOGL11 extends \org\allbinary\opengles\JOGL10 implements \javax\microediti
         if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isInt($a4)) {
             $this->glVertexPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;
         }
-        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && \JR::isA($a4, 'Buffer')) {
+        if (\JR::isInt($a1) && \JR::isInt($a2) && \JR::isInt($a3) && (\JR::isA($a4, 'Buffer') || $a4 === null)) {
             $this->glVertexPointer_4_int_int_int_Buffer($a1, $a2, $a3, \JR::dyn($a4)); return;
         }
         $this->glVertexPointer_4_int_int_int_int($a1, $a2, $a3, \JR::asInt($a4)); return;

@@ -49,19 +49,19 @@ class TransformInfoDomNodeView extends \org\allbinary\logic\visual\transform\inf
         return $subViewNode;
     }
     public function jinit_TransformInfoDomNodeView_2(dynamic $a1, dynamic $a2): this {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return $this->jinit_TransformInfoDomNodeView_2_String_String($a1, $a2);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isStr($a2)) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             return $this->jinit_TransformInfoDomNodeView_2_TransformInfoInterface_String($a1, $a2);
         }
         return $this->jinit_TransformInfoDomNodeView_2_String_String($a1, $a2);
     }
     public function jinit_TransformInfoDomNodeView_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_TransformInfoDomNodeView_1_String($a1);
         }
-        if (\JR::isA($a1, 'TransformInfoInterface')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null)) {
             return $this->jinit_TransformInfoDomNodeView_1_TransformInfoInterface($a1);
         }
         return $this->jinit_TransformInfoDomNodeView_1_String($a1);

@@ -29,16 +29,16 @@ class UserView extends \views\business\context\HttpContextView {
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN70229) {
-            $jcN70229 = \JR::caught($jxN70229);
-            if (($jcN70229 is \java\lang\Exception)) {
-                $e = $jcN70229;
+        } catch (\Throwable $jxN70374) {
+            $jcN70374 = \JR::caught($jxN70374);
+            if (($jcN70374 is \java\lang\Exception)) {
+                $e = $jcN70374;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70229;
+                throw $jxN70374;
             }
         }
     }

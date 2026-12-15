@@ -77,13 +77,13 @@ class UniqueTokens extends \java\lang\Object_ {
                 $index = \JR::i32($index + 1);
             }
             return $hashSet;
-        } catch (\Throwable $jxN68504) {
-            $jcN68504 = \JR::caught($jxN68504);
-            if (($jcN68504 is \java\lang\Exception)) {
-                $e = $jcN68504;
+        } catch (\Throwable $jxN69716) {
+            $jcN69716 = \JR::caught($jxN69716);
+            if (($jcN69716 is \java\lang\Exception)) {
+                $e = $jcN69716;
             throw \JR::t($e);
             } else {
-                throw $jxN68504;
+                throw $jxN69716;
             }
         }
     }
@@ -91,13 +91,13 @@ class UniqueTokens extends \java\lang\Object_ {
         try {
             \java\lang\Integer::parseInt_1($subCleaningString);
             return true;
-        } catch (\Throwable $jxN69727) {
-            $jcN69727 = \JR::caught($jxN69727);
-            if (($jcN69727 is \java\lang\NumberFormatException)) {
-                $e = $jcN69727;
+        } catch (\Throwable $jxN70939) {
+            $jcN70939 = \JR::caught($jxN70939);
+            if (($jcN70939 is \java\lang\NumberFormatException)) {
+                $e = $jcN70939;
             return false;
             } else {
-                throw $jxN69727;
+                throw $jxN70939;
             }
         }
     }

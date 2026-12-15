@@ -34,14 +34,14 @@ class DownloadItemsTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN68337) {
-            $jcN68337 = \JR::caught($jxN68337);
-            if (($jcN68337 is \java\lang\Exception)) {
-                $e = $jcN68337;
+        } catch (\Throwable $jxN68367) {
+            $jcN68367 = \JR::caught($jxN68367);
+            if (($jcN68367 is \java\lang\Exception)) {
+                $e = $jcN68367;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN68337;
+                throw $jxN68367;
             }
         }
     }

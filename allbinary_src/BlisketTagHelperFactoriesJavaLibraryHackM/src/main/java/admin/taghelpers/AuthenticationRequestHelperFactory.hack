@@ -24,40 +24,40 @@ class AuthenticationRequestHelperFactory extends \admin\taghelpers\TagHelperFact
     public function getInstance_2_HashMap_PageContext(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\AuthenticationRequestHelper())->jinit_AuthenticationRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68874) {
-            $jcN68874 = \JR::caught($jxN68874);
-            if (($jcN68874 is \java\lang\Exception)) {
-                $e = $jcN68874;
+        } catch (\Throwable $jxN68902) {
+            $jcN68902 = \JR::caught($jxN68902);
+            if (($jcN68902 is \java\lang\Exception)) {
+                $e = $jcN68902;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68874;
+                throw $jxN68902;
             }
         }
     }
     public function getInstance_2_HashMap_HttpServletRequest(dynamic $hashMap, dynamic $httpServletRequest): dynamic {
         try {
             return (new \admin\taghelpers\AuthenticationRequestHelper())->jinit_AuthenticationRequestHelper_2($hashMap, $httpServletRequest);
-        } catch (\Throwable $jxN69174) {
-            $jcN69174 = \JR::caught($jxN69174);
-            if (($jcN69174 is \java\lang\Exception)) {
-                $e = $jcN69174;
+        } catch (\Throwable $jxN69202) {
+            $jcN69202 = \JR::caught($jxN69202);
+            if (($jcN69202 is \java\lang\Exception)) {
+                $e = $jcN69202;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69174;
+                throw $jxN69202;
             }
         }
     }
     public function getInstance_2(dynamic $a1, dynamic $a2): dynamic {
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'PageContext')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'PageContext') || $a2 === null)) {
             return $this->getInstance_2_HashMap_PageContext($a1, $a2);
         }
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'HttpServletRequest') || $a2 === null)) {
             return $this->getInstance_2_HashMap_HttpServletRequest($a1, $a2);
         }
         return $this->getInstance_2_HashMap_PageContext($a1, $a2);

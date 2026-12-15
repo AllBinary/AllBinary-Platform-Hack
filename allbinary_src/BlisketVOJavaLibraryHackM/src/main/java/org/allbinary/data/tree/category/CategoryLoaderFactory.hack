@@ -23,17 +23,17 @@ class CategoryLoaderFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tree\category\CategoryLoader())->jinit_CategoryLoader_1($categoryFactoryInterface);
-        } catch (\Throwable $jxN68864) {
-            $jcN68864 = \JR::caught($jxN68864);
-            if (($jcN68864 is \java\lang\Exception)) {
-                $e = $jcN68864;
+        } catch (\Throwable $jxN68997) {
+            $jcN68997 = \JR::caught($jxN68997);
+            if (($jcN68997 is \java\lang\Exception)) {
+                $e = $jcN68997;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'CategoryNodeFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68864;
+                throw $jxN68997;
             }
         }
     }

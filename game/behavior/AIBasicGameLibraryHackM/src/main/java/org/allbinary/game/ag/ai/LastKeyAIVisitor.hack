@@ -30,14 +30,14 @@ class LastKeyAIVisitor extends \org\allbinary\logic\util\visitor\Visitor {
             if (($key != -1)) {
                 $basicAI->processKeyAI_1($key);
             }
-        } catch (\Throwable $jxN68928) {
-            $jcN68928 = \JR::caught($jxN68928);
-            if (($jcN68928 is \java\lang\Exception)) {
-                $e = $jcN68928;
+        } catch (\Throwable $jxN68963) {
+            $jcN68963 = \JR::caught($jxN68963);
+            if (($jcN68963 is \java\lang\Exception)) {
+                $e = $jcN68963;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->VISIT, $e);
             } else {
-                throw $jxN68928;
+                throw $jxN68963;
             }
         }
         return $this->TRUE;

@@ -15,7 +15,7 @@ class CollidableUnitBehavior extends \org\allbinary\game\layer\CollidableRTSBeha
 
     public function initFields_CollidableUnitBehavior(): this {
         $this->layerPartialCellPositionsUtil = \org\allbinary\game\layer\geographic\map\LayerPartialCellPositionsUtil::getInstance_0();
-        $this->simpleSteeringVisitor = (new \org\allbinary\game\layer\unit\CollidableUnitBehavior_SimpleSteeringVisitor())->jinit_CollidableUnitBehavior_SimpleSteeringVisitor_0();
+        $this->simpleSteeringVisitor = (new \org\allbinary\game\layer\unit\CollidableUnitBehavior_SimpleSteeringVisitor())->jinit_CollidableUnitBehavior_SimpleSteeringVisitor_0($this);
         return $this;
     }
     public function jinit_CollidableUnitBehavior_1(bool $collidable): this {
@@ -108,6 +108,7 @@ class CollidableUnitBehavior extends \org\allbinary\game\layer\CollidableRTSBeha
 }
 
 class CollidableUnitBehavior_SimpleSteeringVisitor extends \org\allbinary\game\layer\SteeringVisitor {
+    public dynamic $jouter = null;
     public static bool $jci_CollidableUnitBehavior_SimpleSteeringVisitor = false;
 
     public static function jclinit(): void {
@@ -121,7 +122,8 @@ class CollidableUnitBehavior_SimpleSteeringVisitor extends \org\allbinary\game\l
         return $this;
     }
 
-    public function jinit_CollidableUnitBehavior_SimpleSteeringVisitor_0(): this {
+    public function jinit_CollidableUnitBehavior_SimpleSteeringVisitor_0(dynamic $jouter): this {
+        $this->jouter = $jouter;
         $this->jinit_SteeringVisitor_0();
         $this->initFields_CollidableUnitBehavior_SimpleSteeringVisitor();
         return $this;
@@ -140,15 +142,15 @@ class CollidableUnitBehavior_SimpleSteeringVisitor extends \org\allbinary\game\l
                     return \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->TRUE;
                 }
                 return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
-            } catch (\Throwable $jxN86939) {
-                $jcN86939 = \JR::caught($jxN86939);
-                if (($jcN86939 is \java\lang\Exception)) {
-                    $e = $jcN86939;
+            } catch (\Throwable $jxN87226) {
+                $jcN87226 = \JR::caught($jxN87226);
+                if (($jcN87226 is \java\lang\Exception)) {
+                    $e = $jcN87226;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, 'visit', $e);
                 return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
                 } else {
-                    throw $jxN86939;
+                    throw $jxN87226;
                 }
             }
         }

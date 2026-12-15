@@ -73,10 +73,10 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
             }
             try {
                 $image = $this->createImageFromInputStream_2($key, $resourceInputStream);
-            } catch (\Throwable $jxN76785) {
-                $jcN76785 = \JR::caught($jxN76785);
-                if (($jcN76785 is \java\lang\Exception)) {
-                    $e = $jcN76785;
+            } catch (\Throwable $jxN77073) {
+                $jcN77073 = \JR::caught($jxN77073);
+                if (($jcN77073 is \java\lang\Exception)) {
+                    $e = $jcN77073;
                 $this->logUtil->put_4('Exception: Trying Again After GC', $this, $this->commonStrings->GET, $e);
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('InputStream: ')->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($resourceInputStream))->toString_0(), $this, $this->commonStrings->GET);
                 $this->tsUtil->gc_0();
@@ -85,7 +85,7 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
                 \java\lang\Thread::sleep_1(100);
                 $image = $this->createImageFromInputStream_2($key, $resourceInputStream);
                 } else {
-                    throw $jxN76785;
+                    throw $jxN77073;
                 }
             }
             if (\org\allbinary\J2MEUtil::isHTML_0()) {

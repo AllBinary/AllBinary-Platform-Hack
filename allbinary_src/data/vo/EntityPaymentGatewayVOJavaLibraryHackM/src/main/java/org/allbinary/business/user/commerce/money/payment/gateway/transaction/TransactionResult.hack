@@ -30,14 +30,14 @@ class TransactionResult extends \java\lang\Object_ implements \org\allbinary\bus
             $tokenizer2 = (new \org\allbinary\logic\string\tokens\Tokenizer())->jinit_Tokenizer_1(\org\allbinary\string\CommonSeps::getInstance_0()->EQUALS);
             $hashtable = $tokenizer2->getTokens_1($tokens);
             $this->keyValuePairs->putAll_1($hashtable);
-        } catch (\Throwable $jxN69576) {
-            $jcN69576 = \JR::caught($jxN69576);
-            if (($jcN69576 is \java\lang\Exception)) {
-                $e = $jcN69576;
+        } catch (\Throwable $jxN70839) {
+            $jcN70839 = \JR::caught($jxN70839);
+            if (($jcN70839 is \java\lang\Exception)) {
+                $e = $jcN70839;
             $exceptionMessage = 'TransactionResult Constructor Failed';
             $this->logUtil->putF_3($exceptionMessage, $this, $this->commonStrings->CONSTRUCTOR);
             } else {
-                throw $jxN69576;
+                throw $jxN70839;
             }
         }
         return $this;
@@ -162,10 +162,10 @@ class TransactionResult extends \java\lang\Object_ implements \org\allbinary\bus
         return $this->keyValuePairs->get_1(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\transaction\PaymentTransactionKeysFactory::getInstance_0()->REASON3));
     }
     public function jinit_TransactionResult_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_TransactionResult_1_String($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_TransactionResult_1_HashMap($a1);
         }
         return $this->jinit_TransactionResult_1_String($a1);

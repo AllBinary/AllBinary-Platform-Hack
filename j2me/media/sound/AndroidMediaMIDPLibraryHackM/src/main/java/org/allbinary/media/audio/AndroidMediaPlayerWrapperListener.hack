@@ -22,10 +22,10 @@ class AndroidMediaPlayerWrapperListener extends \java\lang\Object_ {
         $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         $this->commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
         $this->androidMediaPlayerWrapper = \org\allbinary\media\audio\AndroidMediaPlayerWrapper::$NULL_ANDROID_MEDIA_PLAYER_WRAPPER;
-        $this->mOnBufferingUpdateListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener_1($this);
-        $this->mOnPreparedListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener_1($this);
-        $this->mOnErrorListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener_1($this);
-        $this->mOnCompletionListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener_1($this);
+        $this->mOnBufferingUpdateListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener_1($this, $this);
+        $this->mOnPreparedListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener_1($this, $this);
+        $this->mOnErrorListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener_1($this, $this);
+        $this->mOnCompletionListener = (new \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener())->jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener_1($this, $this);
         return $this;
     }
     public function jinit_AndroidMediaPlayerWrapperListener_1(dynamic $androidMediaPlayerWrapper): this {
@@ -39,20 +39,21 @@ class AndroidMediaPlayerWrapperListener extends \java\lang\Object_ {
             $mediaPlayer->setOnBufferingUpdateListener_1($this->mOnBufferingUpdateListener);
             $mediaPlayer->setOnPreparedListener_1($this->mOnPreparedListener);
             $mediaPlayer->setOnErrorListener_1($this->mOnErrorListener);
-        } catch (\Throwable $jxN71550) {
-            $jcN71550 = \JR::caught($jxN71550);
-            if (($jcN71550 is \java\lang\Exception)) {
-                $e = $jcN71550;
+        } catch (\Throwable $jxN71585) {
+            $jcN71585 = \JR::caught($jxN71585);
+            if (($jcN71585 is \java\lang\Exception)) {
+                $e = $jcN71585;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN71550;
+                throw $jxN71585;
             }
         }
         return $this;
     }
 }
 
-class AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener extends \java\lang\Object_ implements \org\allbinary\media\audio\MediaPlayer_OnBufferingUpdateListener {
+class AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener extends \java\lang\Object_ implements \android\media\MediaPlayer_OnBufferingUpdateListener {
+    public dynamic $jouter = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener = false;
 
     public static function jclinit(): void {
@@ -66,7 +67,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener ext
         return $this;
     }
 
-    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener_0(): this {
+    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener_0(dynamic $jouter): this {
+        $this->jouter = $jouter;
         $this->jinit_Object_0();
         $this->initFields_AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener();
         return $this;
@@ -75,7 +77,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener ext
         }
 }
 
-class AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener extends \java\lang\Object_ implements \org\allbinary\media\audio\MediaPlayer_OnPreparedListener {
+class AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener extends \java\lang\Object_ implements \android\media\MediaPlayer_OnPreparedListener {
+    public dynamic $jouter = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener = false;
 
     public static function jclinit(): void {
@@ -89,7 +92,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener extends \j
         return $this;
     }
 
-    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener_0(): this {
+    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener_0(dynamic $jouter): this {
+        $this->jouter = $jouter;
         $this->jinit_Object_0();
         $this->initFields_AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener();
         return $this;
@@ -98,7 +102,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener extends \j
         }
 }
 
-class AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener extends \java\lang\Object_ implements \org\allbinary\media\audio\MediaPlayer_OnErrorListener {
+class AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener extends \java\lang\Object_ implements \android\media\MediaPlayer_OnErrorListener {
+    public dynamic $jouter = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener = false;
 
     public static function jclinit(): void {
@@ -112,7 +117,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener extends \java
         return $this;
     }
 
-    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener_0(): this {
+    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener_0(dynamic $jouter): this {
+        $this->jouter = $jouter;
         $this->jinit_Object_0();
         $this->initFields_AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener();
         return $this;
@@ -122,7 +128,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener extends \java
         }
 }
 
-class AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener extends \java\lang\Object_ implements \org\allbinary\media\audio\MediaPlayer_OnCompletionListener {
+class AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener extends \java\lang\Object_ implements \android\media\MediaPlayer_OnCompletionListener {
+    public dynamic $jouter = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener = false;
 
     public static function jclinit(): void {
@@ -136,7 +143,8 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener extends 
         return $this;
     }
 
-    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener_0(): this {
+    public function jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener_0(dynamic $jouter): this {
+        $this->jouter = $jouter;
         $this->jinit_Object_0();
         $this->initFields_AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener();
         return $this;
@@ -146,6 +154,7 @@ class AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener extends 
 }
 
 class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener extends \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener {
+    public dynamic $jouter = null;
     public dynamic $ON_BUFFERING_UPDATE = null;
     public dynamic $androidMediaPlayerWrapperListener = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener = false;
@@ -161,8 +170,9 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListe
             $this->ON_BUFFERING_UPDATE = 'onBufferingUpdate()';
         return $this;
     }
-        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener_1(dynamic $androidMediaPlayerWrapperListener): this {
-            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener_0();
+        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener_1(dynamic $jouter, dynamic $androidMediaPlayerWrapperListener): this {
+            $this->jouter = $jouter;
+            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnBufferingUpdateListener_0($this->jouter);
             $this->initFields_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListener();
             $this->androidMediaPlayerWrapperListener = $androidMediaPlayerWrapperListener;
             return $this;
@@ -175,6 +185,7 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnBufferingUpdateListe
 }
 
 class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener extends \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener {
+    public dynamic $jouter = null;
     public dynamic $ON_PREPARE = null;
     public dynamic $androidMediaPlayerWrapperListener = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener = false;
@@ -190,8 +201,9 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener ext
             $this->ON_PREPARE = 'onPrepare()';
         return $this;
     }
-        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener_1(dynamic $androidMediaPlayerWrapperListener): this {
-            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener_0();
+        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener_1(dynamic $jouter, dynamic $androidMediaPlayerWrapperListener): this {
+            $this->jouter = $jouter;
+            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnPreparedListener_0($this->jouter);
             $this->initFields_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener();
             $this->androidMediaPlayerWrapperListener = $androidMediaPlayerWrapperListener;
             return $this;
@@ -205,6 +217,7 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnPreparedListener ext
 }
 
 class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener extends \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener {
+    public dynamic $jouter = null;
     public dynamic $ON_ERROR = null;
     public dynamic $androidMediaPlayerWrapperListener = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener = false;
@@ -220,8 +233,9 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener extend
             $this->ON_ERROR = 'onError()';
         return $this;
     }
-        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener_1(dynamic $androidMediaPlayerWrapperListener): this {
-            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener_0();
+        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener_1(dynamic $jouter, dynamic $androidMediaPlayerWrapperListener): this {
+            $this->jouter = $jouter;
+            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnErrorListener_0($this->jouter);
             $this->initFields_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener();
             $this->androidMediaPlayerWrapperListener = $androidMediaPlayerWrapperListener;
             return $this;
@@ -235,6 +249,7 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnErrorListener extend
 }
 
 class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener extends \org\allbinary\media\audio\AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener {
+    public dynamic $jouter = null;
     public dynamic $ON_COMPLETE = null;
     public dynamic $androidMediaPlayerWrapperListener = null;
     public static bool $jci_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener = false;
@@ -250,8 +265,9 @@ class AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener e
             $this->ON_COMPLETE = 'onComplete()';
         return $this;
     }
-        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener_1(dynamic $androidMediaPlayerWrapperListener): this {
-            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener_0();
+        public function jinit_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener_1(dynamic $jouter, dynamic $androidMediaPlayerWrapperListener): this {
+            $this->jouter = $jouter;
+            $this->jinit_AndroidMediaPlayerWrapperListener_MediaPlayerOnCompletionListener_0($this->jouter);
             $this->initFields_AndroidMediaPlayerWrapperListener_AndroidMediaPlayerOnCompletionListener();
             $this->androidMediaPlayerWrapperListener = $androidMediaPlayerWrapperListener;
             return $this;

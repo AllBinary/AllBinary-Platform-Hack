@@ -26,10 +26,10 @@ class ItemFactoryUnused extends \java\lang\Object_ {
         return (new \org\allbinary\business\user\commerce\inventory\item\Item())->jinit_Item_1((new \org\allbinary\logic\communication\http\request\RequestParams())->jinit_RequestParams_1($request)->toHashMap_0());
     }
     public static function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return self::getInstance_1_HashMap($a1);
         }
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return self::getInstance_1_HttpServletRequest($a1);
         }
         return self::getInstance_1_HashMap($a1);

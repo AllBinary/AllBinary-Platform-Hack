@@ -41,10 +41,10 @@ class EmailServerConfigurationView extends \java\lang\Object_ implements \org\al
         return $node;
     }
     public function jinit_EmailServerConfigurationView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_EmailServerConfigurationView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'EmailServerConfigurationInterface')) {
+        if ((\JR::isA($a1, 'EmailServerConfigurationInterface') || $a1 === null)) {
             return $this->jinit_EmailServerConfigurationView_1_EmailServerConfigurationInterface($a1);
         }
         return $this->jinit_EmailServerConfigurationView_1_Node($a1);

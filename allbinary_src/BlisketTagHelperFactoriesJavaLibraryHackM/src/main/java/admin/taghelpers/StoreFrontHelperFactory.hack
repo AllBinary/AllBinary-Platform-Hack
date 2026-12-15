@@ -24,16 +24,16 @@ class StoreFrontHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\StoreFrontHelper())->jinit_StoreFrontHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68875) {
-            $jcN68875 = \JR::caught($jxN68875);
-            if (($jcN68875 is \java\lang\Exception)) {
-                $e = $jcN68875;
+        } catch (\Throwable $jxN68902) {
+            $jcN68902 = \JR::caught($jxN68902);
+            if (($jcN68902 is \java\lang\Exception)) {
+                $e = $jcN68902;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68875;
+                throw $jxN68902;
             }
         }
     }

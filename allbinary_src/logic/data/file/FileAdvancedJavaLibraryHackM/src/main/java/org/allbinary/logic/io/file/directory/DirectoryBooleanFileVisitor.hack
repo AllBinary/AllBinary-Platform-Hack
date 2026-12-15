@@ -29,7 +29,7 @@ class DirectoryBooleanFileVisitor extends \java\lang\Object_ implements \org\all
         return false;
     }
     public function visit_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'AbFile')) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null)) {
             return $this->visit_1_AbFile($a1);
         }
         return $this->visit_1_Any($a1);

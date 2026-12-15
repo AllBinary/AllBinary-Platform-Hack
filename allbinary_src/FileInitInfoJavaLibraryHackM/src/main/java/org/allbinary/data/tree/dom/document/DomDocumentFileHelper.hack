@@ -22,13 +22,13 @@ class DomDocumentFileHelper extends \java\lang\Object_ {
     public static function createDocument_1(dynamic $xmlFile): dynamic {
         try {
             return \org\allbinary\data\tree\dom\document\DomDocumentHelper::create_1(\org\allbinary\logic\io\AbFileInputStream::createFromAbFile_1($xmlFile));
-        } catch (\Throwable $jxN69969) {
-            $jcN69969 = \JR::caught($jxN69969);
-            if (($jcN69969 is \java\lang\Exception)) {
-                $e = $jcN69969;
+        } catch (\Throwable $jxN71303) {
+            $jcN71303 = \JR::caught($jxN71303);
+            if (($jcN71303 is \java\lang\Exception)) {
+                $e = $jcN71303;
             throw \JR::t($e);
             } else {
-                throw $jxN69969;
+                throw $jxN71303;
             }
         }
     }
@@ -46,13 +46,13 @@ class DomDocumentFileHelper extends \java\lang\Object_ {
             $streamResult = (new \javax\xml\transform\stream\StreamResult())->jinit_StreamResult_1($dataOutputStream);
             $copyTransformer->transform_2($domSource, $streamResult);
             $dataOutputStream->flush_0();
-        } catch (\Throwable $jxN70177) {
-            $jcN70177 = \JR::caught($jxN70177);
-            if (($jcN70177 is \java\lang\Exception)) {
-                $e = $jcN70177;
+        } catch (\Throwable $jxN71511) {
+            $jcN71511 = \JR::caught($jxN71511);
+            if (($jcN71511 is \java\lang\Exception)) {
+                $e = $jcN71511;
             throw \JR::t($e);
             } else {
-                throw $jxN70177;
+                throw $jxN71511;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($dataOutputStream);

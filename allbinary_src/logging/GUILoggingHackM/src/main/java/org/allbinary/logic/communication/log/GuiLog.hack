@@ -29,13 +29,13 @@ class GuiLog extends \java\lang\Object_ {
         return $this;
     }
     public function showDialog_1(dynamic $msg): void {
-        $error = (new \org\allbinary\logic\communication\log\JDialog())->jinit_JDialog_0();
+        $error = (new \javax\swing\JDialog())->jinit_JDialog_0();
         $size = \JR::i32(\JS::length_0($msg) * 9);
         $x = $size;
         if (($x > 550)) {
             $x = 550;
         }
-        $error->getContentPane_0()->setLayout_1((new \org\allbinary\logic\communication\log\GridLayout())->jinit_GridLayout_2(1, 1));
+        $error->getContentPane_0()->setLayout_1((new \java\awt\GridLayout())->jinit_GridLayout_2(1, 1));
         if (($size > 255)) {
             $y = 550;
             $error->setSize_2($x, $y);
@@ -56,14 +56,14 @@ class GuiLog extends \java\lang\Object_ {
             $this->showDialog_1($data);
             \java\lang\System::$out->println_1($data);
             return $data;
-        } catch (\Throwable $jxN68889) {
-            $jcN68889 = \JR::caught($jxN68889);
-            if (($jcN68889 is \java\lang\Exception)) {
-                $e = $jcN68889;
+        } catch (\Throwable $jxN68916) {
+            $jcN68916 = \JR::caught($jxN68916);
+            if (($jcN68916 is \java\lang\Exception)) {
+                $e = $jcN68916;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, 'put', $e);
             return 'Logging Error';
             } else {
-                throw $jxN68889;
+                throw $jxN68916;
             }
         }
     }
@@ -76,31 +76,31 @@ class GuiLog extends \java\lang\Object_ {
             $this->showDialog_1($data);
             \java\lang\System::$out->println_1($data);
             return $data;
-        } catch (\Throwable $jxN69410) {
-            $jcN69410 = \JR::caught($jxN69410);
-            if (($jcN69410 is \java\lang\Exception)) {
-                $e = $jcN69410;
+        } catch (\Throwable $jxN69437) {
+            $jcN69437 = \JR::caught($jxN69437);
+            if (($jcN69437 is \java\lang\Exception)) {
+                $e = $jcN69437;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, 'put', $e);
             return 'Logging Error';
             } else {
-                throw $jxN69410;
+                throw $jxN69437;
             }
         }
     }
     public function put_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2) && \JR::isStr($a3)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return $this->put_3_String_String_String($a1, $a2, $a3);
         }
-        if (\JR::isStr($a1) && \JR::isStr($a3)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return $this->put_3_String_Any_String($a1, $a2, $a3);
         }
         return $this->put_3_String_String_String($a1, $a2, $a3);
     }
     public function put_4(dynamic $a1, dynamic $a2, dynamic $a3, dynamic $a4): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isA($a4, 'Exception')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'Exception') || $a4 === null)) {
             return $this->put_4_String_String_String_Exception($a1, $a2, $a3, $a4);
         }
-        if (\JR::isStr($a1) && \JR::isStr($a3) && \JR::isA($a4, 'Exception')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'Exception') || $a4 === null)) {
             return $this->put_4_String_Any_String_Exception($a1, $a2, $a3, $a4);
         }
         return $this->put_4_String_String_String_Exception($a1, $a2, $a3, $a4);

@@ -38,28 +38,28 @@ class CategoryPropertiesFactory extends \java\lang\Object_ implements \org\allbi
     public function getInstance_0(): dynamic {
         try {
             return $this->categoryPropertiesInterface;
-        } catch (\Throwable $jxN69601) {
-            $jcN69601 = \JR::caught($jxN69601);
-            if (($jcN69601 is \java\lang\Exception)) {
-                $e = $jcN69601;
+        } catch (\Throwable $jxN70763) {
+            $jcN70763 = \JR::caught($jxN70763);
+            if (($jcN70763 is \java\lang\Exception)) {
+                $e = $jcN70763;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69601;
+                throw $jxN70763;
             }
         }
     }
     public function jinit_CategoryPropertiesFactory_1(dynamic $a1): this {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_CategoryPropertiesFactory_1_String($a1);
         }
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_CategoryPropertiesFactory_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_CategoryPropertiesFactory_1_HashMap($a1);
         }
         return $this->jinit_CategoryPropertiesFactory_1_String($a1);

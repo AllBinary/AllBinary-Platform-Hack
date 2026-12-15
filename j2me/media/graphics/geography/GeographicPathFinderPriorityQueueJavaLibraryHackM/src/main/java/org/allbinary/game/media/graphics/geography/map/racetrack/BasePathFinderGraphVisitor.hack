@@ -48,10 +48,10 @@ class BasePathFinderGraphVisitor extends \org\allbinary\media\graphics\geography
         (new \ReflectionMethod(parent::class, 'visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList'))->invoke($this, $a1, $a2, $a3);
     }
     public function visit_3(dynamic $a1, dynamic $a2, dynamic $a3): void {
-        if (\JR::isA($a1, 'SimpleWeightedGraph') && \JR::isA($a2, 'BasicArrayList') && \JR::isA($a3, 'BasicArrayList')) {
+        if ((\JR::isA($a1, 'SimpleWeightedGraph') || $a1 === null) && (\JR::isA($a2, 'BasicArrayList') || $a2 === null) && (\JR::isA($a3, 'BasicArrayList') || $a3 === null)) {
             $this->visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList($a1, $a2, $a3); return;
         }
-        if (\JR::isA($a2, 'BasicArrayList') && \JR::isA($a3, 'BasicArrayList')) {
+        if ((\JR::isA($a2, 'BasicArrayList') || $a2 === null) && (\JR::isA($a3, 'BasicArrayList') || $a3 === null)) {
             $this->visit_3_Any_BasicArrayList_BasicArrayList($a1, $a2, $a3); return;
         }
         $this->visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList($a1, $a2, $a3); return;
@@ -60,7 +60,7 @@ class BasePathFinderGraphVisitor extends \org\allbinary\media\graphics\geography
         return \JR::dyn((new \ReflectionMethod(parent::class, 'isValid_1_GraphPath'))->invoke($this, $a1));
     }
     public function isValid_1(dynamic $a1): bool {
-        if (\JR::isA($a1, 'GraphPath')) {
+        if ((\JR::isA($a1, 'GraphPath') || $a1 === null)) {
             return $this->isValid_1_GraphPath($a1);
         }
         return $this->isValid_1_Any($a1);
@@ -69,7 +69,7 @@ class BasePathFinderGraphVisitor extends \org\allbinary\media\graphics\geography
         return \JR::dyn((new \ReflectionMethod(parent::class, 'getInvalidReason_1_GraphPath'))->invoke($this, $a1));
     }
     public function getInvalidReason_1(dynamic $a1): dynamic {
-        if (\JR::isA($a1, 'GraphPath')) {
+        if ((\JR::isA($a1, 'GraphPath') || $a1 === null)) {
             return $this->getInvalidReason_1_GraphPath($a1);
         }
         return $this->getInvalidReason_1_Any($a1);

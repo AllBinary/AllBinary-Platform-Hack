@@ -24,13 +24,13 @@ class NewValidationView extends \views\admin\inventory\download\DownloadableInve
     public function isValid_0(): dynamic {
         try {
             return true;
-        } catch (\Throwable $jxN70558) {
-            $jcN70558 = \JR::caught($jxN70558);
-            if (($jcN70558 is \java\lang\Exception)) {
-                $e = $jcN70558;
+        } catch (\Throwable $jxN71731) {
+            $jcN71731 = \JR::caught($jxN71731);
+            if (($jcN71731 is \java\lang\Exception)) {
+                $e = $jcN71731;
             return false;
             } else {
-                throw $jxN70558;
+                throw $jxN71731;
             }
         }
     }

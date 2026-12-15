@@ -36,14 +36,14 @@ class WebCommandProcessor extends \java\lang\Object_ {
             if ((\java\awt\Desktop::isDesktopSupported_0() && \java\awt\Desktop::getDesktop_0()->isSupported_1(\java\awt\Desktop::$Action->BROWSE))) {
                 \java\awt\Desktop::getDesktop_0()->browse_1((new \java\net\URI())->jinit_URI_1($this->list->removeAt_1(0)));
             }
-        } catch (\Throwable $jxN76369) {
-            $jcN76369 = \JR::caught($jxN76369);
-            if (($jcN76369 is \java\lang\Exception)) {
-                $e = $jcN76369;
+        } catch (\Throwable $jxN76628) {
+            $jcN76628 = \JR::caught($jxN76628);
+            if (($jcN76628 is \java\lang\Exception)) {
+                $e = $jcN76628;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->PROCESS, $e);
             } else {
-                throw $jxN76369;
+                throw $jxN76628;
             }
         }
     }

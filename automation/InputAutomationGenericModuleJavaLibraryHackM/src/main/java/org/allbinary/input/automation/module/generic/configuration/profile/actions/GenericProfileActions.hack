@@ -167,10 +167,10 @@ class GenericProfileActions extends \java\lang\Object_ implements \org\allbinary
         $this->name = $name;
     }
     public function jinit_GenericProfileActions_3(dynamic $a1, dynamic $a2, dynamic $a3): this {
-        if (\JR::isA($a1, 'GenericProfileActionsJPanel') && \JR::isA($a2, 'AbPath') && \JR::isStr($a3)) {
+        if ((\JR::isA($a1, 'GenericProfileActionsJPanel') || $a1 === null) && (\JR::isA($a2, 'AbPath') || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return $this->jinit_GenericProfileActions_3_GenericProfileActionsJPanel_AbPath_String($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'GenericProfileActionsJPanel') && \JR::isA($a2, 'FileInputStream') && \JR::isStr($a3)) {
+        if ((\JR::isA($a1, 'GenericProfileActionsJPanel') || $a1 === null) && (\JR::isA($a2, 'FileInputStream') || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return $this->jinit_GenericProfileActions_3_GenericProfileActionsJPanel_FileInputStream_String($a1, $a2, $a3);
         }
         return $this->jinit_GenericProfileActions_3_GenericProfileActionsJPanel_AbPath_String($a1, $a2, $a3);

@@ -49,14 +49,14 @@ class FileLog extends \java\lang\Object_ {
             }
             $canWrite = self::$logFile->canWrite_0();
             return $canWrite;
-        } catch (\Throwable $jxN68470) {
-            $jcN68470 = \JR::caught($jxN68470);
-            if (($jcN68470 is \java\lang\Exception)) {
-                $e = $jcN68470;
+        } catch (\Throwable $jxN68492) {
+            $jcN68492 = \JR::caught($jxN68492);
+            if (($jcN68492 is \java\lang\Exception)) {
+                $e = $jcN68492;
             \java\lang\System::$out->println_1(('Error Creating Log: ' . \JR::str($e)));
             return false;
             } else {
-                throw $jxN68470;
+                throw $jxN68492;
             }
         }
     }
@@ -82,14 +82,14 @@ class FileLog extends \java\lang\Object_ {
             $tmpIn->close_0();
             self::$logFile->delete_0();
             return true;
-        } catch (\Throwable $jxN69013) {
-            $jcN69013 = \JR::caught($jxN69013);
-            if (($jcN69013 is \java\lang\Exception)) {
-                $e = $jcN69013;
+        } catch (\Throwable $jxN69035) {
+            $jcN69035 = \JR::caught($jxN69035);
+            if (($jcN69035 is \java\lang\Exception)) {
+                $e = $jcN69035;
             \java\lang\System::$out->println_1(('Error Creating Backup: ' . \JR::str($e)));
             return false;
             } else {
-                throw $jxN69013;
+                throw $jxN69035;
             }
         }
     }
@@ -125,13 +125,13 @@ class FileLog extends \java\lang\Object_ {
             self::$fileOut->newLine_0();
             self::$fileOut->flush_0();
             return \JR::newString((\JR::s(self::$ORG_ALLBINARY) . \JR::s($message)));
-        } catch (\Throwable $jxN70120) {
-            $jcN70120 = \JR::caught($jxN70120);
-            if (($jcN70120 is \java\lang\Exception)) {
-                $e = $jcN70120;
+        } catch (\Throwable $jxN70142) {
+            $jcN70142 = \JR::caught($jxN70142);
+            if (($jcN70142 is \java\lang\Exception)) {
+                $e = $jcN70142;
             return \JR::newString(('Error: ' . \JR::str($e)));
             } else {
-                throw $jxN70120;
+                throw $jxN70142;
             }
         }
     }
@@ -163,13 +163,13 @@ class FileLog extends \java\lang\Object_ {
             self::$fileOut->newLine_0();
             self::$fileOut->flush_0();
             return \JR::newString((\JR::s(self::$ORG_ALLBINARY) . \JR::s($message)));
-        } catch (\Throwable $jxN71297) {
-            $jcN71297 = \JR::caught($jxN71297);
-            if (($jcN71297 is \java\lang\Exception)) {
-                $e = $jcN71297;
+        } catch (\Throwable $jxN71319) {
+            $jcN71319 = \JR::caught($jxN71319);
+            if (($jcN71319 is \java\lang\Exception)) {
+                $e = $jcN71319;
             return \JR::newString(('Error: ' . \JR::str($e)));
             } else {
-                throw $jxN71297;
+                throw $jxN71319;
             }
         }
     }
@@ -177,19 +177,19 @@ class FileLog extends \java\lang\Object_ {
         return (\JR::s(self::$logPath) . \JR::s(self::$fileName));
     }
     public static function put_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2) && \JR::isStr($a3)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return self::put_3_String_String_String($a1, $a2, $a3);
         }
-        if (\JR::isStr($a1) && \JR::isStr($a3)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a3) || $a3 === null)) {
             return self::put_3_String_Any_String($a1, $a2, $a3);
         }
         return self::put_3_String_String_String($a1, $a2, $a3);
     }
     public static function put_4(dynamic $a1, dynamic $a2, dynamic $a3, dynamic $a4): dynamic {
-        if (\JR::isStr($a1) && \JR::isStr($a2) && \JR::isStr($a3) && \JR::isA($a4, 'Exception')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'Exception') || $a4 === null)) {
             return self::put_4_String_String_String_Exception($a1, $a2, $a3, $a4);
         }
-        if (\JR::isStr($a1) && \JR::isStr($a3) && \JR::isA($a4, 'Throwable')) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a3) || $a3 === null) && (\JR::isA($a4, 'Throwable') || $a4 === null)) {
             return self::put_4_String_Any_String_Throwable($a1, $a2, $a3, $a4);
         }
         return self::put_4_String_String_String_Exception($a1, $a2, $a3, $a4);

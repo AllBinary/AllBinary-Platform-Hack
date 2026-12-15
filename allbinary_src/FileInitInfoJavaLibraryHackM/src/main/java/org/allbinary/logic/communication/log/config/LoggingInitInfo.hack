@@ -34,13 +34,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public static function write_0(): void {
         try {
             self::$hasRead = false;
-        } catch (\Throwable $jxN71324) {
-            $jcN71324 = \JR::caught($jxN71324);
-            if (($jcN71324 is \java\lang\Exception)) {
-                $e = $jcN71324;
+        } catch (\Throwable $jxN72667) {
+            $jcN72667 = \JR::caught($jxN72667);
+            if (($jcN72667 is \java\lang\Exception)) {
+                $e = $jcN72667;
             throw \JR::t($e);
             } else {
-                throw $jxN71324;
+                throw $jxN72667;
             }
         }
     }
@@ -58,13 +58,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
                 $logConfigInfo = (new \org\allbinary\logic\communication\log\config\LogConfig())->jinit_LogConfig_1($node);
                 self::$logConfigInfoList->add_1($logConfigInfo);
             }
-        } catch (\Throwable $jxN71456) {
-            $jcN71456 = \JR::caught($jxN71456);
-            if (($jcN71456 is \java\lang\Exception)) {
-                $e = $jcN71456;
+        } catch (\Throwable $jxN72799) {
+            $jcN72799 = \JR::caught($jxN72799);
+            if (($jcN72799 is \java\lang\Exception)) {
+                $e = $jcN72799;
             throw \JR::t($e);
             } else {
-                throw $jxN71456;
+                throw $jxN72799;
             }
         }
     }
@@ -83,13 +83,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public function isValid_0(): bool {
         try {
             return true;
-        } catch (\Throwable $jxN72418) {
-            $jcN72418 = \JR::caught($jxN72418);
-            if (($jcN72418 is \java\lang\Exception)) {
-                $e = $jcN72418;
+        } catch (\Throwable $jxN73761) {
+            $jcN73761 = \JR::caught($jxN73761);
+            if (($jcN73761 is \java\lang\Exception)) {
+                $e = $jcN73761;
             return false;
             } else {
-                throw $jxN72418;
+                throw $jxN73761;
             }
         }
     }
@@ -135,13 +135,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
         try {
             $document = \org\allbinary\logic\communication\log\config\LoggingInitInfo::getDoc_0();
             return \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($document);
-        } catch (\Throwable $jxN73612) {
-            $jcN73612 = \JR::caught($jxN73612);
-            if (($jcN73612 is \java\lang\Exception)) {
-                $e = $jcN73612;
+        } catch (\Throwable $jxN74955) {
+            $jcN74955 = \JR::caught($jxN74955);
+            if (($jcN74955 is \java\lang\Exception)) {
+                $e = $jcN74955;
             return 'Error';
             } else {
-                throw $jxN73612;
+                throw $jxN74955;
             }
         }
     }

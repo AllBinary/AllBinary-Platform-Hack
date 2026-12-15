@@ -261,15 +261,15 @@ class TransformInfo extends \java\lang\Object_ implements \org\allbinary\logic\v
                     }
                 }
                 $this->data = $fileData;
-            } catch (\Throwable $jxN81597) {
-                $jcN81597 = \JR::caught($jxN81597);
-                if (($jcN81597 is \java\lang\Exception)) {
-                    $e = $jcN81597;
+            } catch (\Throwable $jxN82979) {
+                $jcN82979 = \JR::caught($jxN82979);
+                if (($jcN82979 is \java\lang\Exception)) {
+                    $e = $jcN82979;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                     $this->logUtil->put_4(('Could Not Load Data from: ' . \JR::str($this->getDataFile_0())), $this, 'getData()', $e);
                 }
                 } else {
-                    throw $jxN81597;
+                    throw $jxN82979;
                 }
             }
         }
@@ -292,15 +292,15 @@ class TransformInfo extends \java\lang\Object_ implements \org\allbinary\logic\v
                     }
                 }
             }
-        } catch (\Throwable $jxN82066) {
-            $jcN82066 = \JR::caught($jxN82066);
-            if (($jcN82066 is \java\lang\Exception)) {
-                $e = $jcN82066;
+        } catch (\Throwable $jxN83448) {
+            $jcN83448 = \JR::caught($jxN83448);
+            if (($jcN83448 is \java\lang\Exception)) {
+                $e = $jcN83448;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4(('Could Not Preview Data: ' . \JR::s($this->data)), $this, 'getData()', $e);
             }
             } else {
-                throw $jxN82066;
+                throw $jxN83448;
             }
         }
         return $this->data;

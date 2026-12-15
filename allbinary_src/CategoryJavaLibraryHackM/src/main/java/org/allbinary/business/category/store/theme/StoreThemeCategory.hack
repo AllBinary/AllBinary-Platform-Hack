@@ -82,10 +82,10 @@ class StoreThemeCategory extends \org\allbinary\business\category\Category_ impl
         return $categoryVector;
     }
     public function jinit_StoreThemeCategory_4(dynamic $a1, dynamic $a2, dynamic $a3, mixed $a4): this {
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'Node') && \JR::isA($a3, 'CategoryPropertiesFactoryInterface') && \JR::isInt($a4)) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'Node') || $a2 === null) && (\JR::isA($a3, 'CategoryPropertiesFactoryInterface') || $a3 === null) && \JR::isInt($a4)) {
             return $this->jinit_StoreThemeCategory_4_TransformInfoInterface_Node_CategoryPropertiesFactoryInterface_int($a1, $a2, $a3, \JR::asInt($a4));
         }
-        if (\JR::isA($a1, 'TransformInfoInterface') && \JR::isA($a2, 'CategoryInterface') && \JR::isA($a3, 'CategoryInterface') && \JR::isA($a4, 'CategoryPropertiesFactoryInterface')) {
+        if ((\JR::isA($a1, 'TransformInfoInterface') || $a1 === null) && (\JR::isA($a2, 'CategoryInterface') || $a2 === null) && (\JR::isA($a3, 'CategoryInterface') || $a3 === null) && (\JR::isA($a4, 'CategoryPropertiesFactoryInterface') || $a4 === null)) {
             return $this->jinit_StoreThemeCategory_4_TransformInfoInterface_CategoryInterface_CategoryInterface_CategoryPropertiesFactoryInterface($a1, $a2, $a3, \JR::dyn($a4));
         }
         return $this->jinit_StoreThemeCategory_4_TransformInfoInterface_Node_CategoryPropertiesFactoryInterface_int($a1, $a2, $a3, \JR::asInt($a4));

@@ -29,17 +29,17 @@ class StaticPagesEntityFactory extends \java\lang\Object_ {
     public function getStaticPagesEntityInstance_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\staticpages\StaticPagesEntity())->jinit_StaticPagesEntity_0();
-        } catch (\Throwable $jxN71299) {
-            $jcN71299 = \JR::caught($jxN71299);
-            if (($jcN71299 is \java\lang\Exception)) {
-                $e = $jcN71299;
+        } catch (\Throwable $jxN71349) {
+            $jcN71349 = \JR::caught($jxN71349);
+            if (($jcN71349 is \java\lang\Exception)) {
+                $e = $jcN71349;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71299;
+                throw $jxN71349;
             }
         }
     }

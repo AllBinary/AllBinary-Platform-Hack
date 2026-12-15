@@ -52,16 +52,16 @@ class PageValidation extends \org\allbinary\logic\control\validate\Validation im
                 $this->logUtil->putF_3(('PageValidation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN69996) {
-            $jcN69996 = \JR::caught($jxN69996);
-            if (($jcN69996 is \java\lang\Exception)) {
-                $e = $jcN69996;
+        } catch (\Throwable $jxN71160) {
+            $jcN71160 = \JR::caught($jxN71160);
+            if (($jcN71160 is \java\lang\Exception)) {
+                $e = $jcN71160;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69996;
+                throw $jxN71160;
             }
         }
     }
@@ -72,16 +72,16 @@ class PageValidation extends \org\allbinary\logic\control\validate\Validation im
                 $stringBuffer->append_1($this->title->validationInfo_0());
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70583) {
-            $jcN70583 = \JR::caught($jxN70583);
-            if (($jcN70583 is \java\lang\Exception)) {
-                $e = $jcN70583;
+        } catch (\Throwable $jxN71747) {
+            $jcN71747 = \JR::caught($jxN71747);
+            if (($jcN71747 is \java\lang\Exception)) {
+                $e = $jcN71747;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70583;
+                throw $jxN71747;
             }
         }
     }
@@ -97,10 +97,10 @@ class PageValidation extends \org\allbinary\logic\control\validate\Validation im
         return $node;
     }
     public function jinit_PageValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_PageValidation_1_Document($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_PageValidation_1_HashMap($a1);
         }
         return $this->jinit_PageValidation_1_Document($a1);

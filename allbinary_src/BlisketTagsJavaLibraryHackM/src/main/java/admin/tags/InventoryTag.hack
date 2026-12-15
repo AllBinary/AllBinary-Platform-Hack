@@ -39,14 +39,14 @@ class InventoryTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN68685) {
-            $jcN68685 = \JR::caught($jxN68685);
-            if (($jcN68685 is \java\lang\Exception)) {
-                $e = $jcN68685;
+        } catch (\Throwable $jxN68716) {
+            $jcN68716 = \JR::caught($jxN68716);
+            if (($jcN68716 is \java\lang\Exception)) {
+                $e = $jcN68716;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN68685;
+                throw $jxN68716;
             }
         }
     }

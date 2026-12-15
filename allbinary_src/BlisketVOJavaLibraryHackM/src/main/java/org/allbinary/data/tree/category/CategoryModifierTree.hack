@@ -45,15 +45,15 @@ class CategoryModifierTree extends \org\allbinary\data\tree\category\CategoryPri
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Will Not Add Null Category'));
             }
-        } catch (\Throwable $jxN69751) {
-            $jcN69751 = \JR::caught($jxN69751);
-            if (($jcN69751 is \java\lang\Exception)) {
-                $e = $jcN69751;
+        } catch (\Throwable $jxN69889) {
+            $jcN69889 = \JR::caught($jxN69889);
+            if (($jcN69889 is \java\lang\Exception)) {
+                $e = $jcN69889;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'insert', $e);
             }
             } else {
-                throw $jxN69751;
+                throw $jxN69889;
             }
         }
     }
@@ -69,15 +69,15 @@ class CategoryModifierTree extends \org\allbinary\data\tree\category\CategoryPri
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Will Not Add Null Category'));
             }
-        } catch (\Throwable $jxN70482) {
-            $jcN70482 = \JR::caught($jxN70482);
-            if (($jcN70482 is \java\lang\Exception)) {
-                $e = $jcN70482;
+        } catch (\Throwable $jxN70620) {
+            $jcN70620 = \JR::caught($jxN70620);
+            if (($jcN70620 is \java\lang\Exception)) {
+                $e = $jcN70620;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN70482;
+                throw $jxN70620;
             }
         }
     }

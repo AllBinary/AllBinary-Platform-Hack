@@ -205,13 +205,13 @@ class DisplayInfoSingleton extends \java\lang\Object_ {
                 $this->processForced_0();
             }
             $this->list->clear_0();
-        } catch (\Throwable $jxN83363) {
-            $jcN83363 = \JR::caught($jxN83363);
-            if (($jcN83363 is \java\lang\Exception)) {
-                $e = $jcN83363;
+        } catch (\Throwable $jxN83431) {
+            $jcN83431 = \JR::caught($jxN83431);
+            if (($jcN83431 is \java\lang\Exception)) {
+                $e = $jcN83431;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->FIRE_METHOD_NAME, $e);
             } else {
-                throw $jxN83363;
+                throw $jxN83431;
             }
         }
     }
@@ -222,13 +222,13 @@ class DisplayInfoSingleton extends \java\lang\Object_ {
             \org\allbinary\graphics\displayable\event\DisplayChangeEventHandler::getInstance_0()->fireEvent_1($this->displayChangeEvent);
             \org\allbinary\graphics\displayable\event\LastDisplayChangeEventHandler::getInstance_0()->fireEvent_1($this->displayChangeEvent);
             $swtJOGLProcessor->onSurfaceChanged_0();
-        } catch (\Throwable $jxN83572) {
-            $jcN83572 = \JR::caught($jxN83572);
-            if (($jcN83572 is \java\lang\Exception)) {
-                $e = $jcN83572;
+        } catch (\Throwable $jxN83640) {
+            $jcN83640 = \JR::caught($jxN83640);
+            if (($jcN83640 is \java\lang\Exception)) {
+                $e = $jcN83640;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->FIRE_METHOD_NAME, $e);
             } else {
-                throw $jxN83572;
+                throw $jxN83640;
             }
         }
     }

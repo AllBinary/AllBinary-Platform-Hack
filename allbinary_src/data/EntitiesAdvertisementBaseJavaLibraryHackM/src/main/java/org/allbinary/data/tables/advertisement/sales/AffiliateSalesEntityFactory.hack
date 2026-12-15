@@ -24,17 +24,17 @@ class AffiliateSalesEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\advertisement\sales\AffiliateSalesEntity())->jinit_AffiliateSalesEntity_0();
-        } catch (\Throwable $jxN71045) {
-            $jcN71045 = \JR::caught($jxN71045);
-            if (($jcN71045 is \java\lang\Exception)) {
-                $e = $jcN71045;
+        } catch (\Throwable $jxN71094) {
+            $jcN71094 = \JR::caught($jxN71094);
+            if (($jcN71094 is \java\lang\Exception)) {
+                $e = $jcN71094;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, 'AffiliateEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71045;
+                throw $jxN71094;
             }
         }
     }

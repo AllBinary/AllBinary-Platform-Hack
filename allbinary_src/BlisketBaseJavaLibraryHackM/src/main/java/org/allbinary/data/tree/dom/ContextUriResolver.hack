@@ -50,29 +50,29 @@ class ContextUriResolver extends \java\lang\Object_ implements \javax\xml\transf
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->uriResolverStrings->RESOLVE);
             }
             return (new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1((new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2(\org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->UNCRYPTED_EXTENSION, \org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->ENCRYPTED_EXTENSION)->getInputStream_1($fileAbPath));
-        } catch (\Throwable $jxN69701) {
-            $jcN69701 = \JR::caught($jxN69701);
-            if (($jcN69701 is \javax\xml\transform\TransformerException)) {
-                $e = $jcN69701;
+        } catch (\Throwable $jxN69769) {
+            $jcN69769 = \JR::caught($jxN69769);
+            if (($jcN69769 is \javax\xml\transform\TransformerException)) {
+                $e = $jcN69769;
             throw \JR::t($e);
-            } else if (($jcN69701 is \java\lang\Exception)) {
-                $e = $jcN69701;
+            } else if (($jcN69769 is \java\lang\Exception)) {
+                $e = $jcN69769;
             throw \JR::t((new \javax\xml\transform\TransformerException())->jinit_TransformerException_1($e));
             } else {
-                throw $jxN69701;
+                throw $jxN69769;
             }
         }
     }
     public function toString_0(): dynamic {
         try {
             return ((\JR::s(\org\allbinary\globals\URLGLOBALS::getMainPath_0()) . \JR::s(\org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->INSTALLPATH)) . \JR::s($this->uriResolverStrings->IMPORT_URL));
-        } catch (\Throwable $jxN70923) {
-            $jcN70923 = \JR::caught($jxN70923);
-            if (($jcN70923 is \java\lang\Exception)) {
-                $e = $jcN70923;
+        } catch (\Throwable $jxN70991) {
+            $jcN70991 = \JR::caught($jxN70991);
+            if (($jcN70991 is \java\lang\Exception)) {
+                $e = $jcN70991;
             return 'ContextUriResolver - Does not work without webapp path should be changed';
             } else {
-                throw $jxN70923;
+                throw $jxN70991;
             }
         }
     }

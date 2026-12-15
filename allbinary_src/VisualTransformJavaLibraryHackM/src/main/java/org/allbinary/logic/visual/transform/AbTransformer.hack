@@ -59,16 +59,16 @@ class AbTransformer extends \java\lang\Object_ implements \org\allbinary\logic\v
             }
             $transformInfoObjectConfigGeneratorInterface = \org\allbinary\logic\visual\transform\info\objectConfig\generator\TransformInfoObjectConfigGeneratorFactory::getInstance_0()->getInstance_1($this->getTransformInfoInterface_0());
             return $transformInfoObjectConfigGeneratorInterface->process_1($result);
-        } catch (\Throwable $jxN71225) {
-            $jcN71225 = \JR::caught($jxN71225);
-            if (($jcN71225 is \java\lang\Exception)) {
-                $e = $jcN71225;
+        } catch (\Throwable $jxN71499) {
+            $jcN71499 = \JR::caught($jxN71499);
+            if (($jcN71499 is \java\lang\Exception)) {
+                $e = $jcN71499;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->transformInfoInterface->log_0(), $this, 'translate(document)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71225;
+                throw $jxN71499;
             }
         }
     }

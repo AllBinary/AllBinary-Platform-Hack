@@ -34,13 +34,13 @@ class ImageUtil extends \java\lang\Object_ {
         $this->initFields_ImageUtil();
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->CONSTRUCTOR);
-        } catch (\Throwable $jxN95251) {
-            $jcN95251 = \JR::caught($jxN95251);
-            if (($jcN95251 is \java\lang\Exception)) {
-                $e = $jcN95251;
+        } catch (\Throwable $jxN95578) {
+            $jcN95578 = \JR::caught($jxN95578);
+            if (($jcN95578 is \java\lang\Exception)) {
+                $e = $jcN95578;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN95251;
+                throw $jxN95578;
             }
         }
         return $this;

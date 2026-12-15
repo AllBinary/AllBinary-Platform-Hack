@@ -49,29 +49,29 @@ class StoreUriResolver extends \java\lang\Object_ implements \javax\xml\transfor
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->uriResolverStrings->RESOLVE);
             }
             return (new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1((new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2(\org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->UNCRYPTED_EXTENSION, \org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->ENCRYPTED_EXTENSION)->getInputStream_1($fileAbPath));
-        } catch (\Throwable $jxN70594) {
-            $jcN70594 = \JR::caught($jxN70594);
-            if (($jcN70594 is \javax\xml\transform\TransformerException)) {
-                $e = $jcN70594;
+        } catch (\Throwable $jxN70775) {
+            $jcN70775 = \JR::caught($jxN70775);
+            if (($jcN70775 is \javax\xml\transform\TransformerException)) {
+                $e = $jcN70775;
             throw \JR::t($e);
-            } else if (($jcN70594 is \java\lang\Exception)) {
-                $e = $jcN70594;
+            } else if (($jcN70775 is \java\lang\Exception)) {
+                $e = $jcN70775;
             throw \JR::t((new \javax\xml\transform\TransformerException())->jinit_TransformerException_1($e));
             } else {
-                throw $jxN70594;
+                throw $jxN70775;
             }
         }
     }
     public function toString_0(): dynamic {
         try {
             return ((\JR::s(\org\allbinary\globals\URLGLOBALS::getMainPath_0()) . \JR::s(\org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->XSLPATH)) . '{Store Name if Any}/{import url}');
-        } catch (\Throwable $jxN71829) {
-            $jcN71829 = \JR::caught($jxN71829);
-            if (($jcN71829 is \java\lang\Exception)) {
-                $e = $jcN71829;
+        } catch (\Throwable $jxN72010) {
+            $jcN72010 = \JR::caught($jxN72010);
+            if (($jcN72010 is \java\lang\Exception)) {
+                $e = $jcN72010;
             return 'StoreUriResolver - Does not work without webapp path should be changed';
             } else {
-                throw $jxN71829;
+                throw $jxN72010;
             }
         }
     }

@@ -122,13 +122,13 @@ class Initializer extends \java\lang\Object_ {
             $this->staticPagesSchema = $hashMap->get_1($initializerData->STATICPAGESSCHEMA);
             $this->staticPagesServer = $hashMap->get_1($initializerData->STATICPAGESSERVER);
             $this->staticPagesPort = $hashMap->get_1($initializerData->STATICPAGESPORT);
-        } catch (\Throwable $jxN73531) {
-            $jcN73531 = \JR::caught($jxN73531);
-            if (($jcN73531 is \java\lang\Exception)) {
-                $e = $jcN73531;
+        } catch (\Throwable $jxN73581) {
+            $jcN73581 = \JR::caught($jxN73581);
+            if (($jcN73581 is \java\lang\Exception)) {
+                $e = $jcN73581;
             $this->logUtil->put_4('Unable to get form data', $this, 'getFormData()', $e);
             } else {
-                throw $jxN73531;
+                throw $jxN73581;
             }
         }
     }
@@ -136,17 +136,17 @@ class Initializer extends \java\lang\Object_ {
         try {
             \java\lang\Class_::forName_1($jdbcDriverClassPathString)->newInstance_0();
             return true;
-        } catch (\Throwable $jxN76052) {
-            $jcN76052 = \JR::caught($jxN76052);
-            if (($jcN76052 is \java\lang\Exception)) {
-                $e = $jcN76052;
+        } catch (\Throwable $jxN76102) {
+            $jcN76102 = \JR::caught($jxN76102);
+            if (($jcN76102 is \java\lang\Exception)) {
+                $e = $jcN76102;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN76052;
+                throw $jxN76102;
             }
         }
     }
@@ -364,10 +364,10 @@ class Initializer extends \java\lang\Object_ {
         $this->logUtil->putF_3('Created DB connection files', $this, 'set()');
     }
     public function jinit_Initializer_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Map')) {
+        if ((\JR::isA($a1, 'Map') || $a1 === null)) {
             return $this->jinit_Initializer_1_Map($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_Initializer_1_HashMap($a1);
         }
         return $this->jinit_Initializer_1_Map($a1);

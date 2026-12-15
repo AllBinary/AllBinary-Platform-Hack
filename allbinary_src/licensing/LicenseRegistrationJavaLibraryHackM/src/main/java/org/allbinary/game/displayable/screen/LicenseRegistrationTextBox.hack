@@ -40,13 +40,13 @@ class LicenseRegistrationTextBox extends \org\allbinary\graphics\form\item\Custo
         try {
             $virtualKeyboardEventHandler = \org\allbinary\input\event\VirtualKeyboardEventHandler::getInstance_0();
             $virtualKeyboardEventHandler->fireEvent_1($virtualKeyboardEventHandler->SHOW_EVENT);
-        } catch (\Throwable $jxN84885) {
-            $jcN84885 = \JR::caught($jxN84885);
-            if (($jcN84885 is \java\lang\Exception)) {
-                $e = $jcN84885;
+        } catch (\Throwable $jxN85128) {
+            $jcN85128 = \JR::caught($jxN85128);
+            if (($jcN85128 is \java\lang\Exception)) {
+                $e = $jcN85128;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'open', $e);
             } else {
-                throw $jxN84885;
+                throw $jxN85128;
             }
         }
         parent::open_0();
@@ -57,13 +57,13 @@ class LicenseRegistrationTextBox extends \org\allbinary\graphics\form\item\Custo
         try {
             $virtualKeyboardEventHandler = \org\allbinary\input\event\VirtualKeyboardEventHandler::getInstance_0();
             $virtualKeyboardEventHandler->fireEvent_1($virtualKeyboardEventHandler->HIDE_EVENT);
-        } catch (\Throwable $jxN85158) {
-            $jcN85158 = \JR::caught($jxN85158);
-            if (($jcN85158 is \java\lang\Exception)) {
-                $e = $jcN85158;
+        } catch (\Throwable $jxN85401) {
+            $jcN85401 = \JR::caught($jxN85401);
+            if (($jcN85401 is \java\lang\Exception)) {
+                $e = $jcN85401;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'open', $e);
             } else {
-                throw $jxN85158;
+                throw $jxN85401;
             }
         }
         $this->paintable = $this->pleaseWaitPaintable;

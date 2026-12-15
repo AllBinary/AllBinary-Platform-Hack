@@ -46,9 +46,9 @@ class ProfileActionScriptItem extends \javax\swing\tree\DefaultMutableTreeNode i
         return $this;
     }
     public function init_0(): void {
-        $this->setJPopupMenu_1((new \org\allbinary\input\automation\actions\script\JPopupMenu())->jinit_JPopupMenu_0());
-        $jMenuItemEdit = (new \org\allbinary\input\automation\actions\script\JMenuItem())->jinit_JMenuItem_1(self::$EDIT);
-        $jMenuItemDelete = (new \org\allbinary\input\automation\actions\script\JMenuItem())->jinit_JMenuItem_1(self::$DELETE);
+        $this->setJPopupMenu_1((new \javax\swing\JPopupMenu())->jinit_JPopupMenu_0());
+        $jMenuItemEdit = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(self::$EDIT);
+        $jMenuItemDelete = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(self::$DELETE);
         $jMenuItemEdit->addActionListener_1($this);
         $jMenuItemDelete->addActionListener_1($this);
         $this->getJPopupMenu_0()->add_1($jMenuItemEdit);

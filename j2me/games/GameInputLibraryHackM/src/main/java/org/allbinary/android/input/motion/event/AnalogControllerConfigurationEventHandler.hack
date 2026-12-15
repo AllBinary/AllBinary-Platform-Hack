@@ -45,13 +45,13 @@ class AnalogControllerConfigurationEventHandler extends \org\allbinary\logic\uti
             try {
                 $playerGameInput = $this->list->objectArray->a[$index];
                 $playerGameInput->onAnalogControllerConfigurationEvent_1($eventObject);
-            } catch (\Throwable $jxN67684) {
-                $jcN67684 = \JR::caught($jxN67684);
-                if (($jcN67684 is \java\lang\Exception)) {
-                    $e = $jcN67684;
+            } catch (\Throwable $jxN67702) {
+                $jcN67702 = \JR::caught($jxN67702);
+                if (($jcN67702 is \java\lang\Exception)) {
+                    $e = $jcN67702;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN67684;
+                    throw $jxN67702;
                 }
             }
         }

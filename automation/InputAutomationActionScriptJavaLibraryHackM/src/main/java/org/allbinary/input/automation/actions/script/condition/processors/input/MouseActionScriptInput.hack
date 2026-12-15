@@ -24,7 +24,7 @@ class MouseActionScriptInput extends \org\allbinary\input\automation\actions\scr
         $this->jinit_BasicProfileActionScriptInput_2(self::$NAME, $node);
         $this->initFields_MouseActionScriptInput();
         $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->CONSTRUCTOR);
-        $this->point = (new \org\allbinary\input\automation\actions\script\condition\processors\input\Point())->jinit_Point_0();
+        $this->point = (new \java\awt\Point())->jinit_Point_0();
         $actionNode = \org\allbinary\data\tree\dom\DomSearchHelper::getNode_2(\org\allbinary\input\automation\actions\script\condition\processors\input\MouseActionScriptInputData::$NAME, $node->getChildNodes_0());
         if (($actionNode !== null)) {
             $nodeList = $actionNode->getChildNodes_0();
@@ -41,7 +41,7 @@ class MouseActionScriptInput extends \org\allbinary\input\automation\actions\scr
                     $mouseYNode = \org\allbinary\data\tree\dom\DomSearchHelper::getNode_2(\org\allbinary\input\automation\actions\script\condition\processors\input\MouseActionScriptInputData::$MOVE_Y, $childNode->getChildNodes_0());
                     $mouseYString = \org\allbinary\data\tree\dom\DomNodeHelper::getTextNodeValue_1($mouseYNode);
                     $mouseYInteger = \java\lang\Integer::valueOf_1($mouseYString);
-                    $newPoint = (new \org\allbinary\input\automation\actions\script\condition\processors\input\Point())->jinit_Point_2(\JN::intValue_0($mouseXInteger), \JN::intValue_0($mouseYInteger));
+                    $newPoint = (new \java\awt\Point())->jinit_Point_2(\JN::intValue_0($mouseXInteger), \JN::intValue_0($mouseYInteger));
                     $this->setPoint_1($newPoint);
                 } else {
                     throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Action Script Input Unknown Node'));
@@ -57,7 +57,7 @@ class MouseActionScriptInput extends \org\allbinary\input\automation\actions\scr
     public function jinit_MouseActionScriptInput_0(): this {
         $this->jinit_BasicProfileActionScriptInput_1(self::$NAME);
         $this->initFields_MouseActionScriptInput();
-        $this->point = (new \org\allbinary\input\automation\actions\script\condition\processors\input\Point())->jinit_Point_0();
+        $this->point = (new \java\awt\Point())->jinit_Point_0();
         $this->setAllowsChildren_1(false);
         $this->mouseActionScriptInputJPanel = (new \org\allbinary\input\automation\actions\script\condition\processors\input\MouseActionScriptInputJPanel())->jinit_MouseActionScriptInputJPanel_1($this);
         return $this;

@@ -29,17 +29,17 @@ class DownloadItemsEntityFactory extends \java\lang\Object_ {
     public function getDownloadItemsEntityInstance_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\user\commerce\inventory\item\downloads\DownloadItemsEntity())->jinit_DownloadItemsEntity_0();
-        } catch (\Throwable $jxN71319) {
-            $jcN71319 = \JR::caught($jxN71319);
-            if (($jcN71319 is \java\lang\Exception)) {
-                $e = $jcN71319;
+        } catch (\Throwable $jxN71369) {
+            $jcN71369 = \JR::caught($jxN71369);
+            if (($jcN71369 is \java\lang\Exception)) {
+                $e = $jcN71369;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71319;
+                throw $jxN71369;
             }
         }
     }

@@ -54,14 +54,14 @@ class WorkFlowsTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67376) {
-            $jcN67376 = \JR::caught($jxN67376);
-            if (($jcN67376 is \java\lang\Exception)) {
-                $e = $jcN67376;
+        } catch (\Throwable $jxN67396) {
+            $jcN67396 = \JR::caught($jxN67396);
+            if (($jcN67396 is \java\lang\Exception)) {
+                $e = $jcN67396;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67376;
+                throw $jxN67396;
             }
         }
     }

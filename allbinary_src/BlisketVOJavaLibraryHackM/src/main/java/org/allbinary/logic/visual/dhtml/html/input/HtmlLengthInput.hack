@@ -26,8 +26,8 @@ class HtmlLengthInput extends \org\allbinary\logic\visual\dhtml\html\input\HtmlV
         return $this;
     }
     public function setMaxLength_1(dynamic $length): void {
-        \JR::alen($this) = \JR::newString(\JN::toString_0($length));
-        $this->addAttribute_2($this->MAXLENGTH, \JR::alen($this));
+        $this->length = \JR::newString(\JN::toString_0($length));
+        $this->addAttribute_2($this->MAXLENGTH, $this->length);
     }
     public function setSize_1(dynamic $size): void {
         $this->size = \JR::newString(\JN::toString_0($size));

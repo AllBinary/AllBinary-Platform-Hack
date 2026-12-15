@@ -53,18 +53,18 @@ class AbeLicenseInterfaceFactory extends \java\lang\Object_ {
                 $this->logUtil->putF_3(('Default Key: ' . \JR::s($this->abeLicenseInterface->getKey_1(\org\allbinary\logic\system\security\licensing\AbeClientInformationData::getInstance_0()->KEY))), $this, $this->commonStrings->GET);
             }
             return $this->abeLicenseInterface;
-        } catch (\Throwable $jxN69324) {
-            $jcN69324 = \JR::caught($jxN69324);
-            if (($jcN69324 is \java\io\IOException)) {
-                $e = $jcN69324;
+        } catch (\Throwable $jxN69354) {
+            $jcN69354 = \JR::caught($jxN69354);
+            if (($jcN69354 is \java\io\IOException)) {
+                $e = $jcN69354;
             $this->logUtil->put_4('Licensing IO Error', $this, $this->commonStrings->GET, $e);
             throw \JR::t((new \org\allbinary\logic\system\security\licensing\LicensingException())->jinit_LicensingException_1('License Server Connection Error'));
-            } else if (($jcN69324 is \java\lang\Exception)) {
-                $e = $jcN69324;
+            } else if (($jcN69354 is \java\lang\Exception)) {
+                $e = $jcN69354;
             $this->logUtil->put_4('Licensing Failure', $this, $this->commonStrings->GET, $e);
             throw \JR::t((new \org\allbinary\logic\system\security\licensing\LicensingException())->jinit_LicensingException_1(('Unknown License Failure: ' . \JR::s(\JR::getClass($this)->getName_0()))));
             } else {
-                throw $jxN69324;
+                throw $jxN69354;
             }
         }
     }

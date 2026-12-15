@@ -69,13 +69,13 @@ class BuildingLayer extends \org\allbinary\game\layer\AdvancedRTSGameLayer imple
             if ((!\JR::same($layerInterface->getGroupInterface_0()->a[0], $this->getGroupInterface_0()->a[0]))) {
                 $layerInterface->onMovementFound_1($this->trackingEvent);
             }
-        } catch (\Throwable $jxN87516) {
-            $jcN87516 = \JR::caught($jxN87516);
-            if (($jcN87516 is \java\lang\Exception)) {
-                $e = $jcN87516;
+        } catch (\Throwable $jxN89002) {
+            $jcN89002 = \JR::caught($jxN89002);
+            if (($jcN89002 is \java\lang\Exception)) {
+                $e = $jcN89002;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onMovement', $e);
             } else {
-                throw $jxN87516;
+                throw $jxN89002;
             }
         }
     }

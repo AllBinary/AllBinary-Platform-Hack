@@ -20,7 +20,7 @@ class ColorCacheable extends \java\lang\Object_ implements \org\allbinary\logic\
         $this->jinit_Object_0();
         $this->initFields_ColorCacheable();
         $this->key = $key;
-        $this->color = (new \org\allbinary\graphics\color\Color())->jinit_Color_1(\JN::intValue_0(($key)));
+        $this->color = (new \java\awt\Color())->jinit_Color_1(\JN::intValue_0(($key)));
         return $this;
     }
     public function getKey_0(): dynamic {

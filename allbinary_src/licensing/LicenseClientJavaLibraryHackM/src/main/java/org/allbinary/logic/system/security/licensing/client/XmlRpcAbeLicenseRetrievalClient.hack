@@ -48,10 +48,10 @@ class XmlRpcAbeLicenseRetrievalClient extends \org\allbinary\logic\communication
             $this->logUtil->putF_3((\JR::s($this->commonStrings->END) . \JR::s($stringBuffer->toString_0())), $this, $this->commonStrings->GET);
             \org\allbinary\logic\communication\xmlrpc\XmlRpcAbeClient::$isOnline = true;
             return $abeLicenseInterface;
-        } catch (\Throwable $jxN70771) {
-            $jcN70771 = \JR::caught($jxN70771);
-            if (($jcN70771 is \java\io\IOException)) {
-                $e = $jcN70771;
+        } catch (\Throwable $jxN70912) {
+            $jcN70912 = \JR::caught($jxN70912);
+            if (($jcN70912 is \java\io\IOException)) {
+                $e = $jcN70912;
             $this->logUtil->put_4($this->EXCEPTION_IN_CLIENT, $this, $this->commonStrings->GET, $e);
             $this->logUtil->putF_3((\JR::str($this->TRYING_OTHER_SERVERS) . \JR::s(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))), $this, $this->commonStrings->GET);
             if ((!\JS::startsWith_1($e->getMessage_0(), $this->HOST_NOT_RESOLVED))) {
@@ -60,16 +60,16 @@ class XmlRpcAbeLicenseRetrievalClient extends \org\allbinary\logic\communication
                 \org\allbinary\logic\communication\xmlrpc\XmlRpcAbeClient::$isOnline = false;
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($this->HOST_NOT_RESOLVED_MSG));
             }
-            } else if (($jcN70771 is \org\apache\xmlrpc\XmlRpcException)) {
-                $e = $jcN70771;
+            } else if (($jcN70912 is \org\apache\xmlrpc\XmlRpcException)) {
+                $e = $jcN70912;
             $this->logUtil->put_4($this->SERVER_REPORTED_ERROR, $this, $this->commonStrings->GET, $e);
             return $this->tryAnother_1($anyType);
-            } else if (($jcN70771 is \java\lang\Exception)) {
-                $e = $jcN70771;
+            } else if (($jcN70912 is \java\lang\Exception)) {
+                $e = $jcN70912;
             $this->logUtil->put_4($this->UNKNOWN_ERROR, $this, $this->commonStrings->GET, $e);
             return $this->tryAnother_1($anyType);
             } else {
-                throw $jxN70771;
+                throw $jxN70912;
             }
         }
     }

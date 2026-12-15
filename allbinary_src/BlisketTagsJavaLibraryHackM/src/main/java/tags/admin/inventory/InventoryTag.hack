@@ -45,18 +45,18 @@ class InventoryTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67723) {
-            $jcN67723 = \JR::caught($jxN67723);
-            if (($jcN67723 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN67723;
+        } catch (\Throwable $jxN67746) {
+            $jcN67746 = \JR::caught($jxN67746);
+            if (($jcN67746 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN67746;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN67723 is \java\lang\Exception)) {
-                $e = $jcN67723;
+            } else if (($jcN67746 is \java\lang\Exception)) {
+                $e = $jcN67746;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67723;
+                throw $jxN67746;
             }
         }
     }

@@ -146,17 +146,17 @@ class UpdateOrderHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN74872) {
-            $jcN74872 = \JR::caught($jxN74872);
-            if (($jcN74872 is \java\lang\Exception)) {
-                $e = $jcN74872;
+        } catch (\Throwable $jxN74919) {
+            $jcN74919 = \JR::caught($jxN74919);
+            if (($jcN74919 is \java\lang\Exception)) {
+                $e = $jcN74919;
             $error = 'Failed to update order table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN74872;
+                throw $jxN74919;
             }
         }
     }

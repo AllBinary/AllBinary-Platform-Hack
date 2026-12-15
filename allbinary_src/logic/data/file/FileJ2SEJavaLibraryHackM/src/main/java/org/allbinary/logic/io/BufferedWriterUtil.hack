@@ -77,10 +77,10 @@ class BufferedWriterUtil extends \java\lang\Object_ {
         $fileOut->flush_0();
     }
     public function overwrite_2(dynamic $a1, dynamic $a2): void {
-        if (\JR::isStr($a1) && \JR::isStr($a2)) {
+        if ((\JR::isStr($a1) || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             $this->overwrite_2_String_String($a1, $a2); return;
         }
-        if (\JR::isA($a1, 'AbFile') && \JR::isStr($a2)) {
+        if ((\JR::isA($a1, 'AbFile') || $a1 === null) && (\JR::isStr($a2) || $a2 === null)) {
             $this->overwrite_2_AbFile_String($a1, $a2); return;
         }
         $this->overwrite_2_String_String($a1, $a2); return;

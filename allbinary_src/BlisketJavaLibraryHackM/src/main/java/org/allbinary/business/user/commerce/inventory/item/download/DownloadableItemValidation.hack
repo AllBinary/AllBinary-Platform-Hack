@@ -71,16 +71,16 @@ class DownloadableItemValidation extends \org\allbinary\logic\control\validate\V
                 }
             }
             return true;
-        } catch (\Throwable $jxN69769) {
-            $jcN69769 = \JR::caught($jxN69769);
-            if (($jcN69769 is \java\lang\Exception)) {
-                $e = $jcN69769;
+        } catch (\Throwable $jxN70933) {
+            $jcN70933 = \JR::caught($jxN70933);
+            if (($jcN70933 is \java\lang\Exception)) {
+                $e = $jcN70933;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69769;
+                throw $jxN70933;
             }
         }
     }
@@ -151,16 +151,16 @@ class DownloadableItemValidation extends \org\allbinary\logic\control\validate\V
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71685) {
-            $jcN71685 = \JR::caught($jxN71685);
-            if (($jcN71685 is \java\lang\Exception)) {
-                $e = $jcN71685;
+        } catch (\Throwable $jxN72849) {
+            $jcN72849 = \JR::caught($jxN72849);
+            if (($jcN72849 is \java\lang\Exception)) {
+                $e = $jcN72849;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71685;
+                throw $jxN72849;
             }
         }
     }

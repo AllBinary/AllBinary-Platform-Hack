@@ -44,15 +44,15 @@ class UserEntity extends \org\allbinary\logic\communication\sql\AbSqlBean implem
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN78434) {
-            $jcN78434 = \JR::caught($jxN78434);
-            if (($jcN78434 is \java\lang\Exception)) {
-                $e = $jcN78434;
+        } catch (\Throwable $jxN78641) {
+            $jcN78641 = \JR::caught($jxN78641);
+            if (($jcN78641 is \java\lang\Exception)) {
+                $e = $jcN78641;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN78434;
+                throw $jxN78641;
             }
         }
     }
@@ -124,15 +124,15 @@ class UserEntity extends \org\allbinary\logic\communication\sql\AbSqlBean implem
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'deleteWhere');
             }
-        } catch (\Throwable $jxN80889) {
-            $jcN80889 = \JR::caught($jxN80889);
-            if (($jcN80889 is \java\lang\Exception)) {
-                $e = $jcN80889;
+        } catch (\Throwable $jxN81096) {
+            $jcN81096 = \JR::caught($jxN81096);
+            if (($jcN81096 is \java\lang\Exception)) {
+                $e = $jcN81096;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'deleteWhere', $e);
             }
             } else {
-                throw $jxN80889;
+                throw $jxN81096;
             }
         }
     }
@@ -175,16 +175,16 @@ class UserEntity extends \org\allbinary\logic\communication\sql\AbSqlBean implem
                 }
                 return \org\allbinary\globals\GLOBALS2::$LOGINFAILED;
             }
-        } catch (\Throwable $jxN81264) {
-            $jcN81264 = \JR::caught($jxN81264);
-            if (($jcN81264 is \java\lang\Exception)) {
-                $e = $jcN81264;
+        } catch (\Throwable $jxN81471) {
+            $jcN81471 = \JR::caught($jxN81471);
+            if (($jcN81471 is \java\lang\Exception)) {
+                $e = $jcN81471;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'login', $e);
             }
             return 'Error';
             } else {
-                throw $jxN81264;
+                throw $jxN81471;
             }
         }
     }

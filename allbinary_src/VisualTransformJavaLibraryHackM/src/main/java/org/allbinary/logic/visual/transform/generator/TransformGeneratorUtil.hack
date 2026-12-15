@@ -41,16 +41,16 @@ class TransformGeneratorUtil extends \java\lang\Object_ {
                 $httpTransformInfoInterface->getPropertiesHashMap_0()->put_2($inputOutputTypeData->NAME, $inputOutputTypeData->DEFAULT_FRAGMENT);
             }
             (new \org\allbinary\logic\visual\transform\info\objectConfig\generator\StoreFileGenerator())->jinit_StoreFileGenerator_1($componentInterface->getTransformInfoInterface_0())->process_1($result);
-        } catch (\Throwable $jxN70873) {
-            $jcN70873 = \JR::caught($jxN70873);
-            if (($jcN70873 is \java\lang\Exception)) {
-                $e = $jcN70873;
+        } catch (\Throwable $jxN71021) {
+            $jcN71021 = \JR::caught($jxN71021);
+            if (($jcN71021 is \java\lang\Exception)) {
+                $e = $jcN71021;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate a view', $this, 'generate()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70873;
+                throw $jxN71021;
             }
         }
     }
@@ -58,10 +58,10 @@ class TransformGeneratorUtil extends \java\lang\Object_ {
         $this->generate_3($abeClientInformation, $transformInfoDomNode->getTransformInfoInterface_0(), $ownerTransformInfoInterface);
     }
     public function generate_3(dynamic $a1, dynamic $a2, dynamic $a3): void {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'TransformInfoInterface') && \JR::isA($a3, 'TransformInfoInterface')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'TransformInfoInterface') || $a2 === null) && (\JR::isA($a3, 'TransformInfoInterface') || $a3 === null)) {
             $this->generate_3_AbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface($a1, $a2, $a3); return;
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'TransformInfoDomNode') && \JR::isA($a3, 'TransformInfoInterface')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'TransformInfoDomNode') || $a2 === null) && (\JR::isA($a3, 'TransformInfoInterface') || $a3 === null)) {
             $this->generate_3_AbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface($a1, $a2, $a3); return;
         }
         $this->generate_3_AbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface($a1, $a2, $a3); return;

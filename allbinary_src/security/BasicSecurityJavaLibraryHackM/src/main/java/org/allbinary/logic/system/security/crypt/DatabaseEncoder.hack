@@ -31,15 +31,15 @@ class DatabaseEncoder extends \java\lang\Object_ {
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN67856) {
-            $jcN67856 = \JR::caught($jxN67856);
-            if (($jcN67856 is \java\lang\Exception)) {
-                $e = $jcN67856;
+        } catch (\Throwable $jxN69066) {
+            $jcN69066 = \JR::caught($jxN69066);
+            if (($jcN69066 is \java\lang\Exception)) {
+                $e = $jcN69066;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, 'DatabaseEncoder', 'decode', $e);
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             } else {
-                throw $jxN67856;
+                throw $jxN69066;
             }
         }
     }
@@ -56,15 +56,15 @@ class DatabaseEncoder extends \java\lang\Object_ {
                 $decode->a[$index] = \java\lang\Byte::parseByte_1($byteOfData);
             }
             return $decode;
-        } catch (\Throwable $jxN68441) {
-            $jcN68441 = \JR::caught($jxN68441);
-            if (($jcN68441 is \java\lang\Exception)) {
-                $e = $jcN68441;
+        } catch (\Throwable $jxN69651) {
+            $jcN69651 = \JR::caught($jxN69651);
+            if (($jcN69651 is \java\lang\Exception)) {
+                $e = $jcN69651;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putSE_4($commonStrings->EXCEPTION, 'DatabaseEncoder', 'decode', $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY;
             } else {
-                throw $jxN68441;
+                throw $jxN69651;
             }
         }
     }

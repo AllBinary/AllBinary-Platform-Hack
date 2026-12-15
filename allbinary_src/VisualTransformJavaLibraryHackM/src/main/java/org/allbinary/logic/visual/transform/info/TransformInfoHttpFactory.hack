@@ -33,17 +33,17 @@ class TransformInfoHttpFactory extends \java\lang\Object_ {
             } else {
                 return (new \org\allbinary\logic\visual\transform\info\TransformInfoHttpContext())->jinit_TransformInfoHttpContext_2($propertiesHashMap, $pageContext);
             }
-        } catch (\Throwable $jxN71637) {
-            $jcN71637 = \JR::caught($jxN71637);
-            if (($jcN71637 is \java\lang\Exception)) {
-                $e = $jcN71637;
+        } catch (\Throwable $jxN71787) {
+            $jcN71787 = \JR::caught($jxN71787);
+            if (($jcN71787 is \java\lang\Exception)) {
+                $e = $jcN71787;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, 'TransformInfoFactory', $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71637;
+                throw $jxN71787;
             }
         }
     }

@@ -71,10 +71,10 @@ class TransformInfoHttpStore extends \org\allbinary\logic\visual\transform\info\
         return parent::getStoreName_0();
     }
     public function jinit_TransformInfoHttpStore_3(dynamic $a1, dynamic $a2, dynamic $a3): this {
-        if (\JR::isA($a1, 'HashMap') && \JR::isA($a2, 'HashMap') && \JR::isA($a3, 'PageContext')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null) && (\JR::isA($a3, 'PageContext') || $a3 === null)) {
             return $this->jinit_TransformInfoHttpStore_3_HashMap_HashMap_PageContext($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'StoreFrontInterface') && \JR::isA($a2, 'HashMap') && \JR::isA($a3, 'PageContext')) {
+        if ((\JR::isA($a1, 'StoreFrontInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null) && (\JR::isA($a3, 'PageContext') || $a3 === null)) {
             return $this->jinit_TransformInfoHttpStore_3_StoreFrontInterface_HashMap_PageContext($a1, $a2, $a3);
         }
         return $this->jinit_TransformInfoHttpStore_3_HashMap_HashMap_PageContext($a1, $a2, $a3);

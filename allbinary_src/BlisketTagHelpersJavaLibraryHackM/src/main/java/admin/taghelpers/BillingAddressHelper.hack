@@ -46,17 +46,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN90576) {
-            $jcN90576 = \JR::caught($jxN90576);
-            if (($jcN90576 is \java\lang\Exception)) {
-                $e = $jcN90576;
+        } catch (\Throwable $jxN91701) {
+            $jcN91701 = \JR::caught($jxN91701);
+            if (($jcN91701 is \java\lang\Exception)) {
+                $e = $jcN91701;
             $error = 'Failed to drop Admin table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN90576;
+                throw $jxN91701;
             }
         }
     }
@@ -67,17 +67,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN91028) {
-            $jcN91028 = \JR::caught($jxN91028);
-            if (($jcN91028 is \java\lang\Exception)) {
-                $e = $jcN91028;
+        } catch (\Throwable $jxN92153) {
+            $jcN92153 = \JR::caught($jxN92153);
+            if (($jcN92153 is \java\lang\Exception)) {
+                $e = $jcN92153;
             $error = 'Failed to create user table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN91028;
+                throw $jxN92153;
             }
         }
     }
@@ -90,17 +90,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN91450) {
-            $jcN91450 = \JR::caught($jxN91450);
-            if (($jcN91450 is \java\lang\Exception)) {
-                $e = $jcN91450;
+        } catch (\Throwable $jxN92575) {
+            $jcN92575 = \JR::caught($jxN92575);
+            if (($jcN92575 is \java\lang\Exception)) {
+                $e = $jcN92575;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN91450;
+                throw $jxN92575;
             }
         }
     }
@@ -112,17 +112,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN91994) {
-            $jcN91994 = \JR::caught($jxN91994);
-            if (($jcN91994 is \java\lang\Exception)) {
-                $e = $jcN91994;
+        } catch (\Throwable $jxN93119) {
+            $jcN93119 = \JR::caught($jxN93119);
+            if (($jcN93119 is \java\lang\Exception)) {
+                $e = $jcN93119;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN91994;
+                throw $jxN93119;
             }
         }
     }
@@ -134,17 +134,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'add()');
             }
             return $success;
-        } catch (\Throwable $jxN92485) {
-            $jcN92485 = \JR::caught($jxN92485);
-            if (($jcN92485 is \java\lang\Exception)) {
-                $e = $jcN92485;
+        } catch (\Throwable $jxN93610) {
+            $jcN93610 = \JR::caught($jxN93610);
+            if (($jcN93610 is \java\lang\Exception)) {
+                $e = $jcN93610;
             $error = 'Failed to add Billing Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'add()', $e);
             }
             return $error;
             } else {
-                throw $jxN92485;
+                throw $jxN93610;
             }
         }
     }
@@ -156,17 +156,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3('Successfull update of a user Billing Address table', $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN92941) {
-            $jcN92941 = \JR::caught($jxN92941);
-            if (($jcN92941 is \java\lang\Exception)) {
-                $e = $jcN92941;
+        } catch (\Throwable $jxN94066) {
+            $jcN94066 = \JR::caught($jxN94066);
+            if (($jcN94066 is \java\lang\Exception)) {
+                $e = $jcN94066;
             $error = 'Failed update of a User Billing Address Table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN92941;
+                throw $jxN94066;
             }
         }
     }
@@ -180,17 +180,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 return 'No Shipping Address';
             }
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
-        } catch (\Throwable $jxN93393) {
-            $jcN93393 = \JR::caught($jxN93393);
-            if (($jcN93393 is \java\lang\Exception)) {
-                $e = $jcN93393;
+        } catch (\Throwable $jxN94518) {
+            $jcN94518 = \JR::caught($jxN94518);
+            if (($jcN94518 is \java\lang\Exception)) {
+                $e = $jcN94518;
             $error = 'Failed to Set Billing address to Shipping Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setToShippingAddress()', $e);
             }
             return $error;
             } else {
-                throw $jxN93393;
+                throw $jxN94518;
             }
         }
     }
@@ -202,17 +202,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN93878) {
-            $jcN93878 = \JR::caught($jxN93878);
-            if (($jcN93878 is \java\lang\Exception)) {
-                $e = $jcN93878;
+        } catch (\Throwable $jxN95003) {
+            $jcN95003 = \JR::caught($jxN95003);
+            if (($jcN95003 is \java\lang\Exception)) {
+                $e = $jcN95003;
             $error = 'Failed to remove Billing Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN93878;
+                throw $jxN95003;
             }
         }
     }
@@ -224,17 +224,17 @@ class BillingAddressHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'set()');
             }
             return $success;
-        } catch (\Throwable $jxN94357) {
-            $jcN94357 = \JR::caught($jxN94357);
-            if (($jcN94357 is \java\lang\Exception)) {
-                $e = $jcN94357;
+        } catch (\Throwable $jxN95482) {
+            $jcN95482 = \JR::caught($jxN95482);
+            if (($jcN95482 is \java\lang\Exception)) {
+                $e = $jcN95482;
             $error = 'Failed to set billing Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'set()', $e);
             }
             return $error;
             } else {
-                throw $jxN94357;
+                throw $jxN95482;
             }
         }
     }

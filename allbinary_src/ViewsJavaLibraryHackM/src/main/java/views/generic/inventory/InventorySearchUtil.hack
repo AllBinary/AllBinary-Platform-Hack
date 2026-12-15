@@ -178,16 +178,16 @@ class InventorySearchUtil extends \java\lang\Object_ {
             } else {
                 return null;
             }
-        } catch (\Throwable $jxN78952) {
-            $jcN78952 = \JR::caught($jxN78952);
-            if (($jcN78952 is \java\lang\Exception)) {
-                $e = $jcN78952;
+        } catch (\Throwable $jxN80192) {
+            $jcN80192 = \JR::caught($jxN80192);
+            if (($jcN80192 is \java\lang\Exception)) {
+                $e = $jcN80192;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRODUCTSEARCHLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'search', $e);
             }
             return null;
             } else {
-                throw $jxN78952;
+                throw $jxN80192;
             }
         }
     }

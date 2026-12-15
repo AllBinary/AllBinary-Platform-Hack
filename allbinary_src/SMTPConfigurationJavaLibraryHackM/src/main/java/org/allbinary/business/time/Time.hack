@@ -40,7 +40,7 @@ class Time extends \java\lang\Object_ {
         if (\JR::isInt($a1)) {
             return $this->jinit_Time_1_long(\JR::asInt($a1));
         }
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->jinit_Time_1_String(\JR::dyn($a1));
         }
         return $this->jinit_Time_1_long(\JR::asInt($a1));

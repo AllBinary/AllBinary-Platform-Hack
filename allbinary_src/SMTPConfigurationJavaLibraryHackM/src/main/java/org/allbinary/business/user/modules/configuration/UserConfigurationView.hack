@@ -52,10 +52,10 @@ class UserConfigurationView extends \java\lang\Object_ implements \org\allbinary
         return $node;
     }
     public function jinit_UserConfigurationView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_UserConfigurationView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'UserConfigurationInterface')) {
+        if ((\JR::isA($a1, 'UserConfigurationInterface') || $a1 === null)) {
             return $this->jinit_UserConfigurationView_1_UserConfigurationInterface($a1);
         }
         return $this->jinit_UserConfigurationView_1_Node($a1);

@@ -58,15 +58,15 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
             $this->width = $font->stringWidth_1($this->string);
             $this->processor->process_0();
             $this->processor = \org\allbinary\canvas\Processor::getInstance_0();
-        } catch (\Throwable $jxN73969) {
-            $jcN73969 = \JR::caught($jxN73969);
-            if (($jcN73969 is \java\lang\Exception)) {
-                $e = $jcN73969;
+        } catch (\Throwable $jxN74038) {
+            $jcN74038 = \JR::caught($jxN74038);
+            if (($jcN74038 is \java\lang\Exception)) {
+                $e = $jcN74038;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->UPDATE, $e);
             } else {
-                throw $jxN73969;
+                throw $jxN74038;
             }
         }
     }

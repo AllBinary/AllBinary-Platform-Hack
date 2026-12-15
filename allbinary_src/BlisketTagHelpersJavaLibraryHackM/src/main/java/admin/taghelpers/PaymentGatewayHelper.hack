@@ -26,16 +26,16 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
             $this->weblisketSession = (new \org\allbinary\logic\communication\http\request\session\WeblisketSession())->jinit_WeblisketSession_2($hashMap, $pageContext);
             $this->httpServletRequest = $pageContext->getRequest_0();
             $this->portion = (new \org\allbinary\business\installer\Portion())->jinit_Portion_1($hashMap);
-        } catch (\Throwable $jxN71304) {
-            $jcN71304 = \JR::caught($jxN71304);
-            if (($jcN71304 is \java\lang\Exception)) {
-                $e = $jcN71304;
+        } catch (\Throwable $jxN71351) {
+            $jcN71351 = \JR::caught($jxN71351);
+            if (($jcN71351 is \java\lang\Exception)) {
+                $e = $jcN71351;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71304;
+                throw $jxN71351;
             }
         }
         return $this;
@@ -50,17 +50,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return (\JR::s($success) . '<br/>');
-        } catch (\Throwable $jxN71708) {
-            $jcN71708 = \JR::caught($jxN71708);
-            if (($jcN71708 is \java\lang\Exception)) {
-                $e = $jcN71708;
+        } catch (\Throwable $jxN71755) {
+            $jcN71755 = \JR::caught($jxN71755);
+            if (($jcN71755 is \java\lang\Exception)) {
+                $e = $jcN71755;
             $error = 'Failed to add';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'add()', $e);
             }
             return ((((\JR::s($error) . '<br>') . 'Exception: ') . \JR::str($e)) . '<br>');
             } else {
-                throw $jxN71708;
+                throw $jxN71755;
             }
         }
     }
@@ -82,17 +82,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return (\JR::s($success) . '<br/>');
-        } catch (\Throwable $jxN72283) {
-            $jcN72283 = \JR::caught($jxN72283);
-            if (($jcN72283 is \java\lang\Exception)) {
-                $e = $jcN72283;
+        } catch (\Throwable $jxN72330) {
+            $jcN72330 = \JR::caught($jxN72330);
+            if (($jcN72330 is \java\lang\Exception)) {
+                $e = $jcN72330;
             $error = 'Failed to update payment gateway information';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return ((((\JR::s($error) . '<br/>') . 'Exception: ') . \JR::str($e)) . '<br/>');
             } else {
-                throw $jxN72283;
+                throw $jxN72330;
             }
         }
     }
@@ -113,17 +113,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return (\JR::s($success) . '<br/>');
-        } catch (\Throwable $jxN73155) {
-            $jcN73155 = \JR::caught($jxN73155);
-            if (($jcN73155 is \java\lang\Exception)) {
-                $e = $jcN73155;
+        } catch (\Throwable $jxN73202) {
+            $jcN73202 = \JR::caught($jxN73202);
+            if (($jcN73202 is \java\lang\Exception)) {
+                $e = $jcN73202;
             $error = 'Failed to remove payment gateway from table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'remove()', $e);
             }
             return ((((\JR::s($error) . '<br/>') . 'Exception: ') . \JR::str($e)) . '<br>');
             } else {
-                throw $jxN73155;
+                throw $jxN73202;
             }
         }
     }
@@ -134,17 +134,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN74018) {
-            $jcN74018 = \JR::caught($jxN74018);
-            if (($jcN74018 is \java\lang\Exception)) {
-                $e = $jcN74018;
+        } catch (\Throwable $jxN74065) {
+            $jcN74065 = \JR::caught($jxN74065);
+            if (($jcN74065 is \java\lang\Exception)) {
+                $e = $jcN74065;
             $error = 'Failed to drop payment transaction result table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN74018;
+                throw $jxN74065;
             }
         }
     }
@@ -155,17 +155,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN74452) {
-            $jcN74452 = \JR::caught($jxN74452);
-            if (($jcN74452 is \java\lang\Exception)) {
-                $e = $jcN74452;
+        } catch (\Throwable $jxN74499) {
+            $jcN74499 = \JR::caught($jxN74499);
+            if (($jcN74499 is \java\lang\Exception)) {
+                $e = $jcN74499;
             $error = 'Failed to create payment transaction result table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN74452;
+                throw $jxN74499;
             }
         }
     }
@@ -177,17 +177,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN74856) {
-            $jcN74856 = \JR::caught($jxN74856);
-            if (($jcN74856 is \java\lang\Exception)) {
-                $e = $jcN74856;
+        } catch (\Throwable $jxN74903) {
+            $jcN74903 = \JR::caught($jxN74903);
+            if (($jcN74903 is \java\lang\Exception)) {
+                $e = $jcN74903;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN74856;
+                throw $jxN74903;
             }
         }
     }
@@ -199,17 +199,17 @@ class PaymentGatewayHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN75335) {
-            $jcN75335 = \JR::caught($jxN75335);
-            if (($jcN75335 is \java\lang\Exception)) {
-                $e = $jcN75335;
+        } catch (\Throwable $jxN75382) {
+            $jcN75382 = \JR::caught($jxN75382);
+            if (($jcN75382 is \java\lang\Exception)) {
+                $e = $jcN75382;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN75335;
+                throw $jxN75382;
             }
         }
     }

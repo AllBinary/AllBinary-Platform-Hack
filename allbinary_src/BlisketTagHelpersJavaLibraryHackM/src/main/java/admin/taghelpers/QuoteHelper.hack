@@ -92,16 +92,16 @@ class QuoteHelper extends \admin\taghelpers\BasicTable {
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('No Quote Request'));
             }
-        } catch (\Throwable $jxN79246) {
-            $jcN79246 = \JR::caught($jxN79246);
-            if (($jcN79246 is \java\lang\Exception)) {
-                $e = $jcN79246;
+        } catch (\Throwable $jxN79452) {
+            $jcN79452 = \JR::caught($jxN79452);
+            if (($jcN79452 is \java\lang\Exception)) {
+                $e = $jcN79452;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'email', $e);
             }
             return 'Thank You For Your Business.<p>';
             } else {
-                throw $jxN79246;
+                throw $jxN79452;
             }
         }
     }
@@ -112,17 +112,17 @@ class QuoteHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN80093) {
-            $jcN80093 = \JR::caught($jxN80093);
-            if (($jcN80093 is \java\lang\Exception)) {
-                $e = $jcN80093;
+        } catch (\Throwable $jxN80299) {
+            $jcN80299 = \JR::caught($jxN80299);
+            if (($jcN80299 is \java\lang\Exception)) {
+                $e = $jcN80299;
             $error = 'Failed to drop QuoteRequest table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN80093;
+                throw $jxN80299;
             }
         }
     }
@@ -133,17 +133,17 @@ class QuoteHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN80535) {
-            $jcN80535 = \JR::caught($jxN80535);
-            if (($jcN80535 is \java\lang\Exception)) {
-                $e = $jcN80535;
+        } catch (\Throwable $jxN80741) {
+            $jcN80741 = \JR::caught($jxN80741);
+            if (($jcN80741 is \java\lang\Exception)) {
+                $e = $jcN80741;
             $error = 'Failed to create new QuoteRequest table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN80535;
+                throw $jxN80741;
             }
         }
     }
@@ -155,17 +155,17 @@ class QuoteHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN80947) {
-            $jcN80947 = \JR::caught($jxN80947);
-            if (($jcN80947 is \java\lang\Exception)) {
-                $e = $jcN80947;
+        } catch (\Throwable $jxN81153) {
+            $jcN81153 = \JR::caught($jxN81153);
+            if (($jcN81153 is \java\lang\Exception)) {
+                $e = $jcN81153;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN80947;
+                throw $jxN81153;
             }
         }
     }
@@ -177,17 +177,17 @@ class QuoteHelper extends \admin\taghelpers\BasicTable {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN81431) {
-            $jcN81431 = \JR::caught($jxN81431);
-            if (($jcN81431 is \java\lang\Exception)) {
-                $e = $jcN81431;
+        } catch (\Throwable $jxN81637) {
+            $jcN81637 = \JR::caught($jxN81637);
+            if (($jcN81637 is \java\lang\Exception)) {
+                $e = $jcN81637;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN81431;
+                throw $jxN81637;
             }
         }
     }

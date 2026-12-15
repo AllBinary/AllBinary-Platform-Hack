@@ -49,16 +49,16 @@ class CustomUriResolver extends \java\lang\Object_ implements \javax\xml\transfo
                 $stringBuffer->append_1($this->basicURIResolver->getExtension_0());
             }
             return (new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1((new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2(\org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->UNCRYPTED_EXTENSION, \org\allbinary\logic\visual\transform\info\template\TransformInfoTemplateData::getInstance_0()->ENCRYPTED_EXTENSION)->getInputStream_1($fileAbPath));
-        } catch (\Throwable $jxN69781) {
-            $jcN69781 = \JR::caught($jxN69781);
-            if (($jcN69781 is \javax\xml\transform\TransformerException)) {
-                $e = $jcN69781;
+        } catch (\Throwable $jxN69849) {
+            $jcN69849 = \JR::caught($jxN69849);
+            if (($jcN69849 is \javax\xml\transform\TransformerException)) {
+                $e = $jcN69849;
             throw \JR::t($e);
-            } else if (($jcN69781 is \java\lang\Exception)) {
-                $e = $jcN69781;
+            } else if (($jcN69849 is \java\lang\Exception)) {
+                $e = $jcN69849;
             throw \JR::t((new \javax\xml\transform\TransformerException())->jinit_TransformerException_1($e));
             } else {
-                throw $jxN69781;
+                throw $jxN69849;
             }
         }
     }

@@ -40,14 +40,14 @@ class DateRangeOrderHistoryTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN69295) {
-            $jcN69295 = \JR::caught($jxN69295);
-            if (($jcN69295 is \java\lang\Exception)) {
-                $e = $jcN69295;
+        } catch (\Throwable $jxN69326) {
+            $jcN69326 = \JR::caught($jxN69326);
+            if (($jcN69326 is \java\lang\Exception)) {
+                $e = $jcN69326;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN69295;
+                throw $jxN69326;
             }
         }
     }

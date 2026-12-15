@@ -29,16 +29,16 @@ class NewThemeValidationView extends \views\business\context\modules\storefront\
         try {
             \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this->styleValidationInterface);
             return true;
-        } catch (\Throwable $jxN70669) {
-            $jcN70669 = \JR::caught($jxN70669);
-            if (($jcN70669 is \java\lang\Exception)) {
-                $e = $jcN70669;
+        } catch (\Throwable $jxN71847) {
+            $jcN71847 = \JR::caught($jxN71847);
+            if (($jcN71847 is \java\lang\Exception)) {
+                $e = $jcN71847;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70669;
+                throw $jxN71847;
             }
         }
     }
@@ -47,16 +47,16 @@ class NewThemeValidationView extends \views\business\context\modules\storefront\
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->styleValidationInterface->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70977) {
-            $jcN70977 = \JR::caught($jxN70977);
-            if (($jcN70977 is \java\lang\Exception)) {
-                $e = $jcN70977;
+        } catch (\Throwable $jxN72155) {
+            $jcN72155 = \JR::caught($jxN72155);
+            if (($jcN72155 is \java\lang\Exception)) {
+                $e = $jcN72155;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70977;
+                throw $jxN72155;
             }
         }
     }

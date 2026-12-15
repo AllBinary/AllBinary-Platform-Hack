@@ -50,10 +50,10 @@ class TransformInfoObjectFactory extends \java\lang\Object_ {
                 }
             }
             return $anyType;
-        } catch (\Throwable $jxN70150) {
-            $jcN70150 = \JR::caught($jxN70150);
-            if (($jcN70150 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70150;
+        } catch (\Throwable $jxN70294) {
+            $jcN70294 = \JR::caught($jxN70294);
+            if (($jcN70294 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70294;
             $error = 'Failed To Get Instance: ';
             if (($transformInfoInterface !== null)) {
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
@@ -63,8 +63,8 @@ class TransformInfoObjectFactory extends \java\lang\Object_ {
                 $this->logUtil->put_4($error, $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
-            } else if (($jcN70150 is \java\lang\Exception)) {
-                $e = $jcN70150;
+            } else if (($jcN70294 is \java\lang\Exception)) {
+                $e = $jcN70294;
             $error = 'Failed To Get Instance: ';
             if (($transformInfoInterface !== null)) {
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
@@ -75,7 +75,7 @@ class TransformInfoObjectFactory extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70150;
+                throw $jxN70294;
             }
         }
     }

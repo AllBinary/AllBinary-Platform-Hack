@@ -59,13 +59,13 @@ class RTSPlayerGameInput extends \org\allbinary\game\input\PlayerGameInput {
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'onDisplayChangeEvent');
             $this->getRTSLayerInfoPaintable_0()->update_0();
-        } catch (\Throwable $jxN96381) {
-            $jcN96381 = \JR::caught($jxN96381);
-            if (($jcN96381 is \java\lang\Exception)) {
-                $e = $jcN96381;
+        } catch (\Throwable $jxN96772) {
+            $jcN96772 = \JR::caught($jxN96772);
+            if (($jcN96772 is \java\lang\Exception)) {
+                $e = $jcN96772;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onDisplayChangeEvent', $e);
             } else {
-                throw $jxN96381;
+                throw $jxN96772;
             }
         }
     }
@@ -109,13 +109,13 @@ class RTSPlayerGameInput extends \org\allbinary\game\input\PlayerGameInput {
             } else {
                 $this->update_0();
             }
-        } catch (\Throwable $jxN97614) {
-            $jcN97614 = \JR::caught($jxN97614);
-            if (($jcN97614 is \java\lang\Exception)) {
-                $e = $jcN97614;
+        } catch (\Throwable $jxN98005) {
+            $jcN98005 = \JR::caught($jxN98005);
+            if (($jcN98005 is \java\lang\Exception)) {
+                $e = $jcN98005;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->PROCESS_INPUT, $e);
             } else {
-                throw $jxN97614;
+                throw $jxN98005;
             }
         }
     }

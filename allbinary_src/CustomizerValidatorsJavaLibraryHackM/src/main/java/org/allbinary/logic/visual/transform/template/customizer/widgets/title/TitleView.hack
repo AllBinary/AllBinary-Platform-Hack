@@ -71,10 +71,10 @@ class TitleView extends \java\lang\Object_ implements \org\allbinary\data\tree\d
         return \org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\logic\visual\transform\template\customizer\widgets\title\TitleData::getInstance_0()->NAME, $hashMap);
     }
     public function jinit_TitleView_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_TitleView_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_TitleView_1_HashMap($a1);
         }
         return $this->jinit_TitleView_1_Node($a1);

@@ -43,13 +43,13 @@ class RemoteHighScoresSubmissionProcessor extends \java\lang\Object_ implements 
                 $resultHashtable = (new \org\allbinary\game\score\remote\XmlRpcRemoteHighScoresClient())->jinit_XmlRpcRemoteHighScoresClient_3($abeClientInformation, 'highscoresubmissionservicessl.php', 'HighScoreSubmissionService.process')->get_2($hashtable, $this->noCrypt);
                 $remoteHighScores->update_1($resultHashtable);
             }
-        } catch (\Throwable $jxN71000) {
-            $jcN71000 = \JR::caught($jxN71000);
-            if (($jcN71000 is \java\lang\Exception)) {
-                $e = $jcN71000;
+        } catch (\Throwable $jxN71098) {
+            $jcN71098 = \JR::caught($jxN71098);
+            if (($jcN71098 is \java\lang\Exception)) {
+                $e = $jcN71098;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN71000;
+                throw $jxN71098;
             }
         }
     }

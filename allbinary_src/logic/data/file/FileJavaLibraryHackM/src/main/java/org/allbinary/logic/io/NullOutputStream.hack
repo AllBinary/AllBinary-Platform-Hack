@@ -35,7 +35,7 @@ class NullOutputStream extends \java\io\OutputStream {
         if (\JR::isInt($a1)) {
             $this->write_1_int(\JR::asInt($a1)); return;
         }
-        if (\JR::isArr($a1)) {
+        if ((\JR::isArr($a1) || $a1 === null)) {
             $this->write_1_byteA(\JR::dyn($a1)); return;
         }
         $this->write_1_int(\JR::asInt($a1)); return;

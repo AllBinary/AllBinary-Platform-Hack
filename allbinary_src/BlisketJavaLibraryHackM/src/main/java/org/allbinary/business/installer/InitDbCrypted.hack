@@ -73,14 +73,14 @@ class InitDbCrypted extends \org\allbinary\logic\communication\sql\AbDatabaseMan
             }
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->METHOD_ADD_USERS);
             return true;
-        } catch (\Throwable $jxN76053) {
-            $jcN76053 = \JR::caught($jxN76053);
-            if (($jcN76053 is \java\lang\Exception)) {
-                $e = $jcN76053;
+        } catch (\Throwable $jxN76287) {
+            $jcN76287 = \JR::caught($jxN76287);
+            if (($jcN76287 is \java\lang\Exception)) {
+                $e = $jcN76287;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->METHOD_ADD_USERS, $e);
             return true;
             } else {
-                throw $jxN76053;
+                throw $jxN76287;
             }
         }
     }
@@ -122,14 +122,14 @@ class InitDbCrypted extends \org\allbinary\logic\communication\sql\AbDatabaseMan
             $idOutData = \org\allbinary\logic\io\DataOutputStreamFactory::getInstance_0()->getInstanceForAbFile_1($file);
             $idOutData->writeBytes_1(\JV::toString_0($this->sqlCommandLog));
             return true;
-        } catch (\Throwable $jxN77895) {
-            $jcN77895 = \JR::caught($jxN77895);
-            if (($jcN77895 is \java\lang\Exception)) {
-                $e = $jcN77895;
+        } catch (\Throwable $jxN78129) {
+            $jcN78129 = \JR::caught($jxN78129);
+            if (($jcN78129 is \java\lang\Exception)) {
+                $e = $jcN78129;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->METHOD_ADD_DATABASES, $e);
             return true;
             } else {
-                throw $jxN77895;
+                throw $jxN78129;
             }
         }
     }
@@ -155,14 +155,14 @@ class InitDbCrypted extends \org\allbinary\logic\communication\sql\AbDatabaseMan
             $stringBuffer->append_1(\org\allbinary\data\tables\transform\info\TransformInfoEntityBuilder::getInstance_0()->createTable_0());
             $this->logUtil->putF_3((\JR::str($this->ADD_TABLES_RESULTS_LABEL) . \JR::s($stringBuffer->toString_0())), $this, $this->METHOD_ADD_TABLES);
             return true;
-        } catch (\Throwable $jxN79327) {
-            $jcN79327 = \JR::caught($jxN79327);
-            if (($jcN79327 is \java\lang\Exception)) {
-                $e = $jcN79327;
+        } catch (\Throwable $jxN79561) {
+            $jcN79561 = \JR::caught($jxN79561);
+            if (($jcN79561 is \java\lang\Exception)) {
+                $e = $jcN79561;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->METHOD_ADD_TABLES, $e);
             return false;
             } else {
-                throw $jxN79327;
+                throw $jxN79561;
             }
         }
     }

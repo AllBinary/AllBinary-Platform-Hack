@@ -29,17 +29,17 @@ class WorkFlowEntityFactory extends \java\lang\Object_ {
     public function create2_0(): dynamic {
         try {
             return (new \org\allbinary\data\tables\workflow\WorkFlowEntity())->jinit_WorkFlowEntity_0();
-        } catch (\Throwable $jxN71169) {
-            $jcN71169 = \JR::caught($jxN71169);
-            if (($jcN71169 is \java\lang\Exception)) {
-                $e = $jcN71169;
+        } catch (\Throwable $jxN71219) {
+            $jcN71219 = \JR::caught($jxN71219);
+            if (($jcN71219 is \java\lang\Exception)) {
+                $e = $jcN71219;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71169;
+                throw $jxN71219;
             }
         }
     }

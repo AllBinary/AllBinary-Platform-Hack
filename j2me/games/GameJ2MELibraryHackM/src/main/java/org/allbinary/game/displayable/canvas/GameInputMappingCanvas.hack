@@ -79,13 +79,13 @@ class GameInputMappingCanvas extends \org\allbinary\game\displayable\canvas\Game
             $gameKey = $this->inputToGameKeyMapping->getInstanceForCanvas_2($this, $keyCode);
             $input = $this->inputFactory->getInstanceById_1($keyCode);
             $this->processInputMapping_2($gameKey, $input);
-        } catch (\Throwable $jxN85300) {
-            $jcN85300 = \JR::caught($jxN85300);
-            if (($jcN85300 is \java\lang\Exception)) {
-                $e = $jcN85300;
+        } catch (\Throwable $jxN85555) {
+            $jcN85555 = \JR::caught($jxN85555);
+            if (($jcN85555 is \java\lang\Exception)) {
+                $e = $jcN85555;
             $this->logUtil->put_4('Key Event Error', $this, $this->gameInputStrings->ADD_KEY_EVENT, $e);
             } else {
-                throw $jxN85300;
+                throw $jxN85555;
             }
         }
     }

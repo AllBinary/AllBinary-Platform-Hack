@@ -49,10 +49,10 @@ class GraphicItemFactory extends \java\lang\Object_ {
         return $graphicItemHashMap;
     }
     public function getInstance_1(dynamic $a1): dynamic {
-        if (\JR::isStr($a1)) {
+        if ((\JR::isStr($a1) || $a1 === null)) {
             return $this->getInstance_1_String($a1);
         }
-        if (\JR::isA($a1, 'BasicArrayList')) {
+        if ((\JR::isA($a1, 'BasicArrayList') || $a1 === null)) {
             return $this->getInstance_1_BasicArrayList($a1);
         }
         return $this->getInstance_1_String($a1);

@@ -51,13 +51,13 @@ class BasicPersitance extends \java\lang\Object_ {
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->persistanceStrings->DELETING_WITH_ID)->appendint_1($deleteId)->toString_0(), $this, $this->commonStrings->delete);
             $recordStore = \javax\microedition\rms\RecordStore::openRecordStore_2($this->getRecordId_1($abeClientInformation), true);
             $recordStore->deleteRecord_1($deleteId);
-        } catch (\Throwable $jxN69826) {
-            $jcN69826 = \JR::caught($jxN69826);
-            if (($jcN69826 is \java\lang\Exception)) {
-                $e = $jcN69826;
+        } catch (\Throwable $jxN69857) {
+            $jcN69857 = \JR::caught($jxN69857);
+            if (($jcN69857 is \java\lang\Exception)) {
+                $e = $jcN69857;
             throw \JR::t($e);
             } else {
-                throw $jxN69826;
+                throw $jxN69857;
             }
         } finally {
             if (($recordStore !== null)) {

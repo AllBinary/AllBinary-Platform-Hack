@@ -32,7 +32,7 @@ class JarUtil extends \java\lang\Object_ {
                     if ((!$entry->isDirectory_0())) {
                         $offset = 0;
                         $i = 0;
-                        while (((\JR::setL(inout $i, $jis->read_3($cache, $offset, \JR::i32(\JR::alen($cache) - $offset)))) != -1)) {
+                        while (((((int)\JR::setL(inout $i, (int)($jis->read_3($cache, $offset, \JR::i32(\JR::alen($cache) - $offset)))))) != -1)) {
                             $offset = \JR::i32($offset + $i);
                             if (($offset >= \JR::alen($cache))) {
                                 $newcache = \JR::newArray(\JR::i32(\JR::alen($cache) + 1024), 0);
@@ -48,14 +48,14 @@ class JarUtil extends \java\lang\Object_ {
                     break;
                 }
             }
-        } catch (\Throwable $jxN67101) {
-            $jcN67101 = \JR::caught($jxN67101);
-            if (($jcN67101 is \java\io\IOException)) {
-                $ex = $jcN67101;
+        } catch (\Throwable $jxN67114) {
+            $jcN67114 = \JR::caught($jxN67114);
+            if (($jcN67114 is \java\io\IOException)) {
+                $ex = $jcN67114;
             \java\lang\System::$err->println_1($ex);
             $ex->printStackTrace_0();
             } else {
-                throw $jxN67101;
+                throw $jxN67114;
             }
         }
     }

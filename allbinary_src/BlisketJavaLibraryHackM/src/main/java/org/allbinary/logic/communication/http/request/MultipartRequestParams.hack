@@ -59,22 +59,22 @@ class MultipartRequestParams extends \org\allbinary\logic\communication\http\req
                 $this->setSpecial_0();
                 $this->setMap_1($specialRequest);
             }
-        } catch (\Throwable $jxN78775) {
-            $jcN78775 = \JR::caught($jxN78775);
-            if (($jcN78775 is \org\apache\commons\fileupload\FileUploadBase_InvalidContentTypeException)) {
-                $e = $jcN78775;
+        } catch (\Throwable $jxN78956) {
+            $jcN78956 = \JR::caught($jxN78956);
+            if (($jcN78956 is \org\apache\commons\fileupload\FileUploadBase_InvalidContentTypeException)) {
+                $e = $jcN78956;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->HTTPREQUEST)) {
                 $this->logUtil->putF_3('Using Normal RequestParams', $this, 'processMultipartRequest()');
             }
             parent::setMap_1($request->getParameterMap_0());
-            } else if (($jcN78775 is \java\lang\Exception)) {
-                $e = $jcN78775;
+            } else if (($jcN78956 is \java\lang\Exception)) {
+                $e = $jcN78956;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->HTTPREQUESTERROR)) {
                 $this->logUtil->putF_3('Should Not Occur', $this, 'processMultipartRequest()');
             }
             parent::setMap_1($request->getParameterMap_0());
             } else {
-                throw $jxN78775;
+                throw $jxN78956;
             }
         }
     }
@@ -86,10 +86,10 @@ class MultipartRequestParams extends \org\allbinary\logic\communication\http\req
         }
     }
     public function jinit_MultipartRequestParams_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'HttpServletRequest')) {
+        if ((\JR::isA($a1, 'HttpServletRequest') || $a1 === null)) {
             return $this->jinit_MultipartRequestParams_1_HttpServletRequest($a1);
         }
-        if (\JR::isA($a1, 'PageContext')) {
+        if ((\JR::isA($a1, 'PageContext') || $a1 === null)) {
             return $this->jinit_MultipartRequestParams_1_PageContext($a1);
         }
         return $this->jinit_MultipartRequestParams_1_HttpServletRequest($a1);

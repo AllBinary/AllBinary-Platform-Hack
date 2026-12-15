@@ -44,13 +44,13 @@ class HighScoreRunnable extends \org\allbinary\thread\ARunnable {
             $stringMaker->delete_2(0, $stringMaker->length_0());
             $logUtil->putF_3($stringMaker->append_1('HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ')->appendlong_1($currentTimeMillis)->toString_0(), $this, $commonStrings->RUN);
             $highScoresCanvas->executeUpdate_0();
-        } catch (\Throwable $jxN78821) {
-            $jcN78821 = \JR::caught($jxN78821);
-            if (($jcN78821 is \java\lang\Exception)) {
-                $e = $jcN78821;
+        } catch (\Throwable $jxN79032) {
+            $jcN79032 = \JR::caught($jxN79032);
+            if (($jcN79032 is \java\lang\Exception)) {
+                $e = $jcN79032;
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN78821;
+                throw $jxN79032;
             }
         }
     }

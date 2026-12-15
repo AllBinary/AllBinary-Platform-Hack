@@ -29,20 +29,20 @@ class StoreFrontsTag extends \admin\tags\TableTag {
             $method = \JR::getClass($anyType)->getMethod_2('generateSelect', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN69807) {
-            $jcN69807 = \JR::caught($jxN69807);
-            if (($jcN69807 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69807;
+        } catch (\Throwable $jxN69860) {
+            $jcN69860 = \JR::caught($jxN69860);
+            if (($jcN69860 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69860;
             throw \JR::t($e);
-            } else if (($jcN69807 is \java\lang\Exception)) {
-                $e = $jcN69807;
+            } else if (($jcN69860 is \java\lang\Exception)) {
+                $e = $jcN69860;
             $error = 'Failed to generate storefronts select';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateSelect()', $e);
             }
             return $error;
             } else {
-                throw $jxN69807;
+                throw $jxN69860;
             }
         }
     }
@@ -52,20 +52,20 @@ class StoreFrontsTag extends \admin\tags\TableTag {
             $method = \JR::getClass($anyType)->getMethod_2('install', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70306) {
-            $jcN70306 = \JR::caught($jxN70306);
-            if (($jcN70306 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70306;
+        } catch (\Throwable $jxN70359) {
+            $jcN70359 = \JR::caught($jxN70359);
+            if (($jcN70359 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70359;
             throw \JR::t($e);
-            } else if (($jcN70306 is \java\lang\Exception)) {
-                $e = $jcN70306;
+            } else if (($jcN70359 is \java\lang\Exception)) {
+                $e = $jcN70359;
             $error = 'Failed to generate storefronts select';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateSelect()', $e);
             }
             return $error;
             } else {
-                throw $jxN70306;
+                throw $jxN70359;
             }
         }
     }
@@ -75,20 +75,20 @@ class StoreFrontsTag extends \admin\tags\TableTag {
             $method = \JR::getClass($anyType)->getMethod_2('sendStoreCreatedEmails', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70805) {
-            $jcN70805 = \JR::caught($jxN70805);
-            if (($jcN70805 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70805;
+        } catch (\Throwable $jxN70858) {
+            $jcN70858 = \JR::caught($jxN70858);
+            if (($jcN70858 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70858;
             throw \JR::t($e);
-            } else if (($jcN70805 is \java\lang\Exception)) {
-                $e = $jcN70805;
+            } else if (($jcN70858 is \java\lang\Exception)) {
+                $e = $jcN70858;
             $error = 'Failed to send email';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'sendStoreCreatedEmails()', $e);
             }
             return $error;
             } else {
-                throw $jxN70805;
+                throw $jxN70858;
             }
         }
     }
@@ -114,18 +114,18 @@ class StoreFrontsTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71304) {
-            $jcN71304 = \JR::caught($jxN71304);
-            if (($jcN71304 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71304;
+        } catch (\Throwable $jxN71357) {
+            $jcN71357 = \JR::caught($jxN71357);
+            if (($jcN71357 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71357;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71304 is \java\lang\Exception)) {
-                $e = $jcN71304;
+            } else if (($jcN71357 is \java\lang\Exception)) {
+                $e = $jcN71357;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71304;
+                throw $jxN71357;
             }
         }
     }

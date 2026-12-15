@@ -20,7 +20,7 @@ class InputAutomationTypeDefaultComboBoxModelFactory extends \java\lang\Object_ 
         return $this;
     }
     public static function getInstance_0(): dynamic {
-        $defaultComboBoxModel = (new \org\allbinary\input\automation\actions\script\condition\processors\input\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
+        $defaultComboBoxModel = (new \javax\swing\DefaultComboBoxModel())->jinit_DefaultComboBoxModel_0();
         $set = \org\allbinary\input\automation\robot\InputRobotFactory::getInstance_0()->get_0()->keySet_0();
         $nameArray = $set->toArray_0();
         $size = \JR::alen($nameArray);

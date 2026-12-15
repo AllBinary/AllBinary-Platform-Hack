@@ -46,16 +46,16 @@ class AddTaxValidationView extends \views\generic\address\shipping\ShippingAddre
                 }
             }
             return true;
-        } catch (\Throwable $jxN75155) {
-            $jcN75155 = \JR::caught($jxN75155);
-            if (($jcN75155 is \java\lang\Exception)) {
-                $e = $jcN75155;
+        } catch (\Throwable $jxN76373) {
+            $jcN76373 = \JR::caught($jxN76373);
+            if (($jcN76373 is \java\lang\Exception)) {
+                $e = $jcN76373;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN75155;
+                throw $jxN76373;
             }
         }
     }
@@ -82,16 +82,16 @@ class AddTaxValidationView extends \views\generic\address\shipping\ShippingAddre
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN76146) {
-            $jcN76146 = \JR::caught($jxN76146);
-            if (($jcN76146 is \java\lang\Exception)) {
-                $e = $jcN76146;
+        } catch (\Throwable $jxN77364) {
+            $jcN77364 = \JR::caught($jxN77364);
+            if (($jcN77364 is \java\lang\Exception)) {
+                $e = $jcN77364;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to create validateInfo', $this, 'validationInfo()', $e);
             }
             return 'Error Creating ValidationInfo';
             } else {
-                throw $jxN76146;
+                throw $jxN77364;
             }
         }
     }

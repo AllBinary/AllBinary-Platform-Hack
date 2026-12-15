@@ -30,13 +30,13 @@ class PCClipWavPlayer extends \org\allbinary\media\audio\BasicPlayer implements 
                 $this->logUtil->put_4('Clip was null', $this, $this->commonStrings->CONSTRUCTOR, (new \java\lang\Exception())->jinit_Exception_0());
                 throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             }
-        } catch (\Throwable $jxN83031) {
-            $jcN83031 = \JR::caught($jxN83031);
-            if (($jcN83031 is \java\lang\Exception)) {
-                $e = $jcN83031;
+        } catch (\Throwable $jxN83175) {
+            $jcN83175 = \JR::caught($jxN83175);
+            if (($jcN83175 is \java\lang\Exception)) {
+                $e = $jcN83175;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN83031;
+                throw $jxN83175;
             }
         }
         $this->audioInputStream = $audioInputStream;
@@ -134,13 +134,13 @@ class PCClipWavPlayer_PCClipWavPlayer_Anon_close_1 extends \org\allbinary\thread
         public function run_0(): void {
             try {
                 $this->jouter->close2_0();
-            } catch (\Throwable $jxN85586) {
-                $jcN85586 = \JR::caught($jxN85586);
-                if (($jcN85586 is \java\lang\Exception)) {
-                    $e = $jcN85586;
-                \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
+            } catch (\Throwable $jxN85730) {
+                $jcN85730 = \JR::caught($jxN85730);
+                if (($jcN85730 is \java\lang\Exception)) {
+                    $e = $jcN85730;
+                \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->PROCESS, $e);
                 } else {
-                    throw $jxN85586;
+                    throw $jxN85730;
                 }
             }
         }
@@ -169,13 +169,13 @@ class PCClipWavPlayer_PCClipWavPlayer_Anon_start_1 extends \org\allbinary\thread
         public function run_0(): void {
             try {
                 $this->jouter->start2_0();
-            } catch (\Throwable $jxN85860) {
-                $jcN85860 = \JR::caught($jxN85860);
-                if (($jcN85860 is \java\lang\Exception)) {
-                    $e = $jcN85860;
-                \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
+            } catch (\Throwable $jxN86004) {
+                $jcN86004 = \JR::caught($jxN86004);
+                if (($jcN86004 is \java\lang\Exception)) {
+                    $e = $jcN86004;
+                \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->PROCESS, $e);
                 } else {
-                    throw $jxN85860;
+                    throw $jxN86004;
                 }
             }
         }
@@ -204,13 +204,13 @@ class PCClipWavPlayer_PCClipWavPlayer_Anon_stop_1 extends \org\allbinary\thread\
         public function run_0(): void {
             try {
                 $this->jouter->stop2_0();
-            } catch (\Throwable $jxN86134) {
-                $jcN86134 = \JR::caught($jxN86134);
-                if (($jcN86134 is \java\lang\Exception)) {
-                    $e = $jcN86134;
-                \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
+            } catch (\Throwable $jxN86278) {
+                $jcN86278 = \JR::caught($jxN86278);
+                if (($jcN86278 is \java\lang\Exception)) {
+                    $e = $jcN86278;
+                \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->PROCESS, $e);
                 } else {
-                    throw $jxN86134;
+                    throw $jxN86278;
                 }
             }
         }

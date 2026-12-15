@@ -45,14 +45,14 @@ class PlatformFormInputMappingFactory extends \java\lang\Object_ {
                 $inputToGameKeyMapping->add_2($gameKeyFactory->KEY_NUM1, $pcKeyFactory->ENTER);
                 $this->inputToGameKeyMapping = $inputToGameKeyMapping;
             }
-        } catch (\Throwable $jxN70229) {
-            $jcN70229 = \JR::caught($jxN70229);
-            if (($jcN70229 is \java\lang\Exception)) {
-                $e = $jcN70229;
+        } catch (\Throwable $jxN70258) {
+            $jcN70258 = \JR::caught($jxN70258);
+            if (($jcN70258 is \java\lang\Exception)) {
+                $e = $jcN70258;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             } else {
-                throw $jxN70229;
+                throw $jxN70258;
             }
         }
         return $this->inputToGameKeyMapping;

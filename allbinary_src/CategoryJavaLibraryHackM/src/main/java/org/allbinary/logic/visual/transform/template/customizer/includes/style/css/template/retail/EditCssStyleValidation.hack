@@ -55,10 +55,10 @@ class EditCssStyleValidation extends \org\allbinary\logic\visual\transform\templ
         return $node;
     }
     public function jinit_EditCssStyleValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Document')) {
+        if ((\JR::isA($a1, 'Document') || $a1 === null)) {
             return $this->jinit_EditCssStyleValidation_1_Document($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_EditCssStyleValidation_1_HashMap($a1);
         }
         return $this->jinit_EditCssStyleValidation_1_Document($a1);

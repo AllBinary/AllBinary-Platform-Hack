@@ -74,16 +74,16 @@ class DownloadFileServlet extends \javax\servlet\http\HttpServlet {
             } else {
                 $response->sendError_2(\javax\servlet\http\HttpServletResponse::$SC_UNAUTHORIZED, 'Please Login');
             }
-        } catch (\Throwable $jxN72804) {
-            $jcN72804 = \JR::caught($jxN72804);
-            if (($jcN72804 is \java\lang\Exception)) {
-                $e = $jcN72804;
+        } catch (\Throwable $jxN72860) {
+            $jcN72860 = \JR::caught($jxN72860);
+            if (($jcN72860 is \java\lang\Exception)) {
+                $e = $jcN72860;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processRequest()', $e);
             }
             $response->sendError_1(\javax\servlet\http\HttpServletResponse::$SC_NOT_FOUND);
             } else {
-                throw $jxN72804;
+                throw $jxN72860;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($response->getOutputStream_0());

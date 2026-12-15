@@ -45,16 +45,16 @@ class TransformFactory extends \java\lang\Object_ {
                 $this->logUtil->putF_3(('Created Transform: ' . \JR::s($viewName)), $this, $this->commonStrings->GET_INSTANCE);
             }
             return $anyType;
-        } catch (\Throwable $jxN73368) {
-            $jcN73368 = \JR::caught($jxN73368);
-            if (($jcN73368 is \java\lang\Exception)) {
-                $e = $jcN73368;
+        } catch (\Throwable $jxN73548) {
+            $jcN73548 = \JR::caught($jxN73548);
+            if (($jcN73548 is \java\lang\Exception)) {
+                $e = $jcN73548;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73368;
+                throw $jxN73548;
             }
         }
     }
@@ -76,10 +76,10 @@ class TransformFactory extends \java\lang\Object_ {
                 $this->logUtil->putF_3(('Created Transform: ' . \JR::str($propertiesHashMap->get_1($transformInfoData->NAME))), $this, $this->commonStrings->GET_INSTANCE);
             }
             return $anyType;
-        } catch (\Throwable $jxN74299) {
-            $jcN74299 = \JR::caught($jxN74299);
-            if (($jcN74299 is \java\lang\Exception)) {
-                $e = $jcN74299;
+        } catch (\Throwable $jxN74479) {
+            $jcN74479 = \JR::caught($jxN74479);
+            if (($jcN74479 is \java\lang\Exception)) {
+                $e = $jcN74479;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Failed To Get Instance: ');
@@ -89,7 +89,7 @@ class TransformFactory extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74299;
+                throw $jxN74479;
             }
         }
     }
@@ -103,24 +103,24 @@ class TransformFactory extends \java\lang\Object_ {
                 $this->logUtil->putF_3(('Created Transform: ' . \JR::s($transformInfoInterface->getName_0())), $this, 'getInstance(TransformInfoInterface)');
             }
             return $anyType;
-        } catch (\Throwable $jxN75530) {
-            $jcN75530 = \JR::caught($jxN75530);
-            if (($jcN75530 is \java\lang\Exception)) {
-                $e = $jcN75530;
+        } catch (\Throwable $jxN75710) {
+            $jcN75710 = \JR::caught($jxN75710);
+            if (($jcN75710 is \java\lang\Exception)) {
+                $e = $jcN75710;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(TransformInfoInterface)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN75530;
+                throw $jxN75710;
             }
         }
     }
     public function getInstance_3(dynamic $a1, dynamic $a2, dynamic $a3): dynamic {
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isStr($a2) && \JR::isA($a3, 'TransformInfoInterface')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isStr($a2) || $a2 === null) && (\JR::isA($a3, 'TransformInfoInterface') || $a3 === null)) {
             return $this->getInstance_3_AbeClientInformationInterface_String_TransformInfoInterface($a1, $a2, $a3);
         }
-        if (\JR::isA($a1, 'AbeClientInformationInterface') && \JR::isA($a2, 'HashMap') && \JR::isA($a3, 'PageContext')) {
+        if ((\JR::isA($a1, 'AbeClientInformationInterface') || $a1 === null) && (\JR::isA($a2, 'HashMap') || $a2 === null) && (\JR::isA($a3, 'PageContext') || $a3 === null)) {
             return $this->getInstance_3_AbeClientInformationInterface_HashMap_PageContext($a1, $a2, $a3);
         }
         return $this->getInstance_3_AbeClientInformationInterface_String_TransformInfoInterface($a1, $a2, $a3);

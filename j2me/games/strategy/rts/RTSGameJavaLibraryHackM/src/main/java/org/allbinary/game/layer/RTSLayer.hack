@@ -155,13 +155,13 @@ class RTSLayer extends \org\allbinary\game\multiplayer\layer\MultiPlayerGameLaye
             } else {
                 $this->build_0();
             }
-        } catch (\Throwable $jxN89351) {
-            $jcN89351 = \JR::caught($jxN89351);
-            if (($jcN89351 is \java\lang\Exception)) {
-                $e = $jcN89351;
+        } catch (\Throwable $jxN90826) {
+            $jcN90826 = \JR::caught($jxN90826);
+            if (($jcN90826 is \java\lang\Exception)) {
+                $e = $jcN90826;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processTick', $e);
             } else {
-                throw $jxN89351;
+                throw $jxN90826;
             }
         }
     }

@@ -37,22 +37,22 @@ class RequestHandler extends \servlet\request\HttpServlet {
             }
             $out->flush_0();
             $out->close_0();
-        } catch (\Throwable $jxN68424) {
-            $jcN68424 = \JR::caught($jxN68424);
-            if (($jcN68424 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN68424;
+        } catch (\Throwable $jxN68463) {
+            $jcN68463 = \JR::caught($jxN68463);
+            if (($jcN68463 is \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN68463;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SERVLETERROR)) {
                 $this->logUtil->put_4('Servlet LicensingException', $this, 'processRequest()', $e);
             }
             $response->sendRedirect_1($this->abcs->globals->URLGLOBALS->LICENSEERRORPAGE);
-            } else if (($jcN68424 is \java\lang\Exception)) {
-                $e = $jcN68424;
+            } else if (($jcN68463 is \java\lang\Exception)) {
+                $e = $jcN68463;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SERVLETERROR)) {
                 $this->logUtil->put_4('Servlet Exception', $this, 'processRequest()', $e);
             }
             $response->sendRedirect_1($this->abcs->globals->URLGLOBALS->ERRORPAGE);
             } else {
-                throw $jxN68424;
+                throw $jxN68463;
             }
         }
     }

@@ -36,14 +36,14 @@ class GameFrameRunnable extends \org\allbinary\game\displayable\canvas\GameRunna
             if (((!$allBinaryGameCanvas->isRunning_0()) || $allBinaryGameCanvas->isPaused_0())) {
                 $allBinaryGameCanvas->notifyDonePainting_0();
             }
-        } catch (\Throwable $jxN81705) {
-            $jcN81705 = \JR::caught($jxN81705);
-            if (($jcN81705 is \java\lang\Exception)) {
-                $e = $jcN81705;
+        } catch (\Throwable $jxN81926) {
+            $jcN81926 = \JR::caught($jxN81926);
+            if (($jcN81926 is \java\lang\Exception)) {
+                $e = $jcN81926;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN81705;
+                throw $jxN81926;
             }
         }
     }

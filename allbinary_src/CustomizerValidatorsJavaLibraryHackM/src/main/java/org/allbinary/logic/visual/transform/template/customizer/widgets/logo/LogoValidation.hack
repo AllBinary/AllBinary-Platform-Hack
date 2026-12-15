@@ -92,16 +92,16 @@ class LogoValidation extends \org\allbinary\logic\control\validate\Validation im
                 $this->logUtil->putF_3(('Logo Validation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN72463) {
-            $jcN72463 = \JR::caught($jxN72463);
-            if (($jcN72463 is \java\lang\Exception)) {
-                $e = $jcN72463;
+        } catch (\Throwable $jxN73815) {
+            $jcN73815 = \JR::caught($jxN73815);
+            if (($jcN73815 is \java\lang\Exception)) {
+                $e = $jcN73815;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN72463;
+                throw $jxN73815;
             }
         }
     }
@@ -110,16 +110,16 @@ class LogoValidation extends \org\allbinary\logic\control\validate\Validation im
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Logo is not valid.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73838) {
-            $jcN73838 = \JR::caught($jxN73838);
-            if (($jcN73838 is \java\lang\Exception)) {
-                $e = $jcN73838;
+        } catch (\Throwable $jxN75190) {
+            $jcN75190 = \JR::caught($jxN75190);
+            if (($jcN75190 is \java\lang\Exception)) {
+                $e = $jcN75190;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN73838;
+                throw $jxN75190;
             }
         }
     }
@@ -157,10 +157,10 @@ class LogoValidation extends \org\allbinary\logic\control\validate\Validation im
         (new \org\allbinary\logic\visual\transform\template\customizer\widgets\logo\LogoImageFileUtil())->jinit_LogoImageFileUtil_2($this->logoAbPath, $this->logoFile)->saveFiles_1($this->logoFileItem);
     }
     public function jinit_LogoValidation_1(dynamic $a1): this {
-        if (\JR::isA($a1, 'Node')) {
+        if ((\JR::isA($a1, 'Node') || $a1 === null)) {
             return $this->jinit_LogoValidation_1_Node($a1);
         }
-        if (\JR::isA($a1, 'HashMap')) {
+        if ((\JR::isA($a1, 'HashMap') || $a1 === null)) {
             return $this->jinit_LogoValidation_1_HashMap($a1);
         }
         return $this->jinit_LogoValidation_1_Node($a1);

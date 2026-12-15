@@ -116,15 +116,15 @@ class OrderHistoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBea
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN80718) {
-            $jcN80718 = \JR::caught($jxN80718);
-            if (($jcN80718 is \java\lang\Exception)) {
-                $e = $jcN80718;
+        } catch (\Throwable $jxN80950) {
+            $jcN80950 = \JR::caught($jxN80950);
+            if (($jcN80950 is \java\lang\Exception)) {
+                $e = $jcN80950;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4(('Command Failed: ' . \JR::str($vector)), $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN80718;
+                throw $jxN80950;
             }
         }
     }
@@ -134,15 +134,15 @@ class OrderHistoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBea
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN84432) {
-            $jcN84432 = \JR::caught($jxN84432);
-            if (($jcN84432 is \java\lang\Exception)) {
-                $e = $jcN84432;
+        } catch (\Throwable $jxN84664) {
+            $jcN84664 = \JR::caught($jxN84664);
+            if (($jcN84664 is \java\lang\Exception)) {
+                $e = $jcN84664;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN84432;
+                throw $jxN84664;
             }
         }
     }
@@ -158,15 +158,15 @@ class OrderHistoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBea
                 $updateHashMap->put_2(\org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPEDDATE, $time);
             }
             parent::updateWhere_3(\org\allbinary\business\user\commerce\inventory\order\OrderData::$ID, $orderId, $updateHashMap);
-        } catch (\Throwable $jxN84790) {
-            $jcN84790 = \JR::caught($jxN84790);
-            if (($jcN84790 is \java\lang\Exception)) {
-                $e = $jcN84790;
+        } catch (\Throwable $jxN85022) {
+            $jcN85022 = \JR::caught($jxN85022);
+            if (($jcN85022 is \java\lang\Exception)) {
+                $e = $jcN85022;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'setStatus', $e);
             }
             } else {
-                throw $jxN84790;
+                throw $jxN85022;
             }
         }
     }
@@ -178,15 +178,15 @@ class OrderHistoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBea
             $updateHashMap->put_2(\org\allbinary\business\user\commerce\money\payment\PaymentData::$METHOD, $paymentMethod);
             $updateHashMap->put_2(\org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$TRANSDATE, $time);
             parent::updateWhere_3(\org\allbinary\business\user\commerce\inventory\order\OrderData::$ID, $orderId, $updateHashMap);
-        } catch (\Throwable $jxN85493) {
-            $jcN85493 = \JR::caught($jxN85493);
-            if (($jcN85493 is \java\lang\Exception)) {
-                $e = $jcN85493;
+        } catch (\Throwable $jxN85725) {
+            $jcN85725 = \JR::caught($jxN85725);
+            if (($jcN85725 is \java\lang\Exception)) {
+                $e = $jcN85725;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'setPaymentMethod', $e);
             }
             } else {
-                throw $jxN85493;
+                throw $jxN85725;
             }
         }
     }
@@ -349,13 +349,13 @@ class OrderHistoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBea
     public function update_2(dynamic $whereHashMap, dynamic $orderHashMap): void {
         try {
             $this->updateWhere_2($whereHashMap, $orderHashMap);
-        } catch (\Throwable $jxN91835) {
-            $jcN91835 = \JR::caught($jxN91835);
-            if (($jcN91835 is \java\lang\Exception)) {
-                $e = $jcN91835;
+        } catch (\Throwable $jxN92067) {
+            $jcN92067 = \JR::caught($jxN92067);
+            if (($jcN92067 is \java\lang\Exception)) {
+                $e = $jcN92067;
             throw \JR::t($e);
             } else {
-                throw $jxN91835;
+                throw $jxN92067;
             }
         }
     }

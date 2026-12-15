@@ -64,10 +64,10 @@ class BasicProfileActionScriptCondition extends \org\allbinary\input\automation\
         $this->getJPopupMenu_0()->add_1($this->getOutputJPopupMenu_0());
     }
     public function getConditionJPopupMenu_0(): dynamic {
-        $jMenu = (new \org\allbinary\input\automation\actions\script\condition\JMenu())->jinit_JMenu_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_CONDITION);
-        $jMenuItemColorAt = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_COLOR_AT);
-        $jMenuItemAlways = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_ALWAYS);
-        $jMenuItemTimeInterval = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_TIME_INTERVAL);
+        $jMenu = (new \javax\swing\JMenu())->jinit_JMenu_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_CONDITION);
+        $jMenuItemColorAt = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_COLOR_AT);
+        $jMenuItemAlways = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_ALWAYS);
+        $jMenuItemTimeInterval = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_TIME_INTERVAL);
         $jMenuItemColorAt->addActionListener_1($this);
         $jMenuItemAlways->addActionListener_1($this);
         $jMenuItemTimeInterval->addActionListener_1($this);
@@ -77,10 +77,10 @@ class BasicProfileActionScriptCondition extends \org\allbinary\input\automation\
         return $jMenu;
     }
     public function getInputJPopupMenu_0(): dynamic {
-        $jMenu = (new \org\allbinary\input\automation\actions\script\condition\JMenu())->jinit_JMenu_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_INPUT);
-        $jMenuItemKey = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_KEY_INPUT);
-        $jMenuItemMouse = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_MOUSE_INPUT);
-        $jMenuItemJoystick = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_JOYSTICK_INPUT);
+        $jMenu = (new \javax\swing\JMenu())->jinit_JMenu_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_INPUT);
+        $jMenuItemKey = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_KEY_INPUT);
+        $jMenuItemMouse = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_MOUSE_INPUT);
+        $jMenuItemJoystick = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_JOYSTICK_INPUT);
         $jMenuItemKey->addActionListener_1($this);
         $jMenuItemMouse->addActionListener_1($this);
         $jMenuItemJoystick->addActionListener_1($this);
@@ -90,8 +90,8 @@ class BasicProfileActionScriptCondition extends \org\allbinary\input\automation\
         return $jMenu;
     }
     public function getOutputJPopupMenu_0(): dynamic {
-        $jMenu = (new \org\allbinary\input\automation\actions\script\condition\JMenu())->jinit_JMenu_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_OUTPUT);
-        $jMenuItemImage = (new \org\allbinary\input\automation\actions\script\condition\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_IMAGE_OUTPUT);
+        $jMenu = (new \javax\swing\JMenu())->jinit_JMenu_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_OUTPUT);
+        $jMenuItemImage = (new \javax\swing\JMenuItem())->jinit_JMenuItem_1(\org\allbinary\input\automation\actions\script\ProfileActionScriptItem::$NEW_IMAGE_OUTPUT);
         $jMenuItemImage->addActionListener_1($this);
         $jMenu->add_1($jMenuItemImage);
         return $jMenu;
@@ -168,13 +168,13 @@ class BasicProfileActionScriptCondition extends \org\allbinary\input\automation\
                 $this->addProcessor_1((new \org\allbinary\input\automation\module\actions\script\condition\processors\output\ImageActionScriptOutput())->jinit_ImageActionScriptOutput_0());
                 $this->updateTree_0();
             }
-        } catch (\Throwable $jxN76096) {
-            $jcN76096 = \JR::caught($jxN76096);
-            if (($jcN76096 is \java\lang\Exception)) {
-                $e = $jcN76096;
+        } catch (\Throwable $jxN77312) {
+            $jcN77312 = \JR::caught($jxN77312);
+            if (($jcN77312 is \java\lang\Exception)) {
+                $e = $jcN77312;
             $this->logUtil->put_4('Error', $this, 'actionPerformed', $e);
             } else {
-                throw $jxN76096;
+                throw $jxN77312;
             }
         }
     }

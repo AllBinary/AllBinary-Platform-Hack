@@ -24,16 +24,16 @@ class DownloadItemsRequestHelperFactory extends \admin\taghelpers\TagHelperFacto
     public function getInstance_2(dynamic $hashMap, dynamic $pageContext): dynamic {
         try {
             return (new \admin\taghelpers\DownloadItemsRequestHelper())->jinit_DownloadItemsRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68686) {
-            $jcN68686 = \JR::caught($jxN68686);
-            if (($jcN68686 is \java\lang\Exception)) {
-                $e = $jcN68686;
+        } catch (\Throwable $jxN68713) {
+            $jcN68713 = \JR::caught($jxN68713);
+            if (($jcN68713 is \java\lang\Exception)) {
+                $e = $jcN68713;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68686;
+                throw $jxN68713;
             }
         }
     }

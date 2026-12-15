@@ -47,26 +47,26 @@ class XmlRpcRemoteLicenseRegistrationClient extends \org\allbinary\logic\communi
             $this->logUtil->putF_3((\JR::str($this->RESULT) . \JR::s(\JV::toString_0($result))), $this, $this->commonStrings->GET);
             \org\allbinary\logic\communication\xmlrpc\XmlRpcAbeClient::$isOnline = true;
             return $result;
-        } catch (\Throwable $jxN70580) {
-            $jcN70580 = \JR::caught($jxN70580);
-            if (($jcN70580 is \java\io\IOException)) {
-                $e = $jcN70580;
+        } catch (\Throwable $jxN70718) {
+            $jcN70718 = \JR::caught($jxN70718);
+            if (($jcN70718 is \java\io\IOException)) {
+                $e = $jcN70718;
             $this->logUtil->putF_3((\JR::str($this->TRYING_OTHER_SERVERS) . \JR::s(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))), $this, $this->commonStrings->GET);
             if ((!\JS::startsWith_1($e->getMessage_0(), $this->HOST_NOT_RESOLVED))) {
                 return $this->tryAnother_1($anyType);
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($this->HOST_NOT_RESOLVED_MSG));
             }
-            } else if (($jcN70580 is \org\apache\xmlrpc\XmlRpcException)) {
-                $e = $jcN70580;
+            } else if (($jcN70718 is \org\apache\xmlrpc\XmlRpcException)) {
+                $e = $jcN70718;
             $this->logUtil->put_4($this->SERVER_REPORTED_ERROR, $this, $this->commonStrings->GET, $e);
             return $this->tryAnother_1($anyType);
-            } else if (($jcN70580 is \java\lang\Exception)) {
-                $e = $jcN70580;
+            } else if (($jcN70718 is \java\lang\Exception)) {
+                $e = $jcN70718;
             $this->logUtil->put_4($this->UNKNOWN_ERROR, $this, $this->commonStrings->GET, $e);
             return $this->tryAnother_1($anyType);
             } else {
-                throw $jxN70580;
+                throw $jxN70718;
             }
         }
     }
