@@ -157,23 +157,21 @@
             <optional>true</optional>
         </dependency>
                 
-        <!-- The SWT jar has no Hack sources so the NoSWT org.eclipse.swt.widgets.Display stub is used like Lua and Go (PlannedLanguageSwtPomFixer) -->
+        <!-- Hack integration s3 (from the Mach integration pom, Mach s1; Io s1 the same): the converted SWT (AllBinary-Platform-Integrationhack swt module);
+             before, the NoSWT Display stub (PlannedLanguageSwtPomFixer) because the SWT jar had no Hack sources
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSWTJavaLibraryHack</artifactId>
-            <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-<!-- PlannedLanguageSwtPomFixer: the SWT jar has no planned language version
+        -->
         <dependency>
             <groupId>org.eclipse.swt</groupId>
             <artifactId>org.eclipse.swt.win32.win32.x86_64Hack</artifactId>
             <version>4.4.2.0</version>
             <optional>true</optional>
         </dependency>
-        -->
 
 <!--
         <dependency>
@@ -199,6 +197,21 @@
         <dependency>
             <groupId>org.microemu</groupId>
             <artifactId>microemu-midp-for-polyglotHack</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Hack integration s3 (from the Mach integration pom, Mach s1; Io s1 the same) (from the Teal integration pom, Teal s9): the classes microemu-javase-swt takes from its own optional
+             dependencies (the real SWT SWTProcessorUtil of SWTJavaLibraryHack, not the NoSWT stub; Player/Controllable/Control of
+             jsr-135-no-javax, not the multiplayer AllBinaryGameClientBase Player) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>SWTJavaLibraryHack</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-no-javaxHack</artifactId>
             <version>3.0.0-SNAPSHOT</version>
             <optional>true</optional>
         </dependency>
@@ -290,8 +303,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/sound/NoPlayerJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/cache/BaseCacheJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/data/file/FileJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/AndroidSystemJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/android/VirtualKeyboardJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderFileJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJ2MEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationhack/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryHackM/src/main/java</argument>
@@ -324,16 +335,12 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/GameResourceNoneJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-cldcHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/AndroidResourceLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workhack/j2me/android/AndroidToNullLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEWindowingJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/FormJMEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2SEForJ2MEJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-injectedHack/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-javaseHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/BasicMathLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEUtilJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryHackM/src/main/java</argument>
@@ -356,8 +363,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/CommonJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/TempBaseJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpHack/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-javase-swtHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/ThreadJ2MELibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/TempJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESBaseJavaLibraryHackM/src/main/java</argument>

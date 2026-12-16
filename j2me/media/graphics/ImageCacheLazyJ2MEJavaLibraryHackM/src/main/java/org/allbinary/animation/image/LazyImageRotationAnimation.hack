@@ -35,7 +35,7 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
         $this->scaleProperties = $scaleProperties;
         $this->NULL_INDEX_ANIMATION = \org\allbinary\animation\NullRotationAnimationFactory::getFactoryInstance_0()->getInstance_1(0);
         
-        $this->animation = ((dynamic $jlocal) ==> { $jlocal->animationBehavior = $animationBehavior; return $jlocal; })((new \org\allbinary\animation\image\LazyImageRotationAnimation_ActualRotationAnimation())->jinit_LazyImageRotationAnimation_ActualRotationAnimation_1($this));
+        $this->animation = ((dynamic $jlocal) ==> { $jlocal->animationBehavior = $animationBehavior; $jlocal->jouter = $this; return $jlocal; })((new \org\allbinary\animation\image\LazyImageRotationAnimation_ActualRotationAnimation())->jinit_LazyImageRotationAnimation_ActualRotationAnimation_1($this));
         return $this;
     }
     public function setRealAnimation_0(): void {
@@ -191,6 +191,7 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
 
 class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\animation\RotationAnimation {
     public dynamic $animationBehavior = null;
+    public dynamic $jouter = null;
     public dynamic $lazyImageRotationAnimation = null;
     public int $index = 0;
     public static bool $jci_LazyImageRotationAnimation_ActualRotationAnimation = false;

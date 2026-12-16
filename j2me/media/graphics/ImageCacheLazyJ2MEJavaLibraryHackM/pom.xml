@@ -348,8 +348,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/business/advertisement/AllBinaryAdvertisementClientJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/cache/BaseCacheJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/BaseSystemJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/AndroidSystemJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/android/VirtualKeyboardJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderFileJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationhack/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESFileConfigurationJavaLibraryHackM/src/main/java</argument>
@@ -406,13 +404,10 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEForJ2MEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/licensing/ClientInfoBaseJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/J2SEExceptionLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/AndroidResourceLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workhack/j2me/android/AndroidToNullLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEWindowingJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/FormJMEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderJ2MEJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-extensions/microemu-jsr-135Hack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/image/AllBinaryImageAnimationJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/sound/SoundJ2MELibraryHackM/src/main/java</argument>
@@ -444,7 +439,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/CommonJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/TempBaseJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/RotationAnimationJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLNoneOtherJavaLibraryHackM/src/main/java</argument>

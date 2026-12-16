@@ -184,8 +184,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/logging/LoggingJ2MEExceptionHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/lib/TrigBaseLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/DebugJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/AndroidSystemJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/android/VirtualKeyboardJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderFileJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/licensing/ClientInfoBaseJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJ2MEJavaLibraryHackM/src/main/java</argument>
@@ -227,9 +225,7 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2MEExceptionLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/CommonJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/AndroidResourceLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/statistics/ApplicationStatisticsJ2MELibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workhack/j2me/android/AndroidToNullLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/statistics/ApplicationStatisticsJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/games/GameConfigurationJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESJavaLibraryHackM/src/main/java</argument>
@@ -237,7 +233,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/FormJMEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderJ2MEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/J2SEForJ2MEJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/input/MotionGestureBaseJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/AnimationLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/2_0_4/microemu-midpHack/src/main/java</argument>
@@ -254,7 +249,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/LogJ2MEJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/TempBaseJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/input/TouchButtonMappingJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/input/TouchButtonJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/input/NoSensorJavaLibraryHackM/src/main/java</argument>

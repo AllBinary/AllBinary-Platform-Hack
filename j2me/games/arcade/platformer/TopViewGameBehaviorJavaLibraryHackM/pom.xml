@@ -157,8 +157,6 @@
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationhack/graphics/opengl/min3d/Min3dBaseJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLJ2MENoneJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/licensing/ClientInfoLicensingJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/AndroidSystemJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/android/VirtualKeyboardJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/BasePreloaderFileJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationhack/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESFileConfigurationJavaLibraryHackM/src/main/java</argument>
@@ -170,10 +168,7 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/store/ThirdPartyStoreJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/logic/data/file/FileJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/image/ImageJ2MEJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workinghack/j2me/AndroidResourceLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workhack/j2me/android/AndroidToNullLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/graphics/opengl/OpenGLESJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/input/TouchScreenJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/FormJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/FormValidationJavaLibraryHackM/src/main/java</argument>
@@ -199,7 +194,6 @@
                                 <argument>G:/mnt/bc/mydev/workinghack/allbinary_src/hardware/NoHardwareJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/animation/image/AllBinaryImageAnimationJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryHackM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyhack/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpHack/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/media/graphics/geography/GeographicPathFindingLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/games/PickupLayerJavaLibraryHackM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workinghack/j2me/business/advertisement/AllBinaryAdvertisementClientJavaLibraryHackM/src/main/java</argument>
