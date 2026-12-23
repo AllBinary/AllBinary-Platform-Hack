@@ -47,6 +47,9 @@ class AllBinaryMidlet extends \javax\microedition\midlet\MIDlet implements \java
         $title = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
         if ((!\JR::same($newDisplay, \javax\microedition\lcdui\NullCanvas::$NULL_CANVAS))) {
             $title = $newDisplay->getTitle_0();
+            if (($title === null)) {
+                $title = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
+            }
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->SETTING_)->append_1($title)->append_1($this->_DISPLAY_)->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($newDisplay))->toString_0(), $this, $this->SET_DISPLAY);
         }
         $display = $this->getDisplay_0();
@@ -78,13 +81,13 @@ class AllBinaryMidlet extends \javax\microedition\midlet\MIDlet implements \java
             $this->logUtil->putF_3($this->commonStrings->START, $this, $METHOD_NAME);
             \org\allbinary\logic\communication\log\PreLogUtil::put_3(\org\allbinary\system\Memory::getInfo_0(), $this, $METHOD_NAME);
             $this->setDestroyed_1(true);
-        } catch (\Throwable $jxN88388) {
-            $jcN88388 = \JR::caught($jxN88388);
-            if (($jcN88388 is \java\lang\Exception)) {
-                $e = $jcN88388;
+        } catch (\Throwable $jxN85933) {
+            $jcN85933 = \JR::caught($jxN85933);
+            if (($jcN85933 is \java\lang\Exception)) {
+                $e = $jcN85933;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $METHOD_NAME, $e);
             } else {
-                throw $jxN88388;
+                throw $jxN85933;
             }
         }
     }

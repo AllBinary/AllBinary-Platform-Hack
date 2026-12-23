@@ -58,15 +58,15 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
             $this->width = $font->stringWidth_1($this->string);
             $this->processor->process_0();
             $this->processor = \org\allbinary\canvas\Processor::getInstance_0();
-        } catch (\Throwable $jxN74038) {
-            $jcN74038 = \JR::caught($jxN74038);
-            if (($jcN74038 is \java\lang\Exception)) {
-                $e = $jcN74038;
+        } catch (\Throwable $jxN72049) {
+            $jcN72049 = \JR::caught($jxN72049);
+            if (($jcN72049 is \java\lang\Exception)) {
+                $e = $jcN72049;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->UPDATE, $e);
             } else {
-                throw $jxN74038;
+                throw $jxN72049;
             }
         }
     }
@@ -108,6 +108,7 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
     public function setAndRemove_0(): void {
         $this->string = $this->gameNotification->stringList->removeAt_1(0);
         $this->processor = $this->setAndRemoveProcessor;
+        $this->myFontProcessor = $this->updateMyFontProcessor;
     }
     public function setAndRemoveProcess_0(): void {
         $this->setX_1(\JR::shr((\JR::i32($this->displayInfo->getLastWidth_0() - $this->width)), 1));
@@ -125,6 +126,7 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
         $index = $this->circularIndexUtil->getIndex_0();
         $this->string = $this->permanentGameNotification->stringList->objectArray->a[$index];
         $this->processor = $this->nextUnremoveableProcessor;
+        $this->myFontProcessor = $this->updateMyFontProcessor;
     }
     public function setNextUnremoveableProcess_0(): void {
         $index = $this->circularIndexUtil->getIndex_0();

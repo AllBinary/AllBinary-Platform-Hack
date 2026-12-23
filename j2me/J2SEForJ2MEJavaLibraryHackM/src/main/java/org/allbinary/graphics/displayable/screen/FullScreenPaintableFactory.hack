@@ -15,7 +15,7 @@ class FullScreenPaintableFactory extends \java\lang\Object_ {
     }
 
     public function initFields_FullScreenPaintableFactory(): this {
-        $this->paintable = \org\allbinary\graphics\paint\NullPaintable::getInstance_0();
+        $this->paintable = \org\allbinary\game\paint\FullScreenPaintable::getInstance_0();
         return $this;
     }
 

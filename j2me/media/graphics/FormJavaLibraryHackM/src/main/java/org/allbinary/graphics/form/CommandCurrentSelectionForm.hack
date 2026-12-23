@@ -5,6 +5,7 @@ class CommandCurrentSelectionForm extends \org\allbinary\graphics\form\ScrollCur
     public dynamic $selectedAnimationArray = null;
     public dynamic $unSelectedAnimationArray = null;
     public static bool $jci_CommandCurrentSelectionForm = false;
+    public static int $BUTTON_GAP = 3;
 
     public static function jclinit(): void {
         if (self::$jci_CommandCurrentSelectionForm) {
@@ -17,6 +18,16 @@ class CommandCurrentSelectionForm extends \org\allbinary\graphics\form\ScrollCur
         $this->selectedAnimationArray = \JR::newArray(16, null);
         $this->unSelectedAnimationArray = \JR::newArray(16, null);
         return $this;
+    }
+    public function centeredLeft_1(int $width): int {
+        return \JR::idiv((\JR::i32($this->rectangle->getMaxX_0() - $width)), 2);
+    }
+    public function getXVerticalForm_4(int $index, dynamic $item, int $dx, int $dy): int {
+        $buttonWidth = \JR::arith('MINUS', \JR::arith('PLUS', $item->getMinimumWidth_0(), $this->border), self::$BUTTON_GAP);
+        return \JR::arith('PLUS', \JR::arith('PLUS', \JR::i32($this->centeredLeft_1($buttonWidth) - $dx), $this->halfBorder), self::$BUTTON_GAP);
+    }
+    public function getSelectedIndexForPointVerticalDx_4(int $index, dynamic $item, int $dx, int $dy): int {
+        return $this->centeredLeft_1(\JR::arith('PLUS', $item->getMinimumWidth_0(), $this->border));
     }
     public function jinit_CommandCurrentSelectionForm_6(dynamic $title, dynamic $items, int $border, bool $moveForSmallScreen, dynamic $backgroundBasicColor, dynamic $foregroundBasicColor): this {
         $this->jinit_ScrollCurrentSelectionForm_8($title, $items, \org\allbinary\graphics\form\ItemPaintableFactory::getInstance_0(), $border, -3, $moveForSmallScreen, $backgroundBasicColor, $foregroundBasicColor);
@@ -52,7 +63,7 @@ class CommandCurrentSelectionForm extends \org\allbinary\graphics\form\ScrollCur
         $selectedButtonColor = $basicColorFactory->TRANSPARENT_RED;
         $width = $item->getMinimumWidth_0();
         $height = $item->getMinimumHeight_0();
-        $adjustedBorder = 3;
+        $adjustedBorder = self::$BUTTON_GAP;
         $offset = (-(\JR::arith('PLUS', $this->halfBorder, $adjustedBorder)));
         $rectWidth = \JR::arith('MINUS', \JR::arith('PLUS', $width, $this->border), $adjustedBorder);
         $rectHeight = \JR::arith('MINUS', \JR::arith('PLUS', $height, $this->border), $adjustedBorder);
@@ -81,7 +92,7 @@ class CommandCurrentSelectionForm extends \org\allbinary\graphics\form\ScrollCur
         $selectedButtonColor = $basicColorFactory->TRANSPARENT_RED;
         $width = $item->getMinimumWidth_0();
         $height = $item->getMinimumHeight_0();
-        $adjustedBorder = 3;
+        $adjustedBorder = self::$BUTTON_GAP;
         $offset = (-(\JR::arith('PLUS', $this->halfBorder, $adjustedBorder)));
         $rectWidth = \JR::arith('MINUS', \JR::arith('PLUS', $width, $this->border), $adjustedBorder);
         $rectHeight = \JR::arith('MINUS', \JR::arith('PLUS', $height, $this->border), $adjustedBorder);
